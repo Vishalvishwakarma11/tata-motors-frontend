@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Poppins";
+  font-style: normal;
+  scroll-behavior: smooth;
+}
+*::-webkit-scrollbar {
+  width: 3px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+@media (max-width: 767px) {
+  .hide-scrollbar-mobile::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar-mobile {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.sidebar-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 4px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.price-range-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: none;
+}
+
+.price-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #3b82f6;
+  border-radius: 50%;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.price-range-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #3b82f6;
+  border-radius: 50%;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.car-360-viewer {
+  max-width: 90vw;
+  margin: 0 auto;
+  user-select: none;
+  -webkit-user-drag: none;
+  touch-action: none;
+}
+
+.car-360-viewer img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  transition: opacity 0.05s ease-in-out, transform 0.05s ease-in-out;
+}
+
+.car-360-viewer img.dragging {
+  opacity: 0.95;
+  transform: scale(1.02);
+}
+
+.car-360-viewer:active {
+  cursor: grabbing;
+}
+
+.slick-track {
+  display: flex !important;
+  justify-content: flex-start !important;
+}
+
+.slick-slide {
+  float: none !important;
+  display: flex !important;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .sidebar-scroll::-webkit-scrollbar {
+    height: 0px;
+  }
+}

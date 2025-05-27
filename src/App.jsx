@@ -1,0 +1,153 @@
+import { useEffect } from "react";
+import { useSelector } from "react-redux";
+import { Route, Routes, useLocation } from "react-router-dom";
+
+import NewsEventsComponent from "./components/AboutUs/NewsEventsComponent";
+import ActionFloatingButtons from "./components/FloatingButtons/ActionFloatingButtons";
+import FloatingButtons from "./components/FloatingButtons/FloatingButtons";
+import Footer from "./components/Footer/Footer";
+import Loader from "./components/loader/Loader";
+import { ModalProvider } from "./components/Modal/ModalProvider";
+import Navbar from "./components/navbar/Navbar";
+import NotFound from "./components/notFound/NotFound";
+
+import Article from "./pages/About/Article";
+import OurStory from "./pages/About/OurStory";
+import ContactUs from "./pages/ContactUs";
+import DealerLocator from "./pages/DealerLocator";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import ComparePage from "./pages/products/ComparePage";
+import OverviewPage from "./pages/products/OverviewPage";
+import PricePage from "./pages/products/PricePage";
+import SpecsPage from "./pages/products/SpecsPage";
+import Service from "./pages/Service";
+import Sitemap from "./pages/Sitemap";
+import TermsCondition from "./pages/TermsCondition";
+import TestDrive from "./pages/TestDrive";
+import Home from "./pages/Home";
+
+const navigation = [
+  { label: "Home", link: "/", component: <Home /> },
+  {
+    label: "News and Events",
+    link: "/news-events",
+    component: <NewsEventsComponent />,
+  },
+  { label: "Article", link: "/article", component: <Article /> },
+  { label: "Our Story", link: "/brand-story", component: <OurStory /> },
+  { label: "Contact Us", link: "/contact", component: <ContactUs /> },
+  {
+    label: "Dealer Locator",
+    link: "/dealer-locator",
+    component: <DealerLocator />,
+  },
+  {
+    label: "Privacy Policy",
+    link: "/privacy-policy",
+    component: <PrivacyPolicy />,
+  },
+  { label: "Service", link: "/service", component: <Service /> },
+  { label: "Sitemap", link: "/sitemap", component: <Sitemap /> },
+  {
+    label: "Terms Conditions",
+    link: "/terms-conditions",
+    component: <TermsCondition />,
+  },
+  { label: "Test Drive", link: "/test-drive", component: <TestDrive /> },
+];
+
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  }, [pathname]);
+
+  return null;
+};
+
+const ProductRoutes = () => (
+  <Routes>
+    <Route
+      path="overview"
+      element={
+        <>
+          <OverviewPage />
+          <ActionFloatingButtons />
+        </>
+      }
+    />
+    <Route
+      path="specs"
+      element={
+        <>
+          <SpecsPage />
+          <ActionFloatingButtons />
+        </>
+      }
+    />
+    <Route
+      path="price"
+      element={
+        <>
+          <PricePage />
+          <ActionFloatingButtons />
+        </>
+      }
+    />
+    <Route
+      path="compare"
+      element={
+        <>
+          <ComparePage />
+          <ActionFloatingButtons />
+        </>
+      }
+    />
+    <Route path="brochure" element={<NotFound />} />
+    <Route index element={<NotFound />} />
+  </Routes>
+);
+
+const App = () => {
+  const { loading: modelsLoading } = useSelector((state) => state.models);
+  const { loading: priceLoading } = useSelector((state) => state.price);
+  const { loading: contactLoading } = useSelector((state) => state.contact);
+  const { loading: commonLoading } = useSelector((state) => state.common);
+
+  const location = useLocation();
+  const isProductPage = /^\/[^/]+\/(overview|specs|price|compare)/.test(
+    location.pathname
+  );
+
+  const loadingValue =
+    modelsLoading || priceLoading || contactLoading || commonLoading;
+
+  return (
+    <ModalProvider>
+      <div className={`relative pt-[80px] ${isProductPage ? "pb-16" : "pb-0"}`}>
+        <Navbar />
+        <ScrollToTop />
+        <Routes>
+          {navigation.map((item) => (
+            <Route
+              key={item.label}
+              path={item.link}
+              element={item.component || <Home />}
+            />
+          ))}
+          <Route path="/:productName/*" element={<ProductRoutes />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+        <FloatingButtons />
+        {loadingValue && <Loader />}
+        <Footer />
+      </div>
+    </ModalProvider>
+  );
+};
+
+export default App;
