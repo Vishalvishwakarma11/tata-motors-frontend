@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 const carDetails = {
   title: "Tata Curvv Concept",
   description: "Differentiated SUV Coupe design that looks modern and sporty.",

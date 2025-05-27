@@ -1,15 +1,13 @@
 import callImage from "../../assets/images/call-center/Call Centre-1.png";
 import salesImage from "../../assets/images/call-center/Sales.png";
 import serviceImage from "../../assets/images/call-center/Service.png";
-// import DesignImg1 from "../../assets/images/events/nex1-1920x1067-new.webp";
 import DesignImg2 from "../../assets/images/events/safari-red-dark-2-1920x1067-new.webp";
-// import DesignImg3 from "../../assets/images/events/altroz-1920x1067-new.webp";
 import DesignImg4 from "../../assets/images/events/curvv-5-1920x1067-new.webp";
 
 
 import ModelSelection from "../CarModels/ModelSelection";
+import SalesForm from "../Sales/SalesForms";
 import ServiceForms from "../ServiceForm/ServiceForms";
-import SalesForm from "../Sales/SalesForms"
 
 
 const sharedSupportContent = {
@@ -59,7 +57,6 @@ export const registerInterest = {
     ],
 };
 
-
 export const combinedSalesAndService = {
     title: sharedSupportContent.title,
     subtitle: sharedSupportContent.subtitle,
@@ -69,18 +66,16 @@ export const combinedSalesAndService = {
     ],
 };
 
-
-
 export const designsDesktopImg = [
 
     {
         image: DesignImg2,
-        description: "New Safari #DARK Concept",
+        description: "New Nexon.ev Concept",
     },
 
     {
         image: DesignImg4,
-        description: "Tata Curvv Concept",
+        description: "Tata Punch.ev Concept",
     },
 ];
 
@@ -89,12 +84,12 @@ export const designsMobileImg = [
 
     {
         image: DesignImg2,
-        description: "New Safari #DARK Concept    ",
+        description: "New Nexon.ev Concept    ",
     },
 
     {
         image: DesignImg4,
-        description: "Tata Curvv Concept",
+        description: "Tata Punch.ev Concept",
     },
 ];
 
