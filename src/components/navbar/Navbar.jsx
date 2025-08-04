@@ -17,7 +17,7 @@ import productData from "../../utils/productData";
 
 const carData = [
   { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev" },
-  { name: "Punch.ev", image: punchev, link: "/punch.ev" },  
+  { name: "Punch.ev", image: punchev, link: "/punch.ev" },
   { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
 ];
 
@@ -64,6 +64,7 @@ const Navbar = () => {
   const isProductPage = carData.some(
     (car) => productName == car.name.toLowerCase()
   );
+
   const productLinks = getProductLinks(productName);
   const activeProductLink =
     productLinks.find((link) => location.pathname == link.link) ||
@@ -84,16 +85,38 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // const handleDownload = () => {
+  //   console.log("productName", productName);
+  //   const brochureFile = productData[productName]?.brochure?.file;
+  //   if (brochureFile) {
+  //     const link = document.createElement("a");
+  //     link.href = brochureFile;
+  //     link.download = `${productName}_Brochure.pdf`;
+  //     document.body.appendChild(link);
+  //     link.click();
+  //     document.body.removeChild(link);
+  //   }
+  //   setIsProductDropdownOpen(false);
+  //   setIsSidebarOpen(false);
+  // };
+
   const handleDownload = () => {
-    const brochureFile = productData[productName]?.brochure?.file;
+    // Convert "tiago.ev" to "tiagoEv"
+    const formattedProductName = productName.replace(/\.(.)/, (_, char) =>
+      char.toUpperCase()
+    );
+
+    const brochureFile = productData[formattedProductName]?.brochure?.file;
+
     if (brochureFile) {
       const link = document.createElement("a");
       link.href = brochureFile;
-      link.download = `${productName}_Brochure.pdf`;
+      link.download = `${formattedProductName}_Brochure.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
     }
+
     setIsProductDropdownOpen(false);
     setIsSidebarOpen(false);
   };

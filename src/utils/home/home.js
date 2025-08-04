@@ -1,11 +1,11 @@
 import feature_01_nexon_ev from "../../assets/images/home-punch-ev/feature_01_punch_ev.avif";
 import feature_02_nexon_ev from "../../assets/images/home-punch-ev/feature_02_punch_ev.avif";
-import digital_showroom_6 from "../../assets/images/overview-tiago-ev/book-a-test-drive-614-400.avif";
-
-import { default as BrandStoryBanner, default as TestDriveBanner } from "../../assets/images/support-banner.webp";
-
-
-
+// import digital_showroom_6 from "../../assets/images/overview-tiago-ev/book-a-test-drive-614-400.avif";
+import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Drive.avif";
+import {
+  default as BrandStoryBanner,
+  default as TestDriveBanner,
+} from "../../assets/images/support-banner.webp";
 
 //punch ev image
 import DaytonaGrey_punch_ev from "../../assets/images/home-punch-ev/DaytonaGrey.avif";
@@ -15,9 +15,8 @@ import PrestineWhite_punch_ev from "../../assets/images/home-punch-ev/PrestineWh
 import SeaweedGreen_punch_ev from "../../assets/images/home-punch-ev/SeaweedGreen.avif";
 import feature_01_punch_ev from "../../assets/images/home-punch-ev/feature_01_punch_ev.avif";
 import feature_02_punch_ev from "../../assets/images/home-punch-ev/feature_02_punch_ev.avif";
-
-
-
+import Punch_ev_desktop from "../../assets/documents/Punch.ev_1920x925.avif";
+import Punch_ev_mobile from "../../assets/documents/Punch.ev_1080_1300.avif";
 
 //nexon.ev image
 
@@ -26,6 +25,8 @@ import flame_red_nexon_ev from "../../assets/images/home-nexon-ev/FlameRed--left
 import intensi_teal from "../../assets/images/home-nexon-ev/IntensiTeal-left-threeforth.avif";
 import oxide from "../../assets/images/home-nexon-ev/Oxide-left-threeforth.avif";
 import pristine_white_nexon_ev from "../../assets/images/home-nexon-ev/PrestineWhite-left-threeforth.avif";
+import Nexon_ev_desktop from "../../assets/documents/Nexon.ev_1920x925.avif";
+import Nexon_ev_mobile from "../../assets/documents/Nexon.ev_1080_1300.avif";
 
 //ev tiago
 import arizonablue from "../../assets/images/home-tiago-ev/arizonablue-0.avif";
@@ -34,42 +35,41 @@ import daytonagrey from "../../assets/images/home-tiago-ev/daytonagrey-0.avif";
 import pristinewhite from "../../assets/images/home-tiago-ev/pristinewhite-0.avif";
 import supernovacopper from "../../assets/images/home-tiago-ev/supernovacopper-0.avif";
 import tealblue from "../../assets/images/home-tiago-ev/tealblue-0.avif";
+import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
+import Tiago_ev_mobile from "../../assets/documents/Tiago.ev_1080_1300.avif";
 
 export const slidesDesktop = [
   {
-    image:
-      "https://s7ap1.scene7.com/is/image/tatamotors/curvv-web-banner?$BA-1920-925-D$&fit=crop&fmt=avif-alpha",
+    image: Punch_ev_desktop,
     price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
+    title: "Punch.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
   },
+  // {
+  //   image: "../../src/assets/documents/exterior-video.mp4",
+  //   price: "Price starts at ₹9.99 Lakh*",
+  //   title: "CURVV",
+  //   description: "Shaped For You",
+  //   url: "https://cars.tatamotors.com/curvv/ice.html",
+  // },
+  // {
+  //   image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
+  //   price: "Price starts at ₹9.99 Lakh*",
+  //   title: "CURVV",
+  //   description: "Shaped For You",
+  //   url: "https://cars.tatamotors.com/curvv/ice.html",
+  // },
   {
-    image: "../../src/assets/documents/exterior-video.mp4",
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
-  },
-  {
-    image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
-  },
-  {
-    image:
-      "https://s7ap1.scene7.com/is/image/tatamotors/v2-safari?$BA-1920-925-D$&fit=crop&fmt=avif-alpha",
-    title: "SAFARI",
+    image: Tiago_ev_desktop,
+    title: "Tiago.ev",
     description: "Reclaim Your Life",
     url: "https://cars.tatamotors.com/safari.html",
   },
   {
-    image:
-      "https://s7ap1.scene7.com/is/image/tatamotors/home-banner-second?$BA-1920-925-D$&fit=crop&fmt=avif-alpha",
+    image: Nexon_ev_desktop,
     price: "Price starts at ₹7.99 Lakh*",
-    title: "NEXON",
+    title: "Nexon.ev",
     description: "Drive The Future",
     url: "https://cars.tatamotors.com/nexon.html",
   },
@@ -77,32 +77,30 @@ export const slidesDesktop = [
 
 export const slidesMobile = [
   {
-    image:
-      "https://s7ap1.scene7.com/is/image/tatamotors/curvv-mobile-banner?$BM-1080-1300-M$&fit=crop&fmt=avif-alpha",
+    image: Punch_ev_mobile,
     price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
+    title: "Punch.ev",
+    description: "Shaped For You",
+    url: "https://cars.tatamotors.com/curvv/ice.html",
+  },
+  // {
+  //   image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
+  //   price: "Price starts at ₹9.99 Lakh*",
+  //   title: "CURVV",
+  //   description: "Shaped For You",
+  //   url: "https://cars.tatamotors.com/curvv/ice.html",
+  // },
+  {
+    image: Tiago_ev_mobile,
+    price: "Price starts at ₹9.99 Lakh*",
+    title: "Tiago.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
   },
   {
-    image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
+    image: Nexon_ev_mobile,
     price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
-  },
-  {
-    image: "../../src/assets/documents/Welcome-Drls.mp4",
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
-  },
-  {
-    image:
-      "https://s7ap1.scene7.com/is/image/tatamotors/curvv-mobile-banner?$BM-1080-1300-M$&fit=crop&fmt=avif-alpha",
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "CURVV",
+    title: "Nexon.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
   },
@@ -166,7 +164,6 @@ export const nexonEvColorVariation = {
       imageUrl: daytona_grey_nexon_ev,
       color: "#494D4E",
     },
-
   ],
   featureImg: {
     prod_1: feature_01_nexon_ev,
@@ -212,7 +209,7 @@ export const TiagoevColorVariation = {
 };
 
 export const testDriveCard = {
-  imageSrc: digital_showroom_6,
+  imageSrc: Schedule_Test_Drive,
   title: "Schedule a Test Drive",
   description:
     "We know you'll love our vehicles which is why you can try them now for an hour, a day, or a weekend. When you decide this is the car for you, you can buy it online and it's yours.",
@@ -241,4 +238,3 @@ export const bookService = {
   imageTablet: BrandStoryBanner,
   imageDesktop: BrandStoryBanner,
 };
-

@@ -39,8 +39,9 @@ import electric_tailgat_release_safety from "../../../assets/images/overview-tia
 import rear_seats_3_point from "../../../assets/images/overview-tiago-ev/safety/rear-seats-3-point.jpeg";
 import i_tpms from "../../../assets/images/overview-tiago-ev/safety/i-tpms.jpeg";
 import product_safety from "../../../assets/images/overview-tiago-ev/safety/product-safety.jpeg";
-import find_a_dealership_banner from "../../../assets/images/overview-tiago-ev/find-a-dealership-banner-1228-490.jpeg";
-import book_a_test_drive from "../../../assets/images/overview-tiago-ev/book-a-test-drive-614-400.avif";
+// import find_a_dealership_banner from "../../../assets/images/overview-tiago-ev/find-a-dealership-banner-1228-490.jpeg";
+import Tiago_ev_614x400 from "../../../assets/images/overview-tiago-ev/Tiago.ev_614x400.avif";
+import Taigo_ev_dealer from "../../../assets/images/overview-tiago-ev/614x245-Taigo.ev.avif";
 
 async function loadView360Images() {
   const colors = {
@@ -478,7 +479,7 @@ export const tiagoevsafetyTabFeature = {
 };
 
 export const tiagoevFindDealer = {
-  backgroundImage: find_a_dealership_banner,
+  backgroundImage: Taigo_ev_dealer,
   title: "Find Dealership",
   description:
     "Find a Tata Motors car dealership nearest to you, using the dealer locator.",
@@ -488,7 +489,7 @@ export const tiagoevFindDealer = {
 };
 
 export const tiagoevtestDriveCard = {
-  imageSrc: book_a_test_drive,
+  imageSrc: Tiago_ev_614x400,
   title: "Schedule a Test Drive",
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
@@ -497,7 +498,7 @@ export const tiagoevtestDriveCard = {
 };
 
 export const tiagoevCompare = {
-  imageSrc: book_a_test_drive,
+  imageSrc: Tiago_ev_614x400,
   title: "Compare",
   description:
     "Use our compare tool to find the best model for you and your family.",

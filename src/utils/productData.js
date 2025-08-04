@@ -1,4 +1,6 @@
-import tiagoBrochure from "../assets/documents/tiago-brochure.pdf";
+import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
+import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
+import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
 
 import nexon_ev_knowmore from "../assets/images/overview-nexon-ev/know-more.avif";
 
@@ -32,7 +34,11 @@ import {
   nexonevTechnologySliderFeature,
   nexonEvtestDriveCard,
 } from "./ev/nexon.ev/overview";
-import { nexonEvPriceFilerForm, nexonEvPriceHeroBanner, nexonEvTestDrive2 } from "./ev/nexon.ev/price";
+import {
+  nexonEvPriceFilerForm,
+  nexonEvPriceHeroBanner,
+  nexonEvTestDrive2,
+} from "./ev/nexon.ev/price";
 import { nexonEvFindDealer, nexonEvSpecsHeroBanner } from "./ev/nexon.ev/specs";
 import {
   generatePunchEvCarsData,
@@ -84,8 +90,6 @@ import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
 // ev
 
 const productData = {
-
-
   punchEv: {
     overview: {
       carColorVariation: generatePunchEvCarsData,
@@ -113,23 +117,23 @@ const productData = {
       testDriveCard: punchEvtestDriveCard,
       findDealer: punchEvFindDealer,
       compareCard: punchEvCompare,
-
     },
     specs: {
       heroBanner: "",
-      findDealer: "",
-      compareCard: "",
+      findDealer: punchEvFindDealer,
+      testDriveCard: punchEvtestDriveCard,
+      compareCard: punchEvCompare,
     },
     price: {
-      heroBanner: "",
-      knowMoreImg: "",
-      priceFilerForm: "",
-      compareCard: "",
-      testDrive2: "",
+      // heroBanner: nexonEvPriceHeroBanner,
+      knowMoreImg: nexon_ev_knowmore,
+      priceFilerForm: nexonEvPriceFilerForm,
+      compareCard: nexonEvCompare,
+      testDrive2: nexonEvTestDrive2,
     },
     compare: { findDealer: "" },
     brochure: {
-      file: "",
+      file: punchevBroucher,
     },
   },
 
@@ -160,7 +164,7 @@ const productData = {
       citiesData: nexonEvCitiesData,
       overviewVideoSection: nexonEvoverviewVideoSection,
       performanceHeroSlider: nexonEvperformanceHeroSlider,
-      performanceSliderFeature: nexonEvperformanceSliderFeature,
+      // performanceSliderFeature: nexonEvperformanceSliderFeature,
       performanceSliderFeature1: nexonEvperformanceSliderFeature1,
       performanceImageVideoSlider: nexonEvPerformanceImageVideoSlider,
       designVideoSection: nexonevdesignVideoSection,
@@ -183,7 +187,7 @@ const productData = {
     },
     compare: { findDealer: nexonEvFindDealer },
     brochure: {
-      file: tiagoBrochure,
+      file: nexonevBroucher,
     },
   },
 
@@ -217,18 +221,16 @@ const productData = {
       heroBanner: "",
       knowMoreImg: "",
       priceFilerForm: "",
-      compareCard: "",
-      testDrive2: "",
+      compareCard: tiagoevCompare,
+      testDrive2: tiagoevFindDealer,
     },
     compare: { findDealer: nexonEvFindDealer },
     brochure: {
-      file: tiagoBrochure,
+      file: tiagoevBroucher,
     },
   },
 };
 
-export const compareCarImageWithColors = {
-
-};
+export const compareCarImageWithColors = {};
 
 export default productData;

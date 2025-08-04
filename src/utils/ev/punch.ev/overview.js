@@ -195,14 +195,16 @@ export const punchEvdesignVideoSection3 = {
   topTitle: "Arcade.ev app suite~",
   heading: "App suite to personalize your in-car experience",
   subHeading: "",
-  videoUrl: "https://www.youtube.com/watch?v=qn4NLbpbtgY&list=TLGGNUyHi5X9xBkyNjA1MjAyNQ&t=14s&ab_channel=TATAev",
+  videoUrl:
+    "https://www.youtube.com/watch?v=qn4NLbpbtgY&list=TLGGNUyHi5X9xBkyNjA1MjAyNQ&t=14s&ab_channel=TATAev",
 };
 
 export const punchEvperformanceHeroSlider = {
   topTitle: "",
   heading: "powered by acti.ev",
   subHeading: "TATA.ev’s first pure EV architecture",
-  videoUrl: "https://www.youtube.com/embed/stbx4hIgXQA?controls=1&autoplay=1&loop=1&mute=1&playlist=stbx4hIgXQA&rel=0&enablejsapi=1",
+  videoUrl:
+    "https://www.youtube.com/embed/stbx4hIgXQA?controls=1&autoplay=1&loop=1&mute=1&playlist=stbx4hIgXQA&rel=0&enablejsapi=1",
 };
 
 export const punchEvPerformanceImageVideoSlider = {
@@ -222,15 +224,13 @@ export const punchEvPerformanceImageVideoSlider = {
     {
       imageUrl: beyond_power,
     },
-
-  ]
-}
+  ],
+};
 
 export const punchEvperformanceSliderFeature3 = {
   topTitle: "",
   heading: "Choose your Battery Pack ",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     [
       {
@@ -251,19 +251,16 @@ export const punchEvperformanceSliderFeature3 = {
 
 export const punchEvperformanceTabFeature = {
   heading: "Regenerative Braking",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     {
       title: "Multi Mode Regen",
-      description:
-        "4 Level on-demand regenerative braking",
+      description: "4 Level on-demand regenerative braking",
       imageUrl: Multi_Mode_Regen,
     },
     {
       title: "Paddle Shifters",
-      description:
-        "Enjoy regenerative braking control with Paddle Shifters.",
+      description: "Enjoy regenerative braking control with Paddle Shifters.",
       imageUrl: Paddle_Shifters,
     },
   ],
@@ -272,14 +269,12 @@ export const punchEvperformanceTabFeature = {
 export const punchEvperformanceSliderFeature4 = {
   topTitle: "",
   heading: "",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     [
       {
         title: "Multi Drive Modes - Eco, City, Sport",
-        description:
-          "Whatever your driving style, we've got you covered.",
+        description: "Whatever your driving style, we've got you covered.",
         imageUrl: muti_drive_mode,
       },
     ],
@@ -288,13 +283,11 @@ export const punchEvperformanceSliderFeature4 = {
 
 export const punchEvperformanceTabFeature1 = {
   heading: "Punch.ev Powertrain",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     {
       title: "Gen 2 Motor",
-      description:
-        "Where performance meets efficiency",
+      description: "Where performance meets efficiency",
       imageUrl: Electric_Motor,
     },
     {
@@ -330,22 +323,18 @@ export const punchEvPerformanceImageVideoSlider1 = {
     {
       imageUrl: Charging_Kv,
     },
-
-
   ],
   mobileSlides: [
     {
       imageUrl: Charging_Kv,
     },
-
-  ]
-}
+  ],
+};
 
 export const punchEvperformanceSliderFeature2 = {
   topTitle: "",
   heading: "",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     [
       {
@@ -379,13 +368,13 @@ export const punchEvperformanceSliderFeature2 = {
 export const punchEvTechnologySliderFeature = {
   topTitle: "Technology",
   heading: "Technology beyond boundaries",
-  subHeading:
-    "",
+  subHeading: "",
   content: [
     [
       {
         title: "26.03 cm Digital Cockpit",
-        description: "Stay informed with a Digital Cluster featuring in-built Navigation.",
+        description:
+          "Stay informed with a Digital Cluster featuring in-built Navigation.",
         imageUrl: digital_cluster,
       },
       {
@@ -402,32 +391,38 @@ export const punchEvTechnologySliderFeature = {
     [
       {
         title: "26.03 cm HD infotainment by HARMAN™",
-        description: "Enjoy an immersive experience with a 26.03 cm Cinematic Touchscreen Infotainment system.",
+        description:
+          "Enjoy an immersive experience with a 26.03 cm Cinematic Touchscreen Infotainment system.",
         imageUrl: infotainment_HARMAN,
       },
       {
         title: "Wireless Android Auto™ and Apple CarPlay™",
-        description: "Stay connected wirelessly with Android Auto and Apple CarPlay™.",
+        description:
+          "Stay connected wirelessly with Android Auto and Apple CarPlay™.",
         imageUrl: android_auto_new,
       },
       {
-        title: "Multiple Voice Assistants (“Hey TATA” ,Alexa, Siri, Google Assistant)",
+        title:
+          "Multiple Voice Assistants (“Hey TATA” ,Alexa, Siri, Google Assistant)",
         description: "",
         imageUrl: voice_assist_1,
       },
       {
         title: "Wireless Smart Phone Charger",
-        description: "Charge your devices without cords with a Wireless Charger.",
+        description:
+          "Charge your devices without cords with a Wireless Charger.",
         imageUrl: Wireless_Charging_new,
       },
       {
         title: "4 Speakers + 2 Tweeters",
-        description: "Immerse yourself in quality sound with a system featuring 4 Speakers and 2 Tweeters.",
+        description:
+          "Immerse yourself in quality sound with a system featuring 4 Speakers and 2 Tweeters.",
         imageUrl: four_speaker,
       },
       {
         title: "Alexa Car to Home",
-        description: "Connect seamlessly with home devices using Alexa for Multiple Voice Assistants.",
+        description:
+          "Connect seamlessly with home devices using Alexa for Multiple Voice Assistants.",
         imageUrl: alexa,
       },
     ],
@@ -528,7 +523,8 @@ export const punchEvcomfortSliderFeature = {
       },
       {
         title: "Front Ventilated Seats",
-        description: "Stay comfortable with Ventilated Seats providing a cool and pleasant driving experience.",
+        description:
+          "Stay comfortable with Ventilated Seats providing a cool and pleasant driving experience.",
         imageUrl: ventilated_seats_three,
       },
       {
@@ -538,19 +534,22 @@ export const punchEvcomfortSliderFeature = {
       },
       {
         title: "90 degree Opening Doors",
-        description: "Experience easy entry and exit with Doors that open wide at a 90o angle.",
+        description:
+          "Experience easy entry and exit with Doors that open wide at a 90o angle.",
         imageUrl: deadtop_opendoor_copy_resize,
       },
       {
         title: "Voice Assisted Electric Sunroof",
-        description: "Let in natural light with an Electric Sunroof, enhancing the openness inside your vehicle.",
+        description:
+          "Let in natural light with an Electric Sunroof, enhancing the openness inside your vehicle.",
         imageUrl: sunroof_with_voice_assistance_control,
       },
     ],
     [
       {
         title: "Cruise Control",
-        description: "Enjoy relaxed driving with Cruise Control for long journeys.",
+        description:
+          "Enjoy relaxed driving with Cruise Control for long journeys.",
         imageUrl: cruise_control,
       },
       {
@@ -560,7 +559,8 @@ export const punchEvcomfortSliderFeature = {
       },
       {
         title: "Auto Dimming IRVM",
-        description: "Drive comfortably with the Auto-Dimming Inside Rear-View Mirror, adjusting to light conditions.",
+        description:
+          "Drive comfortably with the Auto-Dimming Inside Rear-View Mirror, adjusting to light conditions.",
         imageUrl: auto_dimmin_irvm_newone,
       },
       {
@@ -570,7 +570,8 @@ export const punchEvcomfortSliderFeature = {
       },
       {
         title: "Illuminated Cooled Glovebox",
-        description: "Keep things cool with the Cooled Glove Box ensuring that every drive is a refreshing experience.",
+        description:
+          "Keep things cool with the Cooled Glove Box ensuring that every drive is a refreshing experience.",
         imageUrl: cooled_glovebox_one,
       },
     ],
@@ -588,10 +589,10 @@ export const punchEvtestDriveCard = {
 
 export const punchEvFindDealer = {
   backgroundImage: find_a_dealer,
-  title: "Find Dealership",
+  title: "Schedule a Test Drive",
   description:
-    "Find a Tata Motors car dealerships nearest to you, using the dealer locator.",
-  buttonText: "Find Now",
+    "We know you will love our cars, which is why you can book a test drive online at the nearest dealership",
+  buttonText: "Schedule Now",
   buttonLink: "/dealer-locator",
 };
 
@@ -711,21 +712,21 @@ export const punchPerformanceStatsOverview = [
   {
     title: "Range",
     value: "365#",
-    unit: "Km"
+    unit: "Km",
   },
   {
     title: "Fast Charge",
     value: "56▲",
-    unit: "mins (with 70kW DC Fast Charger)"
+    unit: "mins (with 70kW DC Fast Charger)",
   },
   {
     title: "0 to 100 kmph",
     value: "9.5^",
-    unit: "sec"
+    unit: "sec",
   },
   {
     title: "Safety",
     value: "5-star rated safety",
-    unit: ""
-  }
+    unit: "",
+  },
 ];
