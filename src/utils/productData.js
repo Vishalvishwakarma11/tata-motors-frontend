@@ -1,4 +1,4 @@
-import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
+// import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
 import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
 import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
 
@@ -226,7 +226,7 @@ const productData = {
     },
     compare: { findDealer: nexonEvFindDealer },
     brochure: {
-      file: tiagoevBroucher,
+      // file: tiagoevBroucher,
     },
   },
 };
