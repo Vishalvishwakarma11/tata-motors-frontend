@@ -1,6 +1,14 @@
 import dealerfinder_nexon_ev from "../../../assets/images/overview-nexon-ev/find-dealership-1.avif";
 import test_drive_nexonev from "../../../assets/images/overview-nexon-ev/book-a-test-drive-2.avif";
 import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.webp";
+import punchspec from "../../../assets/images/overview-punch-ev/1440x500_Punch.ev.avif";
+
+export const punchevSpecsHeroBanner = {
+  title: "Specifications",
+  subtitle: "Taigo.ev",
+  imageMobile: punchspec,
+  imageDesktop: punchspec,
+};
 export const punchEvFindDealer = {
   backgroundImage: dealerfinder_nexon_ev,
   title: "Find Dealership",

@@ -87,6 +87,8 @@ import {
   tiagoevtestDriveCard,
 } from "./ev/tiago.ev/overview";
 import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
+import { punchevSpecsHeroBanner } from "./ev/punch.ev/specs";
+import { tiagoEvFindDealer } from "./ev/tiago.ev/compare";
 // ev
 
 const productData = {
@@ -119,7 +121,7 @@ const productData = {
       compareCard: punchEvCompare,
     },
     specs: {
-      heroBanner: "",
+      heroBanner: punchevSpecsHeroBanner,
       findDealer: punchEvFindDealer,
       testDriveCard: punchEvtestDriveCard,
       compareCard: punchEvCompare,
@@ -224,7 +226,7 @@ const productData = {
       compareCard: tiagoevCompare,
       testDrive2: tiagoevFindDealer,
     },
-    compare: { findDealer: nexonEvFindDealer },
+    compare: { findDealer: tiagoEvFindDealer },
     brochure: {
       file: tiagoevBroucher,
     },
