@@ -43,7 +43,7 @@ import Multi_Mode_Regen from "../../../assets/images/overview-punch-ev/performan
 import Paddle_Shifters from "../../../assets/images/overview-punch-ev/performance/paddle-shifters-new.avif";
 import muti_drive_mode from "../../../assets/images/overview-punch-ev/performance/muti-drive-mode.avif";
 import Electric_Motor from "../../../assets/images/overview-punch-ev/performance/Electric-Motor.avif";
-import Battery_new from "../../../assets/images/overview-punch-ev/performance/Battery-new.avif";
+import Battery_new from "../../../assets/images/overview-punch-ev/performance/battery-new.avif";
 import Ziptron_Architecture from "../../../assets/images/overview-punch-ev/performance/Ziptron-architecture.avif";
 import Ziptron_Architecture_1 from "../../../assets/images/overview-punch-ev/performance/Ziptron-architecture-1.avif";
 import Charging_Kv from "../../../assets/images/overview-punch-ev/performance/Charging_Kv.avif";
