@@ -1,5 +1,3 @@
-import feature_01_nexon_ev from "../../assets/images/home-punch-ev/feature_01_punch_ev.avif";
-import feature_02_nexon_ev from "../../assets/images/home-punch-ev/feature_02_punch_ev.avif";
 // import digital_showroom_6 from "../../assets/images/overview-tiago-ev/book-a-test-drive-614-400.avif";
 import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Drive.avif";
 import {
@@ -13,7 +11,7 @@ import FearlessRed_punch_ev from "../../assets/images/home-punch-ev/FearlessRed.
 import Oxidegrey_punch_ev from "../../assets/images/home-punch-ev/Oxidegrey.avif";
 import PrestineWhite_punch_ev from "../../assets/images/home-punch-ev/PrestineWhite.avif";
 import SeaweedGreen_punch_ev from "../../assets/images/home-punch-ev/SeaweedGreen.avif";
-import feature_01_punch_ev from "../../assets/images/home-punch-ev/feature_01_punch_ev.avif";
+import Punch_ev_Feature from "../../assets/images/home-punch-ev/Punch.ev_Feature Image small_500x300.avif";
 import feature_02_punch_ev from "../../assets/images/home-punch-ev/feature_02_punch_ev.avif";
 import Punch_ev_desktop from "../../assets/documents/Punch.ev_1920x925.avif";
 import Punch_ev_mobile from "../../assets/documents/Punch.ev_1080_1300.avif";
@@ -27,6 +25,8 @@ import oxide from "../../assets/images/home-nexon-ev/Oxide-left-threeforth.avif"
 import pristine_white_nexon_ev from "../../assets/images/home-nexon-ev/PrestineWhite-left-threeforth.avif";
 import Nexon_ev_desktop from "../../assets/documents/Nexon.ev_1920x925.avif";
 import Nexon_ev_mobile from "../../assets/documents/Nexon.ev_1080_1300.avif";
+import Nexonev_728x300 from "../../assets/images/home-nexon-ev/Nexon.ev_728x300.avif";
+import Nexonev_Feature from "../../assets/images/home-nexon-ev/Nexon.ev_Feature Image small_500x300.avif";
 
 //ev tiago
 import arizonablue from "../../assets/images/home-tiago-ev/arizonablue-0.avif";
@@ -37,6 +37,8 @@ import supernovacopper from "../../assets/images/home-tiago-ev/supernovacopper-0
 import tealblue from "../../assets/images/home-tiago-ev/tealblue-0.avif";
 import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
 import Tiago_ev_mobile from "../../assets/documents/Tiago.ev_1080_1300.avif";
+import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/Tiago.ev_728x300.avif";
+import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
 
 export const slidesDesktop = [
   {
@@ -134,7 +136,7 @@ export const punchEvColorVariation = {
     },
   ],
   featureImg: {
-    prod_1: feature_01_punch_ev,
+    prod_1: Punch_ev_Feature,
     prod_2: feature_02_punch_ev,
   },
 };
@@ -166,8 +168,8 @@ export const nexonEvColorVariation = {
     },
   ],
   featureImg: {
-    prod_1: feature_01_nexon_ev,
-    prod_2: feature_02_nexon_ev,
+    prod_1: Nexonev_Feature,
+    prod_2: Nexonev_728x300,
   },
 };
 
@@ -203,8 +205,8 @@ export const TiagoevColorVariation = {
     },
   ],
   featureImg: {
-    prod_1: feature_01_nexon_ev,
-    prod_2: feature_02_nexon_ev,
+    prod_1: Tiago_ev_Feature,
+    prod_2: Tiago_ev_728x300,
   },
 };
 

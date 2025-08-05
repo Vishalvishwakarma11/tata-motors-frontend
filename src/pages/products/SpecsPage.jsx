@@ -30,7 +30,7 @@ const SpecsPage = () => {
       dispatch(
         fetchCarModelsVersionSpecs({
           modelName: productName,
-          modelType: "ICE",
+          modelType: "EV",
         })
       );
     }
