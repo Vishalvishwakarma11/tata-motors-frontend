@@ -226,7 +226,7 @@ const productData = {
     },
     compare: { findDealer: nexonEvFindDealer },
     brochure: {
-      // file: tiagoevBroucher,
+      file: tiagoevBroucher,
     },
   },
 };
