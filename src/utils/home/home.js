@@ -23,7 +23,7 @@ import flame_red_nexon_ev from "../../assets/images/home-nexon-ev/FlameRed--left
 import intensi_teal from "../../assets/images/home-nexon-ev/IntensiTeal-left-threeforth.avif";
 import oxide from "../../assets/images/home-nexon-ev/Oxide-left-threeforth.avif";
 import pristine_white_nexon_ev from "../../assets/images/home-nexon-ev/PrestineWhite-left-threeforth.avif";
-import Nexon_ev_desktop from "../../assets/documents/Nexon.ev_1920x925.avif";
+import Nexon_ev_desktop from "../../assets/documents/3_Nexon.ev_1920x925.avif";
 import Nexon_ev_mobile from "../../assets/documents/Nexon.ev_1080_1300.avif";
 import Nexonev_728x300 from "../../assets/images/home-nexon-ev/Nexon.ev_728x300.avif";
 import Nexonev_Feature from "../../assets/images/home-nexon-ev/Nexon.ev_Feature Image small_500x300.avif";
@@ -37,7 +37,7 @@ import supernovacopper from "../../assets/images/home-tiago-ev/supernovacopper-0
 import tealblue from "../../assets/images/home-tiago-ev/tealblue-0.avif";
 import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
 import Tiago_ev_mobile from "../../assets/documents/Tiago.ev_1080_1300.avif";
-import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/Tiago.ev_728x300.avif";
+import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/2-Tiago.ev_728x300.avif";
 import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
 
 export const slidesDesktop = [
