@@ -40,7 +40,7 @@ import beyond_power from "../../../assets/images/overview-punch-ev/performance/b
 import lr_mr from "../../../assets/images/overview-punch-ev/performance/lr-mr.avif";
 import lr_mr_one from "../../../assets/images/overview-punch-ev/performance/lr_mr_one.avif";
 import Multi_Mode_Regen from "../../../assets/images/overview-punch-ev/performance/Multi-Mode-Regen-New.avif";
-import Paddle_Shifters from "../../../assets/images/overview-punch-ev/performance/Paddle-Shifters-new.avif";
+import Paddle_Shifters from "../../../assets/images/overview-punch-ev/performance/paddle-shifters-new.avif";
 import muti_drive_mode from "../../../assets/images/overview-punch-ev/performance/muti-drive-mode.avif";
 import Electric_Motor from "../../../assets/images/overview-punch-ev/performance/Electric-Motor.avif";
 import Battery_new from "../../../assets/images/overview-punch-ev/performance/Battery-new.avif";
