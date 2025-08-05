@@ -1,5 +1,5 @@
-// export const BASE_URL = "http://192.168.5.192:8080/"; // local
-export const BASE_URL = "https://backend.tmsa.ottokonnect.com/";
+export const BASE_URL = "http://192.168.5.193:8080/"; // local
+// export const BASE_URL = "https://backend.tmsa.ottokonnect.com/";
 
 export const ENDPOINT = {
   MODELS: "model",

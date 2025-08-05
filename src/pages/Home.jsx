@@ -35,7 +35,7 @@ const Home = () => {
         console.timeEnd(timerLabel);
 
         if (timerLabel == "generateNexonEvCarsData") {
-          console.log(data, "evdata");
+          // console.log(data, "evdata");
         }
 
         if (data) {
