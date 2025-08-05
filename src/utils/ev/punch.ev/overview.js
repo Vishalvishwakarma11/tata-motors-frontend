@@ -68,7 +68,7 @@ import air_purifier_with_aqi_display_new from "../../../assets/images/overview-p
 import auto_dimmin_irvm_newone from "../../../assets/images/overview-punch-ev/comfort/auto_dimmin_irvm_newone.avif";
 import boot_space_one from "../../../assets/images/overview-punch-ev/comfort/boot_space_one.avif";
 import cooled_glovebox_one from "../../../assets/images/overview-punch-ev/comfort/cooled_glovebox_one.avif";
-import cruise_control from "../../../assets/images/overview-punch-ev/comfort/cruise_control.avif";
+import cruise_control from "../../../assets/images/overview-punch-ev/comfort/Cruise_Control.avif";
 import deadtop_opendoor_copy_resize from "../../../assets/images/overview-punch-ev/comfort/deadtop_opendoor_copy_resize.avif";
 import rain_sensing_wipers_two from "../../../assets/images/overview-punch-ev/comfort/rain_sensing_wipers_two.avif";
 import sunroof_with_voice_assistance_control from "../../../assets/images/overview-punch-ev/comfort/sunroof_with_voice_assistance_control.avif";
