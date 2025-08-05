@@ -1,7 +1,7 @@
 import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.webp";
 import schedule_test_drive from "../../../assets/images/overview-punch-ev/schedule_test_drive.avif";
 import find_a_dealer from "../../../assets/images/overview-punch-ev/find_a_dealer.avif";
-import frunk from "../../../assets/images/overview-punch-ev/design/frunk.avif";
+import frunk from "../../../assets/images/overview-punch-ev/design/Frunk.avif";
 import smart_digital_drls_one from "../../../assets/images/overview-punch-ev/design/smart_digital_drls_one.mp4";
 
 // Design 1st section
