@@ -1,60 +1,60 @@
-import nexon_ev_m_banner from "../../../assets/images/overview-nexon-ev/price-banner.avif";
-import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/price-banner.avif";
+import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/1440x500_nexon.ev.avif";
+// import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/1440x500_nexon.ev.avif";
 import test_drive_img_2 from "../../../assets/images/overview-nexon-ev/test-drive-price-banner-nexon-ev.avif";
 
 export const nexonEvPriceHeroBanner = {
-    title: "Price",
-    subtitle: "Nexon.ev",
-    imageMobile: nexon_ev_m_banner,
-    imageDesktop: nexon_ev_banner,
+  title: "Price",
+  subtitle: "Nexon.ev",
+  imageDesktop: nexon_ev_banner,
+  imageMobile: nexon_ev_banner,
 };
 
 export const nexonEvPriceFilerForm = {
-    fuelType: {
-        fieldName: ["Petrol/Ethanol", "Diesel"],
-        fieldType: "radio",
-    },
-    transmissionType: {
-        fieldName: ["7 Speed DCA", "6 Speed MT"],
-        fieldType: "radio",
-    },
-    edition: {
-        fieldName: ["Standard", "Dark"],
-        fieldType: "checkbox",
-    },
-    priceRange: {
-        start: "9",
-        end: "20",
-    },
+  fuelType: {
+    fieldName: ["Petrol/Ethanol", "Diesel"],
+    fieldType: "radio",
+  },
+  transmissionType: {
+    fieldName: ["7 Speed DCA", "6 Speed MT"],
+    fieldType: "radio",
+  },
+  edition: {
+    fieldName: ["Standard", "Dark"],
+    fieldType: "checkbox",
+  },
+  priceRange: {
+    start: "9",
+    end: "20",
+  },
 };
 
 export const filerData = [
-    {
-        heading: "",
-        featurePoints: ["asdfsa", "Sadf", "dsfsd"],
-    },
-    {
-        heading: "",
-        featurePoints: ["asdfsa", "Sadf", "dsfsd"],
-    },
-    {
-        heading: "",
-        featurePoints: ["asdfsa", "Sadf", "dsfsd"],
-    },
+  {
+    heading: "",
+    featurePoints: ["asdfsa", "Sadf", "dsfsd"],
+  },
+  {
+    heading: "",
+    featurePoints: ["asdfsa", "Sadf", "dsfsd"],
+  },
+  {
+    heading: "",
+    featurePoints: ["asdfsa", "Sadf", "dsfsd"],
+  },
 ];
 
 export const financeSupportCard = {
-    imageUrl: "url",
+  imageUrl: "url",
 };
 export const compareCard = {
-    imageUrl: "url",
+  imageUrl: "url",
 };
 
 export const nexonEvTestDrive2 = {
-    backgroundImage: test_drive_img_2,
-    title: "Schedule a Test Drive",
-    description:
-        "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
-    buttonText: "Schedule Now",
-    buttonLink: "/service",
+  backgroundImage: test_drive_img_2,
+  title: "Schedule a Test Drive",
+  description:
+    "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
+  buttonText: "Schedule Now",
+  buttonLink: "/service",
 };

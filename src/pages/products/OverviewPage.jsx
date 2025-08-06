@@ -28,11 +28,11 @@ const OverviewPage = () => {
     overviewbannnerDesk,
     overviewbannnerMob,
     carColorVariation,
-    overviewVideoSection,
     overviewVideoSection2,
     designVideoSection,
     designVideoSection2,
     designVideoSection3,
+    designBanner,
     designImageVideoSlider,
     designImageVideoSlider2,
     designSlidesData,
@@ -40,6 +40,7 @@ const OverviewPage = () => {
     safetySliderFeature,
     TechnologySliderFeature,
     performanceHeroSlider,
+    performanceHeroBanner,
     performanceSliderFeature,
     performanceSliderFeature1,
     performanceSliderFeature3,
@@ -71,8 +72,8 @@ const OverviewPage = () => {
     technologySliderFeature1,
     EvperformanceTabFeature,
     EvperformanceTabFeature1,
-
-    comfortHero,
+    designHeroBannersData,
+    overviewImageSection1,
     safetyHero1,
     safetyTabFeature1,
     comfortHeroSlider,
@@ -163,7 +164,13 @@ const OverviewPage = () => {
         </section>
       )}
 
-      {overviewVideoSection && (
+      {overviewImageSection1 && (
+        <section className="pt-[40px] pb-[40px]">
+          <AtlasPlatform textColor="#000000" data={overviewImageSection1} />
+        </section>
+      )}
+
+      {/* {overviewVideoSection && (
         <section
           id="video-slider-section"
           className="max-w-[1270px] mx-auto px-4 pt-[40px] pb-[40px]"
@@ -171,29 +178,21 @@ const OverviewPage = () => {
           <VideoSlider
             topTitle={overviewVideoSection.topTitle}
             title={overviewVideoSection.heading}
-            description={overviewVideoSection.subHeading}
+            description={overviewVideoSection.subHeading
             videoUrls={[overviewVideoSection.videoUrl]}
           />
         </section>
-      )}
-
-      {/* {performanceImageVideoSlider &&
-        performanceImageVideoSlider.desktopSlides &&
-        performanceImageVideoSlider.mobileSlides &&
-        performanceImageVideoSlider.desktopSlides.length > 0 &&
-        performanceImageVideoSlider.mobileSlides.length > 0 && (
-          <ProductVideoSlider
-            topTitle={performanceImageVideoSlider.topTitle}
-            title={performanceImageVideoSlider.heading}
-            description={performanceImageVideoSlider.subHeading}
-            slidesDesktop={performanceImageVideoSlider.desktopSlides}
-            slidesMobile={performanceImageVideoSlider.mobileSlides}
-          />
-        )} */}
+      )} */}
 
       {citiesData && (
         <section id="showroom-price" className="mx-auto">
           <ShowroomPrice citiesData={citiesData} />
+        </section>
+      )}
+
+      {designHeroBannersData && (
+        <section className="pt-[40px]">
+          <AtlasPlatform textColor="#000000" data={designHeroBannersData} />
         </section>
       )}
 
@@ -321,6 +320,12 @@ const OverviewPage = () => {
           />
         </section>
       )}
+      {/* performanceHeroBanner */}
+      {designBanner && (
+        <section className="py-[40px]">
+          <AtlasPlatform data={designBanner} />
+        </section>
+      )}
 
       {evInnovationSliderFeature?.content?.length > 0 && (
         <section className="w-full py-[40px]">
@@ -343,7 +348,7 @@ const OverviewPage = () => {
         </section>
       )}
 
-      {evInnovationVideoSection && (
+      {/* {evInnovationVideoSection && (
         <section className="max-w-[1270px] mx-auto px-4 pt-[40px]">
           <VideoSlider
             topTitle={evInnovationVideoSection.topTitle}
@@ -351,6 +356,12 @@ const OverviewPage = () => {
             // description={evInnovationVideoSection.subHeading}
             videoUrls={[evInnovationVideoSection.videoUrl]}
           />
+        </section>
+      )} */}
+
+      {evInnovationVideoSection && (
+        <section className="pt-[40px]">
+          <AtlasPlatform textColor="#000000" data={evInnovationVideoSection} />
         </section>
       )}
 
@@ -424,6 +435,13 @@ const OverviewPage = () => {
             videoUrls={[performanceHeroSlider.videoUrl]}
             titleColor="text-white"
           />
+        </section>
+      )}
+
+      {/* performanceHeroBanner */}
+      {performanceHeroBanner && (
+        <section className="py-[40px]">
+          <AtlasPlatform data={performanceHeroBanner} />
         </section>
       )}
 

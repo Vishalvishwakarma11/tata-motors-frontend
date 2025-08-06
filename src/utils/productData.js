@@ -1,6 +1,6 @@
-import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
-import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
 import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
+import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
+import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
 
 import nexon_ev_knowmore from "../assets/images/overview-nexon-ev/know-more.avif";
 
@@ -11,25 +11,20 @@ import {
   nexonEvComfortImageVideoSlider,
   nexonevComfortSliderFeature,
   nexonEvCompare,
-  // nexonevDesignSliderFeature,
+  nexonevdesignImageSection,
   nexonEvdesignSlidesData,
-  nexonevdesignVideoSection,
-  // nexonevdesignVideoSection2,
+  nexonevInnovationaImageSection,
   nexonevInnovationSliderFeature,
-  nexonevInnovationVideoSection,
-  nexonEvoverviewVideoSection,
-  // nexonevPerformanceHero,
+  nexonEvoverviewImageSection,
   nexonEvperformanceHeroSlider,
   nexonEvPerformanceImageVideoSlider,
   nexonEvperformanceSliderFeature,
-  // nexonevPerformanceSliderFeature,
   nexonEvperformanceSliderFeature1,
   nexonEvPerformanceStatsOverview,
   nexonevPerformanceTabFeature,
   nexonevPerformanceTabFeature1,
   nexonevSafetyHero,
   nexonevSafetySliderFeature,
-  // nexonevSaftySliderFeature,
   nexonevTechnology1SliderFeature,
   nexonevTechnologySliderFeature,
   nexonEvtestDriveCard,
@@ -46,15 +41,13 @@ import {
   punchEvCitiesData,
   punchEvcomfortSliderFeature,
   punchEvCompare,
+  punchEvdesignBanner,
   punchEvdesignImageVideoSlider2,
   punchEvdesignSlidesData,
   punchEvdesignVideoSection,
-  punchEvdesignVideoSection3,
   punchEvFindDealer,
-  // punchEvdesignVideoSection2,
   punchEvoverviewVideoSection,
   punchEvperformanceHeroSlider,
-  // punchEvperformanceSliderFeature,
   punchEvPerformanceImageVideoSlider,
   punchEvPerformanceImageVideoSlider1,
   punchEvperformanceSliderFeature2,
@@ -67,6 +60,8 @@ import {
   punchEvtestDriveCard,
   punchPerformanceStatsOverview,
 } from "./ev/punch.ev/overview";
+import { punchevSpecsHeroBanner } from "./ev/punch.ev/specs";
+import { tiagoEvFindDealer } from "./ev/tiago.ev/compare";
 import {
   generateTiagoevCarsData,
   loadtiagoEvCityOutdoor,
@@ -87,9 +82,6 @@ import {
   tiagoevtestDriveCard,
 } from "./ev/tiago.ev/overview";
 import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
-import { punchevSpecsHeroBanner } from "./ev/punch.ev/specs";
-import { tiagoEvFindDealer } from "./ev/tiago.ev/compare";
-// ev
 
 const productData = {
   punchEv: {
@@ -101,8 +93,7 @@ const productData = {
       safetySliderFeature: punchEvsafetySliderFeature,
       citiesData: punchEvCitiesData,
       designVideoSection: punchEvdesignVideoSection,
-      // designVideoSection2: punchEvdesignVideoSection2,
-      designVideoSection3: punchEvdesignVideoSection3,
+      designBanner: punchEvdesignBanner,
       designSlidesData: punchEvdesignSlidesData,
       designImageVideoSlider2: punchEvdesignImageVideoSlider2,
       performanceHeroSlider: punchEvperformanceHeroSlider,
@@ -111,7 +102,6 @@ const productData = {
       performanceSliderFeature3: punchEvperformanceSliderFeature3,
       evPerformanceSliderFeature1: punchEvperformanceSliderFeature4,
       evPerformanceSliderFeature2: punchEvperformanceSliderFeature2,
-      // performanceSliderFeature1: punchEvperformanceSliderFeature1,
       TechnologySliderFeature: punchEvTechnologySliderFeature,
       EvperformanceTabFeature: punchEvperformanceTabFeature,
       EvperformanceTabFeature1: punchEvperformanceTabFeature1,
@@ -127,11 +117,9 @@ const productData = {
       compareCard: punchEvCompare,
     },
     price: {
-      // heroBanner: nexonEvPriceHeroBanner,
-      knowMoreImg: nexon_ev_knowmore,
       priceFilerForm: nexonEvPriceFilerForm,
       compareCard: nexonEvCompare,
-      testDrive2: nexonEvTestDrive2,
+      testDrive2: punchEvFindDealer,
     },
     compare: { findDealer: "" },
     brochure: {
@@ -142,20 +130,13 @@ const productData = {
   nexonEv: {
     overview: {
       carColorVariation: generateNexonEvCarsData,
-      // designVideoSection2: nexonevdesignVideoSection2,
-      // DesignSliderFeature: nexonevDesignSliderFeature,
-      DesignVideoSection: nexonevdesignVideoSection,
       evInnovationSliderFeature: nexonevInnovationSliderFeature,
-      evInnovationVideoSection: nexonevInnovationVideoSection,
+      evInnovationVideoSection: nexonevInnovationaImageSection,
       TechnologySliderFeature: nexonevTechnologySliderFeature,
       evTechnology1SliderFeature: nexonevTechnology1SliderFeature,
-      // safetySliderFeature: nexonevSaftySliderFeature,
-
-      // safetyHero: nexonevComfortHero,
-      // PerformanceHero: nexonevPerformanceHero,
       evPerformanceTabFeature: nexonevPerformanceTabFeature,
       evPerformanceTabFeature1: nexonevPerformanceTabFeature1,
-      // PerformanceSliderFeature: nexonevPerformanceSliderFeature,
+      overviewImageSection: nexonEvoverviewImageSection,
 
       dayNight: loadnexonEvCityOutdoor,
       evPerformanceStatsOverview: nexonEvPerformanceStatsOverview,
@@ -164,13 +145,12 @@ const productData = {
       comfortSliderFeature: nexonevComfortSliderFeature,
       performanceSliderFeature: nexonEvperformanceSliderFeature,
       citiesData: nexonEvCitiesData,
-      overviewVideoSection: nexonEvoverviewVideoSection,
-      performanceHeroSlider: nexonEvperformanceHeroSlider,
-      // performanceSliderFeature: nexonEvperformanceSliderFeature,
+      overviewImageSection1: nexonEvoverviewImageSection,
+      performanceHeroBanner: nexonEvperformanceHeroSlider,
       performanceSliderFeature1: nexonEvperformanceSliderFeature1,
       performanceImageVideoSlider: nexonEvPerformanceImageVideoSlider,
-      designVideoSection: nexonevdesignVideoSection,
       designSlidesData: nexonEvdesignSlidesData,
+      designHeroBannersData: nexonevdesignImageSection,
       comfortHeroSlider: nexonEvComfortImageVideoSlider,
       testDriveCard: nexonEvtestDriveCard,
       compareCard: nexonEvCompare,
