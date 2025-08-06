@@ -40,7 +40,8 @@ import rear_seats_3_point from "../../../assets/images/overview-tiago-ev/safety/
 import i_tpms from "../../../assets/images/overview-tiago-ev/safety/i-tpms.jpeg";
 import product_safety from "../../../assets/images/overview-tiago-ev/safety/product-safety.jpeg";
 // import find_a_dealership_banner from "../../../assets/images/overview-tiago-ev/find-a-dealership-banner-1228-490.jpeg";
-import Tiago_ev_614x400 from "../../../assets/images/overview-tiago-ev/Tiago.ev_614x400.avif";
+import Tiago_ev_614x400 from "../../../assets/images/overview-tiago-ev/compare.avif";
+import Tiago_ev_testdrive from "../../../assets/images/overview-tiago-ev/Tiago.ev_614x400.avif";
 import Taigo_ev_dealer from "../../../assets/images/overview-tiago-ev/614x245-Taigo.ev.avif";
 
 async function loadView360Images() {
@@ -489,7 +490,7 @@ export const tiagoevFindDealer = {
 };
 
 export const tiagoevtestDriveCard = {
-  imageSrc: Tiago_ev_614x400,
+  imageSrc: Tiago_ev_testdrive,
   title: "Schedule a Test Drive",
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",

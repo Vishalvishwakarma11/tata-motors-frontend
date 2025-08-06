@@ -1,11 +1,12 @@
-import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.webp";
-import schedule_test_drive from "../../../assets/images/overview-punch-ev/schedule_test_drive.avif";
+import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.avif";
+import schedule_test_drive from "../../../assets/images/overview-punch-ev/Punch.ev_614x400.avif";
 import find_a_dealer from "../../../assets/images/overview-punch-ev/find_a_dealer.avif";
 import frunk from "../../../assets/images/overview-punch-ev/design/Frunk.avif";
 import smart_digital_drls_one from "../../../assets/images/overview-punch-ev/design/smart_digital_drls_one.mp4";
 
 // Design 1st section
 import Auto_LED_Projector_Headlamps from "../../../assets/images/overview-punch-ev/design/Auto LED Projector Headlamps.avif";
+import PuncnEv_arcade from "../../../assets/images/overview-punch-ev/design/Puncn.ev_arcade.avif";
 import Sequential_Front_Side_Indicators from "../../../assets/images/overview-punch-ev/design/Sequential Front Side Indicators.avif";
 import Front_LED_Fog_Lamps_with_Cornering_Function from "../../../assets/images/overview-punch-ev/design/Front LED Fog Lamps with Cornering Function.avif";
 import Electric_Front_Charging_Lid from "../../../assets/images/overview-punch-ev/design/Electric Front Charging Lid.avif";
@@ -191,12 +192,11 @@ export const punchEvdesignImageVideoSlider2 = {
   ],
 };
 
-export const punchEvdesignVideoSection3 = {
+export const punchEvdesignBanner = {
   topTitle: "Arcade.ev app suite~",
   heading: "App suite to personalize your in-car experience",
   subHeading: "",
-  videoUrl:
-    "https://www.youtube.com/watch?v=qn4NLbpbtgY&list=TLGGNUyHi5X9xBkyNjA1MjAyNQ&t=14s&ab_channel=TATAev",
+  imageUrl: PuncnEv_arcade,
 };
 
 export const punchEvperformanceHeroSlider = {
