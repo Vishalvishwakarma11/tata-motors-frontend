@@ -1,7 +1,7 @@
 
 import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
 import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
-import tiagoevBroucher from "../assets/documents/TiagoEv_Brochure_2025.pdf";
+import tiagoevBroucher from "../assets/documents/TiagoEV_Brochure_2025.pdf";
 
 import nexon_ev_knowmore from "../assets/images/overview-nexon-ev/know-more.avif";
 
