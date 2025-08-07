@@ -82,6 +82,11 @@ import {
   tiagoevtestDriveCard,
 } from "./ev/tiago.ev/overview";
 import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
+import {
+  nexonEvColorVariation,
+  punchEvColorVariation,
+  TiagoevColorVariation,
+} from "./home/home";
 
 const productData = {
   punchEv: {
@@ -213,6 +218,22 @@ const productData = {
   },
 };
 
-export const compareCarImageWithColors = {};
+export const compareCarImageWithColors = {
+  punch: {
+    title: "PUNCH",
+    imageUrl: punchEvColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+  tiago: {
+    title: "TIAGO",
+    imageUrl: TiagoevColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+  nexon: {
+    title: "NEXON",
+    imageUrl: nexonEvColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+};
 
 export default productData;

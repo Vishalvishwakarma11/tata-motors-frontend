@@ -7,7 +7,9 @@ import {
   fetchCarModelsDetails,
   fetchCarModelsVersion,
 } from "../../redux/slices/carModelsSlice";
-import useProductData from "../../utils/useProductData";
+import useProductData, { parseProductName } from "../../utils/useProductData";
+import { setSelectedCarId } from "../../redux/slices/commonSlice";
+import { useParams } from "react-router-dom";
 
 const CarCompareCard = ({
   productName = "",
@@ -18,13 +20,28 @@ const CarCompareCard = ({
   onHeightChange,
 }) => {
   const dispatch = useDispatch();
-  const { productName: useCarModel } = useProductData("compare");
-  const modelsDetailsWithSameProduct = useSelector(
-    (state) => state.models.modelsDetailsWithProduct
-  );
+  const { productName: currPage } = useParams();
+  const { modelName: useCarModel, modelType } = parseProductName(currPage);
   const modelsDetailsWithDifferentProduct = useSelector(
     (state) => state.models.modelsDetailsWithoutProduct
   );
+  const selectedCarId = useSelector((state) => state.common.selectedCarId);
+
+  const modelsDetailsWithSameProduct = useSelector(
+    (state) => state.models.modelsDetailsWithProduct
+  );
+  useEffect(() => {
+    const selectedIds = [
+      modelsDetailsWithDifferentProduct?.versionID?._id,
+      modelsDetailsWithSameProduct?.versionID?._id,
+    ];
+
+    dispatch(setSelectedCarId(selectedIds));
+  }, [
+    dispatch,
+    modelsDetailsWithDifferentProduct?.versionID?._id,
+    modelsDetailsWithSameProduct?.versionID?._id,
+  ]);
 
   const modelFromState =
     modelsDetailsWithDifferentProduct?.modelID?.model?.toLowerCase() || "";
@@ -32,7 +49,7 @@ const CarCompareCard = ({
     ? carData[useCarModel?.toLowerCase() || ""] || {}
     : carData[modelFromState] || {};
 
-  const { title = "", imageUrl = "", price = "" } = filteredCarData;
+  const { title = "", imageUrl = "" } = filteredCarData;
 
   const modelsVersionList = useSelector((state) =>
     productName
@@ -285,22 +302,27 @@ const CarCompareCard = ({
                   {modelsVersionList?.length > 0 ? (
                     modelsVersionList.map((option) => {
                       const isSelected = selectedVersion?._id === option?._id;
+                      const isDisabled = selectedCarId.includes(option?._id);
+
                       return (
                         <li
                           key={option?._id}
                           onClick={() => {
-                            if (!isSelected) {
+                            if (!isDisabled && !isSelected) {
                               setSelectedVersion(option);
                               setShowVersionOptions(false);
                             }
                           }}
                           className={`px-4 py-2 text-left ${
-                            isSelected
+                            isDisabled
+                              ? "bg-gray-200 text-gray-500 cursor-not-allowed"
+                              : isSelected
                               ? "bg-blue-100 text-blue-600 cursor-not-allowed"
                               : "hover:bg-gray-100 cursor-pointer"
                           }`}
                           style={{
-                            pointerEvents: isSelected ? "none" : "auto",
+                            pointerEvents:
+                              isDisabled || isSelected ? "none" : "auto",
                           }}
                         >
                           {option?.version || "N/A"}
@@ -327,7 +349,7 @@ const CarCompareCard = ({
           </p>
           <p className="text-[24px] md:text-[40px] font-bold text-black">
             {carPrice || "N/A"}
-            <sup>*</sup>
+            {/* <sup>*</sup> */}
           </p>
           <button className="px-6 py-2 border border-blue-600 text-blue-600 font-medium text-base hover:bg-blue-50 transition mt-7">
             Order now

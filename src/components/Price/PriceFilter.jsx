@@ -10,7 +10,7 @@ const PriceRangeSlider = ({
   handleMinChange,
   handleMaxChange,
 }) => {
-  const maxValue = 10;
+  const maxValue = 20;
   const minValue = 1;
 
   const calculateProgress = () => {
@@ -81,7 +81,7 @@ const FilterComponent = ({ items, productName }) => {
   const [editionSelected, setEditionSelected] = useState([]);
   const [selectedPayment, setSelectedPayment] = useState("Total");
   const [minTotal, setMinTotal] = useState(1);
-  const [maxTotal, setMaxTotal] = useState(10);
+  const [maxTotal, setMaxTotal] = useState(20);
   const [openSections, setOpenSections] = useState({
     fuel: true,
     transmission: true,
@@ -133,7 +133,7 @@ const FilterComponent = ({ items, productName }) => {
     setEditionSelected(initialEdition);
     setSelectedPayment("Total");
     setMinTotal(1);
-    setMaxTotal(10);
+    setMaxTotal(20);
 
     // setTimeout(() => {
     //   applyFilters();
