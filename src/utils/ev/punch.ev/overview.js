@@ -1,7 +1,7 @@
 import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.avif";
 import schedule_test_drive from "../../../assets/images/overview-punch-ev/Punch.ev_614x400.avif";
 import find_a_dealer from "../../../assets/images/overview-punch-ev/find_a_dealer.avif";
-import frunk from "../../../assets/images/overview-punch-ev/design/frunk.avif";
+import frunk from "../../../assets/images/overview-punch-ev/design/Frunk.avif";
 import smart_digital_drls_one from "../../../assets/images/overview-punch-ev/design/smart_digital_drls_one.mp4";
 
 // Design 1st section
@@ -41,12 +41,12 @@ import beyond_power from "../../../assets/images/overview-punch-ev/performance/b
 import lr_mr from "../../../assets/images/overview-punch-ev/performance/lr-mr.avif";
 import lr_mr_one from "../../../assets/images/overview-punch-ev/performance/lr_mr_one.avif";
 import Multi_Mode_Regen from "../../../assets/images/overview-punch-ev/performance/Multi-Mode-Regen-New.avif";
-import Paddle_Shifters from "../../../assets/images/overview-punch-ev/performance/Paddle-Shifters-new.avif";
+import Paddle_Shifters from "../../../assets/images/overview-punch-ev/performance/paddle-shifters-new.avif";
 import muti_drive_mode from "../../../assets/images/overview-punch-ev/performance/muti-drive-mode.avif";
 import Electric_Motor from "../../../assets/images/overview-punch-ev/performance/Electric-Motor.avif";
-import Battery_new from "../../../assets/images/overview-punch-ev/performance/Battery-new.avif";
-import Ziptron_Architecture from "../../../assets/images/overview-punch-ev/performance/Ziptron-architecture.avif";
-import Ziptron_Architecture_1 from "../../../assets/images/overview-punch-ev/performance/Ziptron-architecture-1.avif";
+import Battery_new from "../../../assets/images/overview-punch-ev/performance/battery-new.avif";
+import Ziptron_Architecture from "../../../assets/images/overview-punch-ev/performance/Ziptron-Architecture.avif";
+import Ziptron_Architecture_1 from "../../../assets/images/overview-punch-ev/performance/Ziptron-Architecture-1.avif";
 import Charging_Kv from "../../../assets/images/overview-punch-ev/performance/Charging_Kv.avif";
 import image1_5 from "../../../assets/images/overview-punch-ev/performance/image1_5.avif";
 import image2_5 from "../../../assets/images/overview-punch-ev/performance/image2_5.avif";
@@ -69,7 +69,7 @@ import air_purifier_with_aqi_display_new from "../../../assets/images/overview-p
 import auto_dimmin_irvm_newone from "../../../assets/images/overview-punch-ev/comfort/auto_dimmin_irvm_newone.avif";
 import boot_space_one from "../../../assets/images/overview-punch-ev/comfort/boot_space_one.avif";
 import cooled_glovebox_one from "../../../assets/images/overview-punch-ev/comfort/cooled_glovebox_one.avif";
-import cruise_control from "../../../assets/images/overview-punch-ev/comfort/cruise_control.avif";
+import cruise_control from "../../../assets/images/overview-punch-ev/comfort/Cruise_Control.avif";
 import deadtop_opendoor_copy_resize from "../../../assets/images/overview-punch-ev/comfort/deadtop_opendoor_copy_resize.avif";
 import rain_sensing_wipers_two from "../../../assets/images/overview-punch-ev/comfort/rain_sensing_wipers_two.avif";
 import sunroof_with_voice_assistance_control from "../../../assets/images/overview-punch-ev/comfort/sunroof_with_voice_assistance_control.avif";
