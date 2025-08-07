@@ -11,7 +11,7 @@ export const fetchPrices = createAsyncThunk(
       transmissionTypes,
       editions,
       minPrice = 100000,
-      maxPrice = 1000000,
+      maxPrice = 2000000,
     },
     { rejectWithValue }
   ) => {

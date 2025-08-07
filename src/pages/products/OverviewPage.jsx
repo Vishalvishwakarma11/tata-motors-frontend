@@ -14,13 +14,16 @@ import ShowroomPrice from "../../components/ShowroomPrice/ShowroomPrice";
 import TestDriveCard from "../../components/TestDriveCard/TestDriveCard";
 import VideoSlider from "../../components/VideoSlider/VideoSlider";
 import { isLoading } from "../../redux/slices/commonSlice";
-import useProductData from "../../utils/useProductData";
+import useProductData, { parseProductName } from "../../utils/useProductData";
 import ChargingNetwork from "../../components/ChargingNetworkComponent/ChargingNetwork";
 import PerformanceStats from "../../components/PerformanceStatsComponent/PerformanceStats";
+import { useParams } from "react-router-dom";
 
 const OverviewPage = () => {
-  const { data, isValid, productName } = useProductData("overview");
+  const { data, isValid } = useProductData("overview");
   const dispatch = useDispatch();
+  const { productName } = useParams();
+  const { modelName, modelType } = parseProductName(productName);
 
   console.log("isValid", isValid);
 

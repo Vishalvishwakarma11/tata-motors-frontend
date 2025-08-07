@@ -29,4 +29,15 @@ const useProductData = (section) => {
   };
 };
 
+export const parseProductName = (productName) => {
+  if (!productName) return { modelName: "", modelType: "" };
+
+  if (productName.includes(".")) {
+    const [modelName, modelType] = productName.split(".");
+    return { modelName, modelType };
+  }
+
+  return { modelName: productName, modelType: "ice" };
+};
+
 export default useProductData;

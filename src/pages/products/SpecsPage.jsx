@@ -6,18 +6,21 @@ import NotFound from "../../components/notFound/NotFound";
 import SpecificationsFeaturesTabs from "../../components/SpecificationsTable/SpecificationsFeaturesTabs";
 import TestDriveCard from "../../components/TestDriveCard/TestDriveCard";
 import { fetchCarModelsVersionSpecs } from "../../redux/slices/carModelsSlice";
-import useProductData from "../../utils/useProductData";
+import useProductData, { parseProductName } from "../../utils/useProductData";
+import { useParams } from "react-router-dom";
 
 const SpecsPage = () => {
   const dispatch = useDispatch();
-  const { data, productName, isValid } = useProductData("specs");
-  const [numColumns, setNumColumns] = useState(3);
+  const { data, isValid } = useProductData("specs");
+  const { productName } = useParams();
+  const { modelName, modelType } = parseProductName(productName);
+  const [numColumns, setNumColumns] = useState(2);
 
   const modelsVersionList = useSelector(
     (state) => state.models.modelsVersionListSpecs
   );
   const updateNumColumns = () => {
-    setNumColumns(window.innerWidth > 678 ? 3 : 2);
+    setNumColumns(window.innerWidth > 678 ? 2 : 1);
   };
   useEffect(() => {
     updateNumColumns();
@@ -26,15 +29,15 @@ const SpecsPage = () => {
   }, []);
 
   useEffect(() => {
-    if (productName) {
+    if (modelName) {
       dispatch(
         fetchCarModelsVersionSpecs({
-          modelName: productName,
-          modelType: "EV",
+          modelName,
+          modelType,
         })
       );
     }
-  }, [dispatch, productName]);
+  }, [dispatch, modelName, modelType]);
 
   if (!isValid) return <NotFound />;
   return (

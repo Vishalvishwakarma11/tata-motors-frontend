@@ -10,7 +10,8 @@ import {
   resetCarModels,
 } from "../../redux/slices/carModelsSlice";
 import { compareCarImageWithColors } from "../../utils/productData";
-import useProductData from "../../utils/useProductData";
+import useProductData, { parseProductName } from "../../utils/useProductData";
+import { useParams } from "react-router-dom";
 
 const transformCarData = (sameProductData, differentProductData) => {
   const result = {};
@@ -49,7 +50,9 @@ const getStaticHeaderData = (transformedData) => {
 
 const ComparePage = () => {
   const dispatch = useDispatch();
-  const { data, productName, isValid } = useProductData("compare");
+  const { data, isValid } = useProductData("compare");
+  const { productName } = useParams();
+  const { modelName, modelType } = parseProductName(productName);
 
   const { modelList } = useSelector((state) => state.models);
   const modelsDetailsWithSameProduct = useSelector(
@@ -85,7 +88,7 @@ const ComparePage = () => {
       <div className="flex w-full text-center">
         {compareCarImageWithColors && (
           <CarCompareCard
-            productName={productName}
+            productName={modelName}
             modelList={modelList}
             carData={compareCarImageWithColors}
             showModel={true}

@@ -5,15 +5,18 @@ import HeroBanner from "../../components/homeSlider/Herobanner";
 import KnowMore from "../../components/knowmore/KnowMore";
 import NotFound from "../../components/notFound/NotFound";
 import FilterComponent from "../../components/Price/PriceFilter";
-import PriceTopSection from "../../components/Price/PriceTopSection";
 import Accordion from "../../components/Price/VariantPriceAccordion";
 import TestDriveCard from "../../components/TestDriveCard/TestDriveCard";
-import useProductData from "../../utils/useProductData";
 import { fetchOptionList, fetchPrices } from "../../redux/slices/priceSlice";
+import useProductData, { parseProductName } from "../../utils/useProductData";
+import { useParams } from "react-router-dom";
 
 const PricePage = () => {
   const dispatch = useDispatch();
-  const { data, isValid, productName } = useProductData("price");
+  const { data, isValid } = useProductData("price");
+  const { productName } = useParams();
+  const { modelName, modelType } = parseProductName(productName);
+
   const { productDetails, loading, error, filters } = useSelector(
     (state) => state.price
   );
@@ -21,20 +24,20 @@ const PricePage = () => {
 
   useEffect(() => {
     const fetchData = async () => {
-      if (!productName) return;
+      if (!modelName) return;
       try {
-        await dispatch(fetchOptionList({ modelName: productName })).unwrap();
+        await dispatch(fetchOptionList({ modelName, modelType })).unwrap();
       } catch (error) {
         console.error("Failed to fetch data:", error);
       }
     };
 
     fetchData();
-  }, [dispatch, productName]);
+  }, [dispatch, modelName, modelType]);
 
   useEffect(() => {
     const fetchData = async () => {
-      if (!productName) return;
+      if (!modelName) return;
       try {
         if (
           fuelTypes?.[0]?.id &&
@@ -43,7 +46,9 @@ const PricePage = () => {
         ) {
           await dispatch(
             fetchPrices({
-              modelName: productName,
+              minPrice: 100000,
+              maxPrice: 2000000,
+              modelName,
               fuelTypes: fuelTypes[0].id,
               transmissionTypes: transmissionTypes[0].id,
               editions: editions[0].id,
@@ -56,7 +61,7 @@ const PricePage = () => {
     };
 
     fetchData();
-  }, [dispatch, productName, fuelTypes, transmissionTypes, editions]);
+  }, [dispatch, fuelTypes, transmissionTypes, editions, modelName]);
 
   if (!isValid) return <NotFound />;
 
@@ -75,17 +80,12 @@ const PricePage = () => {
               <FilterComponent
                 key={filters}
                 items={filters}
-                productName={productName}
+                productName={modelName}
               />
             </div>
           )}
           <div className="md:w-2/3">
-            <Accordion
-              items={productDetails}
-              loading={loading}
-              error={error}
-              productName={productName}
-            />
+            <Accordion items={productDetails} />
           </div>
         </div>
       </section>
