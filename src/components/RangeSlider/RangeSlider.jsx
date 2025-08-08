@@ -39,7 +39,7 @@ const RangeSlider = () => {
           </div>
           <div className="mt-4">
             <p className="mb-2">
-              Deposit <span className="font-bold">₹{deposit} Lakh</span>
+              Deposit <span className="font-bold">Rs{deposit} Lakh</span>
             </p>
             <input
               type="range"
@@ -53,7 +53,7 @@ const RangeSlider = () => {
         </div>
         <div className="bg-[#212529] p-6 mt-6 text-center">
           <p className="text-lg">Per Month</p>
-          <p className="text-3xl font-bold">₹{emi.toLocaleString("en-IN")}</p>
+          <p className="text-3xl font-bold">Rs{emi.toLocaleString("en-IN")}</p>
           <p className="text-xs mt-2 text-gray-400">
             * Prices indicated are Ex-showroom prices. Prices are subject to
             change without prior information at the discretion of Tata Motors.

@@ -46,7 +46,7 @@ const PriceDetails = ({ price, variants, emi, buttonText, buttonLink }) => {
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-around gap-4">
             <div className="min-w-[170px]">
               <p className="text-base text-[#f8f8f8]">Starting from</p>
-              <p className="text-3xl font-bold">₹{price.toLocaleString()}*</p>
+              <p className="text-3xl font-bold">Rs{price.toLocaleString()}*</p>
               <p className="text-base text-[#eaeaec]">
                 {variants} Variants available
               </p>
@@ -62,7 +62,7 @@ const PriceDetails = ({ price, variants, emi, buttonText, buttonLink }) => {
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-around gap-4">
             <div className="min-w-[170px]">
               <p className="text-base text-[#f8f8f8]">Starting EMI of</p>
-              <p className="text-3xl font-bold">₹{emi.toLocaleString()}#</p>
+              <p className="text-3xl font-bold">Rs{emi.toLocaleString()}#</p>
             </div>
             <button
               className="border-2 border-white px-6 py-2 text-base hover:bg-white hover:text-black transition w-full lg:w-auto"
