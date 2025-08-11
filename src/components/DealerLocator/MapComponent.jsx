@@ -4,83 +4,20 @@ import { GoogleMap, LoadScript, Marker, Circle } from "@react-google-maps/api";
 const dummyDealerships = [
   {
     id: 1,
-    name: "TSB Motors Pvt Ltd",
-    phone: "9414169966",
-    email: "contact@tsbmotors.com",
-    position: { lat: 30.3748, lng: 76.1445 },
-  },
-  {
-    id: 2,
-    name: "Chambal Motocorp Llp",
-    phone: "8291192895",
-    email: "info@chambalmotocorp.com",
-    position: { lat: 30.3648, lng: 76.1345 },
-  },
-  {
-    id: 3,
-    name: "Punjab Auto Hub",
-    phone: "9876543210",
-    email: "punjabauto@hub.com",
-    position: { lat: 30.3848, lng: 76.1545 },
-  },
-  {
-    id: 4,
-    name: "Nabha Wheels",
-    phone: "9123456789",
-    email: "nabhawheels@email.com",
-    position: { lat: 30.3548, lng: 76.1645 },
-  },
-  {
-    id: 5,
-    name: "Star Motors",
-    phone: "9988776655",
-    email: "starmotors@email.com",
-    position: { lat: 30.3948, lng: 76.1245 },
-  },
-  {
-    id: 6,
-    name: "City Drive Motors",
-    phone: "9871234567",
-    email: "citydrive@motors.com",
-    position: { lat: 30.3448, lng: 76.1845 },
-  },
-  {
-    id: 7,
-    name: "Highway Motors",
-    phone: "9765432109",
-    email: "highway@motors.com",
-    position: { lat: 30.4048, lng: 76.1045 },
-  },
-  {
-    id: 8,
-    name: "Patiala Auto",
-    phone: "9654321098",
-    email: "patiala@auto.com",
-    position: { lat: 30.3392, lng: 76.3866 },
-  },
-  {
-    id: 9,
-    name: "Malerkotla Motors",
-    phone: "9543210987",
-    email: "malerkotla@motors.com",
-    position: { lat: 30.5167, lng: 75.8833 },
-  },
-  {
-    id: 10,
-    name: "Ludhiana Wheels",
-    phone: "9432109876",
-    email: "ludhiana@wheels.com",
-    position: { lat: 30.901, lng: 75.8573 },
+    name: "Allied Motors",
+    phone: "+2304012900",
+    email: "info@alliedmotors.co",
+    position: { lat: -20.23333, lng: 57.423964 },
   },
 ];
-
+// c care ,
 const MapComponent = () => {
   const [distance, setDistance] = useState(76);
   const [zoom, setZoom] = useState(8);
   const [locationData, setLocationData] = useState([]);
   const [mapError, setMapError] = useState(null);
 
-  const center = { lat: 30.3748, lng: 76.1445 };
+  const center = { lat: -20.23175, lng: 57.49903 };
 
   const calculateDistance = (lat1, lon1, lat2, lon2) => {
     const R = 6371;

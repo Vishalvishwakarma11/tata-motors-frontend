@@ -15,32 +15,16 @@ import CityDropdown from "./CityDropdown";
 const dealerships = [
   {
     id: 1,
-    name: "TSB Motors Pvt Ltd",
-    phone: "9414169966",
-    email: "contact@tsbmotors.com",
-    distance: "0.8 kms away",
-    address:
-      "Plot No 32, Near Durga Petrol Pump, Opp. J C Mill Compound Dahod Road, Banswara, Rajasthan, 327001",
-    rating: 3.2,
-    reviews: 45,
+    name: "Allied Motors",
+    phone: "+2304012900",
+    email: "info@alliedmotors.co",
+    // distance: "0.8 kms away",
+    address: "Allied Motors, Audi Zentrum, State House Ave, Moka, Mauritius",
+    // rating: 3.2,
+    // reviews: 45,
     openingHours: {
-      weekdays: "9 AM to 6 PM",
-      sunday: "10 AM to 5 PM",
-    },
-  },
-  {
-    id: 2,
-    name: "Chambal Motocorp Llp",
-    phone: "8291192895",
-    email: "info@chambalmotocorp.com",
-    distance: "1.8 kms away",
-    address:
-      "Dungarpur Link Road, Near Sai Kripa Vatika, Banswara, Rajasthan, 327001",
-    rating: 4.4,
-    reviews: 60,
-    openingHours: {
-      weekdays: "9 AM to 7 PM",
-      sunday: "10 AM to 4 PM",
+      weekdays: "7.30 AM to 6 PM",
+      sunday: "Closed",
     },
   },
 ];
@@ -55,7 +39,7 @@ const filterOptions = [
 ];
 
 const FilterSearchList = () => {
-  const [city, setCity] = useState("BANSWARA, RJ");
+  const [city, setCity] = useState();
   const [filteredList, setFilteredList] = useState(dealerships);
   const [isFilterOpen, setIsFilterOpen] = useState(false);
   const [selectedFilters, setSelectedFilters] = useState([]);
@@ -144,14 +128,14 @@ const FilterSearchList = () => {
 
   return (
     <div className="p-4 md:max-w-md relative overflow-hidden mx-auto">
-      <div className="mb-4">
+      {/* <div className="mb-4">
         <label className="block text-base font-medium text-[#7a8084]">
           Search by CITY or PIN
         </label>
         <CityDropdown selectedCity={city} setSelectedCity={setCity} />
-      </div>
+      </div> */}
 
-      <button
+      {/* <button
         onClick={useMyLocation}
         className="w-full flex items-center justify-end gap-2 pb-3  text-[#383737] rounded-md hover:bg-gray-200 transition"
       >
@@ -159,7 +143,7 @@ const FilterSearchList = () => {
         <span className="text-base font-medium text-[#307fe2]">
           use my location
         </span>
-      </button>
+      </button> */}
 
       {/* <button
         onClick={toggleFilter}
@@ -168,12 +152,12 @@ const FilterSearchList = () => {
         Filters {selectedFilters.length > 0 && `(${selectedFilters.length})`}
       </button> */}
 
-      <button
+      {/* <button
         onClick={() => {}}
         className="w-full border-2 border-[#307fe2] text-[#307fe2] p-2 text-base font-normal no-underline pt-3 pb-3 leading-4 tracking-[0.64px] outline-none"
       >
         Search
-      </button>
+      </button> */}
 
       {selectedFilters.length > 0 && (
         <div className="mt-2">
@@ -282,9 +266,9 @@ const FilterSearchList = () => {
             </div>
             <p className="text-[#7a8084] pt-3 pl-3">{dealer.distance}</p>
             <p className="text-[#7a8084] pt-3 pl-3">{dealer.address}</p>
-            <a href="#" className="text-blue-600 text-sm pt-3 pl-3">
+            {/* <a href="#" className="text-blue-600 text-sm pt-3 pl-3">
               Get Directions →
-            </a>
+            </a> */}
 
             {expandedDealer == dealer.id && (
               <div className="mt-2">
