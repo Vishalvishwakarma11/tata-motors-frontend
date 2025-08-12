@@ -498,5 +498,5 @@ export const tiagoevCompare = {
   description:
     "Use our compare tool to find the best model for you and your family.",
   buttonText: "Compare",
-  buttonLink: "/tiago/compare",
+  buttonLink: "/tiago.ev/compare",
 };

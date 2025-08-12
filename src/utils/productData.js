@@ -1,4 +1,3 @@
-
 import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
 import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
 import tiagoevBroucher from "../assets/documents/TiagoEV_Brochure_2025.pdf";
@@ -123,8 +122,8 @@ const productData = {
       compareCard: punchEvCompare,
     },
     price: {
-      priceFilerForm: nexonEvPriceFilerForm,
-      compareCard: nexonEvCompare,
+      // priceFilerForm: nexonEvPriceFilerForm,
+      compareCard: punchEvCompare,
       testDrive2: punchEvFindDealer,
     },
     compare: { findDealer: "" },
