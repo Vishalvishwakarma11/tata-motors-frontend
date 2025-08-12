@@ -584,15 +584,15 @@ export const punchEvtestDriveCard = {
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
   buttonText: "Schedule Now",
-  buttonLink: "/punch.ev/compare",
+  buttonLink: "/test-drive",
 };
 
 export const punchEvFindDealer = {
   backgroundImage: find_a_dealer,
-  title: "Schedule a Test Drive",
+  title: "Find Dealership",
   description:
-    "We know you will love our cars, which is why you can book a test drive online at the nearest dealership",
-  buttonText: "Schedule Now",
+    "Find a Tata Motors car dealership nearest to you, using the dealer locator.",
+  buttonText: "Find Now",
   buttonLink: "/dealer-locator",
 };
 

@@ -95,7 +95,7 @@ export const nexonevdesignImageSection = {
 
 export const nexonEvPriceButtonShowroom = {
   buttonText: "See All Prices",
-  buttonLink: "/nexeon.ev/price",
+  buttonLink: "/nexon.ev/price",
 };
 
 export const nexonEvdesignSlidesData = {
@@ -637,7 +637,7 @@ export const nexonEvCitiesData = {
   variants: 4,
   emi: 12599,
   buttonText: "See All Prices",
-  buttonLink: "/safari/price",
+  buttonLink: "/nexon.ev/price",
 };
 
 export const nexonEvoverviewImageSection = {
@@ -746,7 +746,7 @@ export const nexonEvtestDriveCard = {
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
   buttonText: "Schedule Now",
-  buttonLink: "/nexon.ev/compare",
+  buttonLink: "/test-drive",
 };
 
 export const nexonEvCompare = {

@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Dropdown from "./DropDown";
 import { Link } from "react-router-dom";
+import newsimage from "../../assets/images/overview-nexon-ev/book-a-test-drive-2.avif";
 
 const articles = [
   {
@@ -9,7 +10,7 @@ const articles = [
     title: "Bharat Mobility Global Expo 2024",
     description:
       "Tata Motors, India's leading SUV manufacturer, today introduced a special, limited period CAMO edition of India's #1 selling car, Tata...",
-    image: "../src/assets/images/overview-nexon-ev/book-a-test-drive-2.avif",
+    image: newsimage,
   },
 ];
 

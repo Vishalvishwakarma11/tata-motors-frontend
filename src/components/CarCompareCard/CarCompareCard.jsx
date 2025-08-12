@@ -351,9 +351,9 @@ const CarCompareCard = ({
             {carPrice || "N/A"}
             {/* <sup>*</sup> */}
           </p>
-          <button className="px-6 py-2 border border-blue-600 text-blue-600 font-medium text-base hover:bg-blue-50 transition mt-7">
+          {/* <button className="px-6 py-2 border border-blue-600 text-blue-600 font-medium text-base hover:bg-blue-50 transition mt-7">
             Order now
-          </button>
+          </button> */}
           <div className="mt-7 space-y-2 text-sm text-[#7a8084] font-light">
             <p>
               * All models shown are of top variants and for illustration
