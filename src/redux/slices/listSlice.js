@@ -11,9 +11,8 @@ export const fetchList = createAsyncThunk(
       const { data } = await axiosInstance.get(url);
       return { data: data.data, type };
     } catch (error) {
-      console.log("error", error);
       const errorMessage =
-        error.response?.data?.message || "Failed to fetch car model details";
+        error.response?.data?.message || "Failed to fetch data";
       return rejectWithValue(errorMessage);
     }
   }

@@ -44,7 +44,6 @@ export const handleSubmitForm = createAsyncThunk(
       return response.data;
     } catch (error) {
       return rejectWithValue(
-        console.log("error.response", error.response),
         error.response?.data?.message || "Failed to fill contact form!"
       );
     }

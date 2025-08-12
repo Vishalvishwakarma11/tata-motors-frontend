@@ -1,5 +1,4 @@
-export const BASE_URL = "https://backend.tmm.ottokonnect.com/"; // local
-// export const BASE_URL = "https://backend.tmsa.ottokonnect.com/";
+export const BASE_URL = "https://backend.tmm.ottokonnect.com/";
 
 export const ENDPOINT = {
   MODELS: "model",

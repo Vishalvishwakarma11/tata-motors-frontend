@@ -37,7 +37,7 @@ const sidebarLinks = [
   {
     name: "About Us",
     submenu: [
-      { name: "Our Story", link: "/brand-story" },
+      // { name: "Our Story", link: "/brand-story" },
       { name: "News and Events", link: "/news-events" },
     ],
   },

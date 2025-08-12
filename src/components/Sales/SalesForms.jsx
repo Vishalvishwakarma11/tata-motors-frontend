@@ -120,7 +120,6 @@ const SalesForm = ({ bg }) => {
       await dispatch(handleSubmitForm({ values, type: "sales" })).unwrap();
       setIsSubmitted(true);
     } catch (error) {
-      console.error("Submission error:", error);
       setSubmissionError("Failed to submit the form. Please try again.");
     } finally {
       setIsSubmitting(false);

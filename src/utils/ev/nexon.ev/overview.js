@@ -671,7 +671,6 @@ async function loadView360Images() {
           );
           return module.default;
         } catch (error) {
-          console.log(`Failed to load ${color}-${index}.avif:`, error);
           return null;
         }
       })
@@ -717,7 +716,6 @@ async function loadCityOutdoorImages() {
         );
         return module.default;
       } catch (error) {
-        console.log(`Failed to load City-${index}.webp:`, error);
         return null;
       }
     })
@@ -731,7 +729,6 @@ async function loadCityOutdoorImages() {
         );
         return module.default;
       } catch (error) {
-        console.log(`Failed to load Outdoor-${index}.webp:`, error);
         return null;
       }
     })

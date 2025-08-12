@@ -3,7 +3,7 @@ import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Dri
 import {
   default as BrandStoryBanner,
   default as TestDriveBanner,
-} from "../../assets/images/support-banner.webp";
+} from "../../assets/images/1440x500_Conatct Us.avif";
 
 //punch ev image
 import DaytonaGrey_punch_ev from "../../assets/images/home-punch-ev/DaytonaGrey.avif";

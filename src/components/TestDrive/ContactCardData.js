@@ -5,12 +5,12 @@ const ContactCardData = {
   contacts: [
     {
       label: "Call",
-      value: "1800 209 8282",
+      value: "+2304012900",
       timing: "Mon - Fri, 8am - 6pm",
     },
     {
       label: "WhatsApp",
-      value: "+91 96430 06652",
+      value: "+2304012900",
       timing: "Mon - Fri, 8am - 6pm",
     },
   ],

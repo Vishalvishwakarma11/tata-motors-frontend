@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from "react";
 import { GoogleMap, LoadScript, Marker, Circle } from "@react-google-maps/api";
+import { useParams } from "react-router-dom";
 
 const dummyDealerships = [
   {
@@ -10,8 +11,9 @@ const dummyDealerships = [
     position: { lat: -20.23333, lng: 57.423964 },
   },
 ];
-// c care ,
+
 const MapComponent = () => {
+  const { productName } = useParams();
   const [distance, setDistance] = useState(76);
   const [zoom, setZoom] = useState(8);
   const [locationData, setLocationData] = useState([]);
@@ -81,9 +83,9 @@ const MapComponent = () => {
   return (
     <div className="relative w-full h-[600px] overflow-hidden">
       <LoadScript
+        key={productName}
         googleMapsApiKey="AIzaSyB2rUJVOT2fDwAQJU2oYFERU-cCUHnGKTY"
         onError={(error) => {
-          console.error("Google Maps API failed to load:", error);
           setMapError(
             "Failed to load Google Maps. Please check your API key and network connection."
           );
