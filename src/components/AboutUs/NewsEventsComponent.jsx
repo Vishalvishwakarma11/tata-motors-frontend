@@ -9,59 +9,8 @@ const articles = [
     title: "Bharat Mobility Global Expo 2024",
     description:
       "Tata Motors, India's leading SUV manufacturer, today introduced a special, limited period CAMO edition of India's #1 selling car, Tata...",
-    image:
-      "../src/assets/images/brand-story/news-events/curvv-5-1022x555-new.webp",
+    image: "../src/assets/images/overview-nexon-ev/book-a-test-drive-2.avif",
   },
-  {
-    id: 2,
-    category: "News",
-    title: "Tata Motors launches new avatars of Harrier",
-    description: "Tata Motors launches new avatars of Harrier",
-    image: "../src/assets/images/brand-story/news-events/image-1.webp",
-  },
-  {
-    id: 3,
-    category: "Events",
-    title: "Bharat Mobility Global Expo 2024",
-    description: "Bharat Mobility Global Expo 2024",
-    image:
-      "../src/assets/images/brand-story/news-events/curvv-5-1022x555-new.webp",
-  },
-  // {
-  //   id: 4,
-  //   category: "Events",
-  //   title: "Tata Motors boosts the Nexon’s appeal – launches...",
-  //   description:
-  //     "Introduces Nexon iCNG, India’s first Turbocharged CNG vehicle at a starting price of ₹ 8.89 Lakh...",
-  //   image:
-  //     "../src/assets/images/brand-story/news-events/Tiago-and-Tigor-iCNG-AMT-Highres.webp",
-  // },
-  // {
-  //   id: 5,
-  //   category: "News",
-  //   title: "Tata Motors launches new SUV model...",
-  //   description: "Experience luxury and performance like never before.",
-  //   image:
-  //     "../src/assets/images/brand-story/news-events/Tiago-and-Tigor-iCNG-AMT-Highres.webp",
-  // },
-  // {
-  //   id: 6,
-  //   category: "Events",
-  //   title: "Auto Expo 2024 Highlights...",
-  //   description:
-  //     "Exciting new car reveals and innovations at the Auto Expo 2024.",
-  //   image:
-  //     "../src/assets/images/brand-story/news-events/Tiago-and-Tigor-iCNG-AMT-Highres.webp",
-  // },
-  // {
-  //   id: 7,
-  //   category: "News",
-  //   title: "Tata Motors wins Best Car Manufacturer Award...",
-  //   description:
-  //     "Recognition for excellence in innovation and customer service.",
-  //   image:
-  //     "../src/assets/images/brand-story/news-events/Tiago-and-Tigor-iCNG-AMT-Highres.webp",
-  // },
 ];
 
 const itemsPerPage = 4;

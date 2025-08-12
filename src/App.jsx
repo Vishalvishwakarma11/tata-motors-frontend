@@ -33,8 +33,8 @@ const navigation = [
     link: "/news-events",
     component: <NewsEventsComponent />,
   },
-  { label: "Article", link: "/article", component: <Article /> },
-  { label: "Our Story", link: "/brand-story", component: <OurStory /> },
+  // { label: "Article", link: "/article", component: <Article /> },
+  // { label: "Our Story", link: "/brand-story", component: <OurStory /> },
   { label: "Contact Us", link: "/contact", component: <ContactUs /> },
   {
     label: "Dealer Locator",

@@ -27,9 +27,7 @@ const PricePage = () => {
       if (!modelName) return;
       try {
         await dispatch(fetchOptionList({ modelName, modelType })).unwrap();
-      } catch (error) {
-        console.error("Failed to fetch data:", error);
-      }
+      } catch (error) {}
     };
 
     fetchData();
@@ -55,9 +53,7 @@ const PricePage = () => {
             })
           ).unwrap();
         }
-      } catch (error) {
-        console.error("Failed to fetch data:", error);
-      }
+      } catch (error) {}
     };
 
     fetchData();

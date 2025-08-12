@@ -10,7 +10,6 @@ export const fetchMapData = createAsyncThunk(
       const { data } = await axiosInstance.get(url);
       return { data: data.data };
     } catch (error) {
-      console.log("fetchMapData error:", error);
       const errorMessage =
         error.response?.data?.message || "Failed to fetch dealer list";
       return rejectWithValue(errorMessage);
@@ -26,7 +25,6 @@ export const cityList = createAsyncThunk(
       const { data } = await axiosInstance.get(url);
       return { data: data.data };
     } catch (error) {
-      console.log("cityList error:", error);
       const errorMessage =
         error.response?.data?.message || "Failed to fetch city list";
       return rejectWithValue(errorMessage);

@@ -25,8 +25,6 @@ const OverviewPage = () => {
   const { productName } = useParams();
   const { modelName, modelType } = parseProductName(productName);
 
-  console.log("isValid", isValid);
-
   const {
     overviewbannnerDesk,
     overviewbannnerMob,
@@ -93,7 +91,7 @@ const OverviewPage = () => {
       dispatch(isLoading(false));
     } catch (error) {
       dispatch(isLoading(false));
-      console.log("Failed to load images:", error);
+      // console.log("Failed to load images:", error);
     } finally {
       dispatch(isLoading(false));
     }
@@ -104,7 +102,7 @@ const OverviewPage = () => {
       dispatch(isLoading(true));
       const [carData] = await Promise.all([
         carColorVariation().catch((error) => {
-          console.log("Failed to generate curvvCarsDta:", error);
+          // console.log("Failed to generate curvvCarsDta:", error);
           return null;
         }),
       ]);
@@ -113,7 +111,7 @@ const OverviewPage = () => {
       dispatch(isLoading(false));
     } catch (error) {
       dispatch(isLoading(false));
-      console.log("Failed to fetch car data:", error);
+      // console.log("Failed to fetch car data:", error);
     } finally {
       dispatch(isLoading(false));
     }
@@ -122,7 +120,6 @@ const OverviewPage = () => {
   useEffect(() => {
     if (dayNight) {
       fetchImages();
-      console.log("fetchImages");
     } else {
       setCityOutdoorImages({});
     }

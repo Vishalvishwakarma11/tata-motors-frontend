@@ -1,7 +1,6 @@
-import React from "react";
+import FilterSearchList from "../components/DealerLocator/FilterSearchList";
 import MapComponent from "../components/DealerLocator/MapComponent";
 import QuickAccess from "../components/DealerLocator/QuickAccess";
-import FilterSearchList from "../components/DealerLocator/FilterSearchList";
 
 const DealerLocator = () => {
   return (

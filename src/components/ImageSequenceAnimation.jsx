@@ -39,9 +39,6 @@ const SequenceAnimation = ({
             resolve(src);
           };
           img.onerror = () => {
-            console.error(
-              `Failed to load ${color}-${index}${fileExtension}: ${src}`
-            );
             setError((prev) =>
               prev
                 ? `${prev}, ${color}-${index}${fileExtension}`

@@ -66,32 +66,32 @@ const FilterSearchList = () => {
     setSelectedFilters([]);
   };
 
-  const useMyLocation = () => {
-    if (navigator.geolocation) {
-      navigator.geolocation.getCurrentPosition(
-        (position) => {
-          const { latitude, longitude } = position.coords;
-          fetch(
-            `https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`
-          )
-            .then((response) => response.json())
-            .then((data) => {
-              if (data.address.city) {
-                setCity(`${data.address.city}, ${data.address.state_code}`);
-              } else {
-                alert("Location not found. Please enter manually.");
-              }
-            })
-            .catch(() => alert("Failed to get location."));
-        },
-        () => {
-          alert("Location access denied. Please enable location services.");
-        }
-      );
-    } else {
-      alert("Geolocation is not supported by your browser.");
-    }
-  };
+  // const useMyLocation = () => {
+  //   if (navigator.geolocation) {
+  //     navigator.geolocation.getCurrentPosition(
+  //       (position) => {
+  //         const { latitude, longitude } = position.coords;
+  //         fetch(
+  //           `https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`
+  //         )
+  //           .then((response) => response.json())
+  //           .then((data) => {
+  //             if (data.address.city) {
+  //               setCity(`${data.address.city}, ${data.address.state_code}`);
+  //             } else {
+  //               alert("Location not found. Please enter manually.");
+  //             }
+  //           })
+  //           .catch(() => alert("Failed to get location."));
+  //       },
+  //       () => {
+  //         alert("Location access denied. Please enable location services.");
+  //       }
+  //     );
+  //   } else {
+  //     alert("Geolocation is not supported by your browser.");
+  //   }
+  // };
 
   const renderStars = (rating, reviews) => {
     const totalStars = 5;
@@ -248,7 +248,7 @@ const FilterSearchList = () => {
               onClick={() => toggleAccordion(dealer.id)}
             >
               <h3 className="text-xl font-medium leading-5 ">{dealer.name}</h3>
-              {expandedDealer == dealer.id ? <ChevronUp /> : <ChevronDown />}
+              {/* {expandedDealer == dealer.id ? <ChevronUp /> : <ChevronDown />} */}
             </div>
 
             {dealer.rating && (
@@ -270,42 +270,37 @@ const FilterSearchList = () => {
               Get Directions →
             </a> */}
 
-            {expandedDealer == dealer.id && (
-              <div className="mt-2">
-                <p className="font-normal text-[#7a8084] pt-3 pl-3">Services</p>
-                <p className="text-[#383737] pl-3">{dealer.services}</p>
+            <div className="mt-2">
+              <p className="font-normal text-[#7a8084] pt-3 pl-3">Services</p>
+              <p className="text-[#383737] pl-3">{dealer.services}</p>
 
-                <p className="font-normal text-[#7a8084] mt-2 pt-3 pl-3">
-                  Opening Hours:
-                </p>
-                <p className="text-sm pl-3 text-[#383737]">
-                  Monday - Saturday: {dealer.openingHours.weekdays}
-                </p>
-                <p className="text-sm pt-3 pl-3 text-[#383737]">
-                  Sunday: {dealer.openingHours.sunday}
-                </p>
+              <p className="font-normal text-[#7a8084] mt-2 pt-3 pl-3">
+                Opening Hours:
+              </p>
+              <p className="text-sm pl-3 text-[#383737]">
+                Monday - Saturday: {dealer.openingHours.weekdays}
+              </p>
+              <p className="text-sm pt-3 pl-3 text-[#383737]">
+                Sunday: {dealer.openingHours.sunday}
+              </p>
 
-                {dealer.email && (
-                  <div className="flex items-center text-blue-600 pt-3 pl-3">
-                    <Mail
-                      size={16}
-                      className="mr-2 text-[#307fe2] cursor-pointer text-base"
-                    />
-                    <a
-                      href={`mailto:${dealer.email}`}
-                      className="text-[#307fe2]"
-                    >
-                      {dealer.email}
-                    </a>
-                  </div>
-                )}
+              {dealer.email && (
+                <div className="flex items-center text-blue-600 pt-3 pl-3">
+                  <Mail
+                    size={16}
+                    className="mr-2 text-[#307fe2] cursor-pointer text-base"
+                  />
+                  <a href={`mailto:${dealer.email}`} className="text-[#307fe2]">
+                    {dealer.email}
+                  </a>
+                </div>
+              )}
 
-                <button className="mt-2 text-sm flex items-center gap-1 pt-3 pl-3">
-                  <Heart size={16} className="text-gray-600" />
-                  <span className="text-[#307fe2]">Save</span>
-                </button>
-              </div>
-            )}
+              {/* <button className="mt-2 text-sm flex items-center gap-1 pt-3 pl-3">
+                <Heart size={16} className="text-gray-600" />
+                <span className="text-[#307fe2]">Save</span>
+              </button> */}
+            </div>
           </div>
         ))}
       </div>

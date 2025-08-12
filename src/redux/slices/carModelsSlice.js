@@ -59,7 +59,7 @@ export const fetchCarModelsDetails = createAsyncThunk(
       return { data, productName, modelVersion, isStaticHeader };
     } catch (error) {
       const errorMessage =
-        error.response?.data?.message || "Failed to fetch car model details";
+        error.response?.data?.message || "Failed to fetch data";
       return rejectWithValue(errorMessage);
     }
   }
