@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { isLightColor } from "../../utils/constant";
 
-const CarCompareComp = ({ productName, title, carImages, onHeightChange }) => {
+const CarCompareComp = ({ title, carImages, onHeightChange }) => {
   const [currentCarImage, setCurrentCarImage] = useState(
     carImages[0]?.imageUrl
   );

@@ -170,8 +170,11 @@ import { punchEvdesignBanner } from "./ev/punch.ev/overview";
 import { punchevSpecsHeroBanner } from "./ev/punch.ev/specs";
 import { tiagoEvFindDealer } from "./ev/tiago.ev/compare";
 import {
+  nexonColorVariation,
   nexonEvColorVariation,
+  punchColorVariation,
   punchEvColorVariation,
+  tiagoColorVariation,
   TiagoevColorVariation,
 } from "./home/home";
 
@@ -415,15 +418,30 @@ const productData = {
 export const compareCarImageWithColors = {
   punch: {
     title: "PUNCH",
-    imageUrl: punchEvColorVariation.carColors,
+    imageUrl: punchColorVariation.carColors,
     // price: "₹6.50 Lakh",
   },
   tiago: {
     title: "TIAGO",
-    imageUrl: TiagoevColorVariation.carColors,
+    imageUrl: tiagoColorVariation.carColors,
     // price: "₹6.50 Lakh",
   },
   nexon: {
+    title: "NEXON",
+    imageUrl: nexonColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+  punchEv: {
+    title: "PUNCH",
+    imageUrl: punchEvColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+  tiagoEv: {
+    title: "TIAGO",
+    imageUrl: TiagoevColorVariation.carColors,
+    // price: "₹6.50 Lakh",
+  },
+  nexonEv: {
     title: "NEXON",
     imageUrl: nexonEvColorVariation.carColors,
     // price: "₹6.50 Lakh",

@@ -1,15 +1,15 @@
-import { useEffect, useState } from "react";
 import { ChevronDown } from "lucide-react";
-import CarCompareComp from "./CarCompareComp";
-import DefaultCarComp from "./DefaultCarComp";
+import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
+import { useParams } from "react-router-dom";
 import {
   fetchCarModelsDetails,
   fetchCarModelsVersion,
 } from "../../redux/slices/carModelsSlice";
-import useProductData, { parseProductName } from "../../utils/useProductData";
 import { setSelectedCarId } from "../../redux/slices/commonSlice";
-import { useParams } from "react-router-dom";
+import { parseProductName } from "../../utils/useProductData";
+import CarCompareComp from "./CarCompareComp";
+import DefaultCarComp from "./DefaultCarComp";
 
 const CarCompareCard = ({
   productName = "",
@@ -30,6 +30,14 @@ const CarCompareCard = ({
   const modelsDetailsWithSameProduct = useSelector(
     (state) => state.models.modelsDetailsWithProduct
   );
+
+  const [selectedModel, setSelectedModel] = useState(productName || "");
+  const [selectedICE, setSelectedICE] = useState("");
+  const [selectedVersion, setSelectedVersion] = useState(null);
+  const [localDivHeight, setLocalDivHeight] = useState(0);
+  const [showICEOptions, setShowICEOptions] = useState(false);
+  const [showVersionOptions, setShowVersionOptions] = useState(false);
+  const [showModelOptions, setShowModelOptions] = useState(false);
   useEffect(() => {
     const selectedIds = [
       modelsDetailsWithDifferentProduct?.versionID?._id,
@@ -45,9 +53,35 @@ const CarCompareCard = ({
 
   const modelFromState =
     modelsDetailsWithDifferentProduct?.modelID?.model?.toLowerCase() || "";
+
+  const normalizeProductName = (name) => {
+    if (!name) return null;
+
+    const parts = name.split(".");
+    return parts
+      .map((part, index) =>
+        index === 0
+          ? part.toLowerCase()
+          : part.charAt(0).toUpperCase() + part.slice(1)
+      )
+      .join("");
+  };
+
+  const selectEvOrIce = normalizeProductName(currPage);
+
   const filteredCarData = productName
-    ? carData[useCarModel?.toLowerCase() || ""] || {}
-    : carData[modelFromState] || {};
+    ? carData[
+        selectedICE
+          ? selectedICE === "EV"
+            ? `${useCarModel?.toLowerCase()}Ev`
+            : useCarModel?.toLowerCase() || ""
+          : selectEvOrIce
+      ] || {}
+    : carData[
+        selectedICE === "EV" ? `${modelFromState}Ev` : modelFromState || ""
+      ] || {};
+
+  console.log("currPage", productName);
 
   const { title = "", imageUrl = "" } = filteredCarData;
 
@@ -56,14 +90,6 @@ const CarCompareCard = ({
       ? state.models.modelsVersionListWithProduct || []
       : state.models.modelsVersionListWithoutProduct || []
   );
-
-  const [selectedModel, setSelectedModel] = useState(productName || "");
-  const [selectedICE, setSelectedICE] = useState("");
-  const [selectedVersion, setSelectedVersion] = useState(null);
-  const [localDivHeight, setLocalDivHeight] = useState(0);
-  const [showICEOptions, setShowICEOptions] = useState(false);
-  const [showVersionOptions, setShowVersionOptions] = useState(false);
-  const [showModelOptions, setShowModelOptions] = useState(false);
 
   const carPrice = productName
     ? modelsDetailsWithSameProduct?.specifications[0].Details.categoryDetails[0]
@@ -98,20 +124,20 @@ const CarCompareCard = ({
     setShowICEOptions(false);
   };
 
-  useEffect(() => {
-    if (productName && modelList?.length > 0) {
-      const firstModelData = modelList.find(
-        (item) =>
-          item.model?.toLowerCase() === selectedModel?.toLowerCase() ||
-          !selectedModel
-      );
-      const firstICE = firstModelData?.modalTypes?.[0]?.name || "";
-      setSelectedICE(firstICE);
-      if (!selectedModel && firstModelData?.model) {
-        setSelectedModel(firstModelData.model);
-      }
-    }
-  }, [productName, modelList, selectedModel]);
+  // useEffect(() => {
+  //   if (productName && modelList?.length > 0) {
+  //     const firstModelData = modelList.find(
+  //       (item) =>
+  //         item.model?.toLowerCase() === selectedModel?.toLowerCase() ||
+  //         !selectedModel
+  //     );
+  //     const firstICE = firstModelData?.modalTypes?.[0]?.name || "";
+  //     setSelectedICE(firstICE);
+  //     if (!selectedModel && firstModelData?.model) {
+  //       setSelectedModel(firstModelData.model);
+  //     }
+  //   }
+  // }, [productName, modelList, selectedModel]);
 
   useEffect(() => {
     if (selectedICE && selectedModel) {

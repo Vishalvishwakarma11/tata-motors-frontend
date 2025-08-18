@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
+import { useParams } from "react-router-dom";
 import CarCompareCard from "../../components/CarCompareCard/CarCompareCard";
 import DealerFinder from "../../components/DealerFinder/DealerFinder";
 import SpecificationsFeaturesTabs from "../../components/SpecificationsTable/SpecificationsFeaturesTabs";
@@ -11,7 +12,6 @@ import {
 } from "../../redux/slices/carModelsSlice";
 import { compareCarImageWithColors } from "../../utils/productData";
 import useProductData, { parseProductName } from "../../utils/useProductData";
-import { useParams } from "react-router-dom";
 
 const transformCarData = (sameProductData, differentProductData) => {
   const result = {};
@@ -48,7 +48,7 @@ const ComparePage = () => {
   const dispatch = useDispatch();
   const { data, isValid } = useProductData("compare");
   const { productName } = useParams();
-  const { modelName, modelType } = parseProductName(productName);
+  const { modelName } = parseProductName(productName);
 
   const { modelList } = useSelector((state) => state.models);
   const modelsDetailsWithSameProduct = useSelector(
