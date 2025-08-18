@@ -1,44 +1,73 @@
 // import digital_showroom_6 from "../../assets/images/overview-tiago-ev/book-a-test-drive-614-400.avif";
-import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Drive.avif";
 import {
   default as BrandStoryBanner,
   default as TestDriveBanner,
 } from "../../assets/images/1440x500_Conatct Us.avif";
+import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Drive.avif";
 
 //punch ev image
+import Punch_ev_mobile from "../../assets/documents/Punch.ev_1080_1300.avif";
+import Punch_ev_desktop from "../../assets/documents/Punch.ev_1920x925.avif";
 import DaytonaGrey_punch_ev from "../../assets/images/home-punch-ev/DaytonaGrey.avif";
 import FearlessRed_punch_ev from "../../assets/images/home-punch-ev/FearlessRed.avif";
 import Oxidegrey_punch_ev from "../../assets/images/home-punch-ev/Oxidegrey.avif";
 import PrestineWhite_punch_ev from "../../assets/images/home-punch-ev/PrestineWhite.avif";
-import SeaweedGreen_punch_ev from "../../assets/images/home-punch-ev/SeaweedGreen.avif";
 import Punch_ev_Feature from "../../assets/images/home-punch-ev/Punch.ev_Feature Image small_500x300.avif";
+import SeaweedGreen_punch_ev from "../../assets/images/home-punch-ev/SeaweedGreen.avif";
 import feature_02_punch_ev from "../../assets/images/home-punch-ev/feature_02_punch_ev.avif";
-import Punch_ev_desktop from "../../assets/documents/Punch.ev_1920x925.avif";
-import Punch_ev_mobile from "../../assets/documents/Punch.ev_1080_1300.avif";
 
 //nexon.ev image
 
+import Nexon_ev_desktop from "../../assets/documents/3_Nexon.ev_1920x925.avif";
+import Nexon_ev_mobile from "../../assets/documents/Nexon.ev_1080_1300.avif";
 import daytona_grey_nexon_ev from "../../assets/images/home-nexon-ev/DaytonaGrey-left-threeforth.avif";
 import flame_red_nexon_ev from "../../assets/images/home-nexon-ev/FlameRed--left-threeforth.avif";
 import intensi_teal from "../../assets/images/home-nexon-ev/IntensiTeal-left-threeforth.avif";
-import oxide from "../../assets/images/home-nexon-ev/Oxide-left-threeforth.avif";
-import pristine_white_nexon_ev from "../../assets/images/home-nexon-ev/PrestineWhite-left-threeforth.avif";
-import Nexon_ev_desktop from "../../assets/documents/3_Nexon.ev_1920x925.avif";
-import Nexon_ev_mobile from "../../assets/documents/Nexon.ev_1080_1300.avif";
 import Nexonev_728x300 from "../../assets/images/home-nexon-ev/Nexon.ev_728x300.avif";
 import Nexonev_Feature from "../../assets/images/home-nexon-ev/Nexon.ev_Feature Image small_500x300.avif";
+import oxide from "../../assets/images/home-nexon-ev/Oxide-left-threeforth.avif";
+import pristine_white_nexon_ev from "../../assets/images/home-nexon-ev/PrestineWhite-left-threeforth.avif";
 
 //ev tiago
+import Tiago_ev_mobile from "../../assets/documents/Tiago.ev_1080_1300.avif";
+import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
+import calgary_white_nexon from "../../assets/images/home-nexon/calgary-white-right-43.avif";
+import daytona_grey_nexon from "../../assets/images/home-nexon/daytona-grey-right-210.avif";
+import feature_01_nexon from "../../assets/images/home-nexon/feature_01_nexon.png";
+import feature_02_nexon from "../../assets/images/home-nexon/feature_02_nexon.png";
+import grassland_beige from "../../assets/images/home-nexon/grassland-beige-right-4.avif";
+import ocean_blue_nexon from "../../assets/images/home-nexon/ocean-blue-right-1.avif";
+import pure_grey_nexon from "../../assets/images/home-nexon/pure-grey-right-31.avif";
+import royal_blue_nexon from "../../assets/images/home-nexon/royal-blue-right-1.avif";
+import CalypsoRedLeft from "../../assets/images/home-punch/CalypsoRedLeft.avif";
+import DaytonaGreyLeft from "../../assets/images/home-punch/DaytonaGreyLeft.avif";
+import OrcusWhiteLeft from "../../assets/images/home-punch/OrcusWhiteLeft.avif";
+import TormadoBlueLeft from "../../assets/images/home-punch/TormadoBlueLeft.avif";
+import TropicalMistLeft from "../../assets/images/home-punch/TropicalMistLeft.avif";
+import feature_01_punch from "../../assets/images/home-punch/feature_01_punch.jpg";
+import feature_02_punch from "../../assets/images/home-punch/feature_02_punch.jpg";
+import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/2-Tiago.ev_728x300.avif";
+import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
 import arizonablue from "../../assets/images/home-tiago-ev/arizonablue-0.avif";
 import chilllime from "../../assets/images/home-tiago-ev/chilllime-0.avif";
 import daytonagrey from "../../assets/images/home-tiago-ev/daytonagrey-0.avif";
 import pristinewhite from "../../assets/images/home-tiago-ev/pristinewhite-0.avif";
 import supernovacopper from "../../assets/images/home-tiago-ev/supernovacopper-0.avif";
 import tealblue from "../../assets/images/home-tiago-ev/tealblue-0.avif";
-import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
-import Tiago_ev_mobile from "../../assets/documents/Tiago.ev_1080_1300.avif";
-import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/2-Tiago.ev_728x300.avif";
-import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
+import arizona_blue_right from "../../assets/images/home-tiago/arizona_blue_right.avif";
+import classy_red_right from "../../assets/images/home-tiago/classy_red_right.avif";
+import daytona_grey_right_211 from "../../assets/images/home-tiago/daytona_grey_right_211.avif";
+import feature_01_tiago from "../../assets/images/home-tiago/feature_01_tiago.jpg";
+import feature_02_tiago from "../../assets/images/home-tiago/feature_02_tiago.jpg";
+import mystic_seadt_dt_right from "../../assets/images/home-tiago/mystic_seadt_dt_right.avif";
+import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_dt_right_1.avif";
+import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
+
+//punch ev image
+
+//nexon.ev image
+
+//ev tiago
 
 export const slidesDesktop = [
   {
@@ -66,14 +95,14 @@ export const slidesDesktop = [
     image: Tiago_ev_desktop,
     title: "Tiago.ev",
     description: "Reclaim Your Life",
-    url: "https://cars.tatamotors.com/safari.html",
+    // url: "https://cars.tatamotors.com/safari.html",
   },
   {
     image: Nexon_ev_desktop,
     price: "Price starts at ₹7.99 Lakh*",
     title: "Nexon.ev",
     description: "Drive The Future",
-    url: "https://cars.tatamotors.com/nexon.html",
+    url: "https://tmm.ottokonnect.com/nexon.html",
   },
 ];
 
@@ -107,6 +136,113 @@ export const slidesMobile = [
     url: "https://cars.tatamotors.com/curvv/ice.html",
   },
 ];
+
+export const tiagoColorVariation = {
+  heading: "Tiago",
+  subHeading: "It’s a Chill Car",
+  description:
+    "Younger than ever. Bolder than ever. Inspired by the spirited youth, the All-new Tiago is hard to ignore. Drive around the city and watch heads turn towards you.",
+  carColors: [
+    {
+      imageUrl: mystic_seadt_dt_right,
+      color: "#679195",
+    },
+    {
+      imageUrl: classy_red_right,
+      color: "#CA7F6A",
+    },
+    {
+      imageUrl: daytona_grey_right_211,
+      color: "#38393B",
+    },
+    {
+      imageUrl: polar_white_dt_right_1,
+      color: "#DCDDDF",
+    },
+    {
+      imageUrl: tornado_blue_right_30,
+      color: "#1864B3",
+    },
+    {
+      imageUrl: arizona_blue_right,
+      color: "#103D6E",
+    },
+  ],
+  featureImg: {
+    prod_1: feature_01_tiago,
+    prod_2: feature_02_tiago,
+  },
+};
+
+export const punchColorVariation = {
+  heading: "Punch",
+  subHeading: "The no-compromise SUV",
+  description:
+    "Offering an exciting mix of tough utility with sporty dynamics that Optimizes what a characterful SUV should be. The world will take notice of two showstoppers. You and the Punch.",
+  carColors: [
+    {
+      imageUrl: TormadoBlueLeft,
+      color: "#1864B3",
+    },
+    {
+      imageUrl: DaytonaGreyLeft,
+      color: "#38393B",
+    },
+    {
+      imageUrl: TropicalMistLeft,
+      color: "#7491A9",
+    },
+    {
+      imageUrl: OrcusWhiteLeft,
+      color: "#FEFEFE",
+    },
+    {
+      imageUrl: CalypsoRedLeft,
+      color: "#C32228",
+    },
+  ],
+  featureImg: {
+    prod_1: feature_01_punch,
+    prod_2: feature_02_punch,
+  },
+};
+
+export const nexonColorVariation = {
+  heading: "Nexon",
+  subHeading: "It's #WayAhead",
+  description:
+    "Nexon in it's new avatar is now here with multiple combinations of design, powertrain and features with the philosophy of personalisation and 'A Nexon for Everyone' ",
+  carColors: [
+    {
+      imageUrl: grassland_beige,
+      color: "#A4A089",
+    },
+    {
+      imageUrl: royal_blue_nexon,
+      color: "#172F5E",
+    },
+    {
+      imageUrl: daytona_grey_nexon,
+      color: "#53565B",
+    },
+    {
+      imageUrl: calgary_white_nexon,
+      color: "#D7D7D9",
+    },
+    {
+      imageUrl: ocean_blue_nexon,
+      color: "#89A4AD",
+    },
+    {
+      imageUrl: pure_grey_nexon,
+      color: "#8A8B8F",
+    },
+  ],
+  featureImg: {
+    prod_1: feature_01_nexon,
+    prod_2: feature_02_nexon,
+  },
+};
 
 export const punchEvColorVariation = {
   heading: "Punch.ev",

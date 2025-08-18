@@ -15,7 +15,6 @@ import { useParams } from "react-router-dom";
 
 const transformCarData = (sameProductData, differentProductData) => {
   const result = {};
-
   const processData = (data) => {
     if (!data || !data.versionID?._id) return;
     result[data.versionID._id] = {
@@ -27,10 +26,8 @@ const transformCarData = (sameProductData, differentProductData) => {
       __v: data.__v,
     };
   };
-
   processData(sameProductData);
   processData(differentProductData);
-
   return result;
 };
 
@@ -39,7 +36,6 @@ const getStaticHeaderData = (transformedData) => {
     version: item.versionID.version,
     id: item.versionID._id,
   }));
-
   return versions.length >= 2
     ? versions.slice(0, 2)
     : [
@@ -68,7 +64,6 @@ const ComparePage = () => {
   );
 
   const staticHeaderData = getStaticHeaderData(carDetails);
-
   const [sharedHeight, setSharedHeight] = useState(0);
 
   useEffect(() => {
@@ -83,6 +78,7 @@ const ComparePage = () => {
   const numColumns = 2;
 
   if (!isValid) return <NotFound />;
+
   return (
     <div>
       <div className="flex w-full text-center">

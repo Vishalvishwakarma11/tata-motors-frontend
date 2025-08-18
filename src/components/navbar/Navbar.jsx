@@ -10,14 +10,20 @@ import { IoCloseSharp } from "react-icons/io5";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import nexonev from "../../assets/images/nav-imgs/nexon-ev.webp";
+import nexon from "../../assets/images/nav-imgs/nexon-nav.webp";
 import punchev from "../../assets/images/nav-imgs/punch-ev.webp";
+import punch from "../../assets/images/nav-imgs/punch-nav.webp";
 import tiagoev from "../../assets/images/nav-imgs/tiago-ev.webp";
+import tiago from "../../assets/images/nav-imgs/tiago-nav.webp";
 import tataLogo from "../../assets/images/tata_white_logo.webp";
 import productData from "../../utils/productData";
 
 const carData = [
+  { name: "Tiago", image: tiago, link: "/tiago" },
   { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev" },
+  { name: "Punch", image: punch, link: "/punch" },
   { name: "Punch.ev", image: punchev, link: "/punch.ev" },
+  { name: "Nexon", image: nexon, link: "/nexon" },
   { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
 ];
 
