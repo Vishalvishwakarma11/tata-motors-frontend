@@ -5,6 +5,12 @@ import { Link } from "react-router-dom";
 import tataLogo from "../../assets/images/tata-new-logo.webp";
 import { ArrowRight } from "lucide-react";
 const Footer = () => {
+  const navigation = [
+    { label: "Tiago", link: "/tiago" },
+    { label: "Punch", link: "/punch" },
+    { label: "Nexon", link: "/nexon" },
+  ];
+
   const navigationEv = [
     { label: "Tiago.ev", link: "/tiago.ev" },
     { label: "Punch.ev", link: "/punch.ev" },
@@ -61,11 +67,24 @@ const Footer = () => {
             </Link>
           </nav>
         </div>
-
         <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
+          <div className="font-semibold mb-2 text-xl"> ICE </div>
+          <nav className="flex flex-col gap-3">
+            {navigation.map((item) => (
+              <Link
+                key={item.label}
+                to={item.link}
+                className="hover:text-gray-300 flex items-center gap-2"
+              >
+                {item.label} <ArrowRight size={17} />
+              </Link>
+            ))}
+          </nav>
+        </div>
 
-          <div className="font-semibold mb-2 text-xl"> EV </div>
+        <div className="mb-6 md:mb-0">
+          <div className="font-semibold mt-10 mb-2 text-xl"> EV </div>
           <nav className="flex flex-col gap-3">
             {navigationEv.map((item) => (
               <Link

@@ -1,13 +1,16 @@
 import { useEffect, useState } from "react";
-import { useDispatch } from "react-redux";
 import CarComponent from "../components/CarComponents/CarComponent";
 import HeroBannerSlider from "../components/homeSlider/HeroBannerSlider";
 import TestDriveCard from "../components/TestDriveCard/TestDriveCard";
-import { isLoading } from "../redux/slices/commonSlice";
-import { generateNexonEvCarsData } from "../utils/ev/nexon.ev/overview";
-import { generatePunchEvCarsData } from "../utils/ev/punch.ev/overview";
-import { generateTiagoevCarsData } from "../utils/ev/tiago.ev/overview";
 import { slidesDesktop, slidesMobile, testDriveCard } from "../utils/home/home";
+import { useDispatch } from "react-redux";
+import { isLoading } from "../redux/slices/commonSlice";
+import { generateNexonCarsData } from "../utils/Ice/nexon/overview";
+import { generateTiagoCarsData } from "../utils/Ice/tiago/overview";
+import { generatePunchCarsData } from "../utils/Ice/punch/overview";
+import { generateNexonEvCarsData } from "../utils/ev/nexon.ev/overview";
+import { generateTiagoevCarsData } from "../utils/ev/tiago.ev/overview";
+import { generatePunchEvCarsData } from "../utils/ev/punch.ev/overview";
 
 const Home = () => {
   const dispatch = useDispatch();
@@ -15,12 +18,18 @@ const Home = () => {
     0: null,
     1: null,
     2: null,
+    3: null,
+    4: null,
+    5: null,
   });
 
   const carConfigs = [
     { index: 0, isRight: false },
     { index: 1, isRight: true },
     { index: 2, isRight: false },
+    { index: 3, isRight: true },
+    { index: 4, isRight: false },
+    { index: 5, isRight: true },
   ];
 
   useEffect(() => {
@@ -29,12 +38,13 @@ const Home = () => {
         dispatch(isLoading(true));
         console.time(timerLabel);
         const data = await generateFunction().catch((error) => {
+          console.error(`Failed to generate data for ${timerLabel}:`, error);
           return null;
         });
         console.timeEnd(timerLabel);
 
         if (timerLabel == "generateNexonEvCarsData") {
-          // console.log(data, "evdata");
+          console.log(data, "evdata");
         }
 
         if (data) {
@@ -46,12 +56,16 @@ const Home = () => {
         dispatch(isLoading(false));
       } catch (error) {
         dispatch(isLoading(false));
+        console.error(`Failed to fetch car data for ${timerLabel}:`, error);
       }
     };
 
-    fetchCarData(generateNexonEvCarsData, 0, "generateNexonEvCarsData");
-    fetchCarData(generateTiagoevCarsData, 1, "generatetiagoevCarsData");
-    fetchCarData(generatePunchEvCarsData, 2, "generatePunchEvCarsData");
+    fetchCarData(generateNexonCarsData, 0, "generateNexonCarsData");
+    fetchCarData(generateNexonEvCarsData, 1, "generateNexonEvCarsData");
+    fetchCarData(generateTiagoCarsData, 2, "generateTiagoCarsData");
+    fetchCarData(generateTiagoevCarsData, 3, "generatetiagoevCarsData");
+    fetchCarData(generatePunchCarsData, 4, "generatePunchCarsData");
+    fetchCarData(generatePunchEvCarsData, 5, "generatePunchEvCarsData");
   }, []);
 
   return (

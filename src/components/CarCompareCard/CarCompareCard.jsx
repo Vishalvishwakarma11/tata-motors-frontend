@@ -21,7 +21,7 @@ const CarCompareCard = ({
 }) => {
   const dispatch = useDispatch();
   const { productName: currPage } = useParams();
-  const { modelName: useCarModel, modelType } = parseProductName(currPage);
+  const { modelName: useCarModel } = parseProductName(currPage);
   const modelsDetailsWithDifferentProduct = useSelector(
     (state) => state.models.modelsDetailsWithoutProduct
   );
