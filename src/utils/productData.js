@@ -9,17 +9,17 @@ import {
   punchpriceFilerForm,
   punchPriceHeroBanner,
   punchTestDrive2,
-} from "../utils/Ice/punch/price";
+} from "../utils/ice/punch/price";
 import {
   punchFindDealer,
   punchSpecsHeroBanner,
-} from "../utils/Ice/punch/specs";
+} from "../utils/ice/punch/specs";
 import {
   tiagopriceFilerForm,
   tiagoPriceHeroBanner,
   tiagoTestDrive2,
-} from "../utils/Ice/tiago/price";
-import { tiagoSpecsHeroBanner } from "../utils/Ice/tiago/specs";
+} from "../utils/ice/tiago/price";
+import { tiagoSpecsHeroBanner } from "../utils/ice/tiago/specs";
 
 import nexon_knowmore from "../assets/images/overview-nexon/know-more-nexon.avif";
 import punch_knowmore from "../assets/images/overview-punch/digital-showroom-new-1.avif";
@@ -41,13 +41,13 @@ import {
   nexonsafetyTabFeature,
   nexonTechnologySliderFeature,
   nexontestDriveCard,
-} from "../utils/Ice/nexon/overview";
+} from "../utils/ice/nexon/overview";
 import {
   nexonpriceFilerForm,
   nexonPriceHeroBanner,
   nexonTestDrive2,
-} from "../utils/Ice/nexon/price";
-import { nexonSpecsHeroBanner } from "../utils/Ice/nexon/specs";
+} from "../utils/ice/nexon/price";
+import { nexonSpecsHeroBanner } from "../utils/ice/nexon/specs";
 import {
   generatePunchCarsData,
   loadPunchCityOutdoor,
@@ -64,8 +64,8 @@ import {
   punchsafetyTabFeature,
   punchTechnologySliderFeature,
   punchtestDriveCard,
-} from "../utils/Ice/punch/overview";
-import { tiagoFindDealer } from "../utils/Ice/tiago/compare";
+} from "../utils/ice/punch/overview";
+import { tiagoFindDealer } from "../utils/ice/tiago/compare";
 import {
   generateTiagoCarsData,
   tiagoCitiesData,
@@ -80,7 +80,7 @@ import {
   tiagosafetyTabFeature,
   tiagoTechnologySliderFeature,
   tiagotestDriveCard,
-} from "../utils/Ice/tiago/overview";
+} from "../utils/ice/tiago/overview";
 import {
   generateNexonEvCarsData,
   loadnexonEvCityOutdoor,
