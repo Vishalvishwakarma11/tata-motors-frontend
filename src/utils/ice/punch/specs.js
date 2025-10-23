@@ -1,6 +1,7 @@
 import punch_m_banner from "../../../assets/images/products-banner/punch_m_banner.avif";
 import punch_banner from "../../../assets/images/products-banner/punch_banner.avif";
 import Dealer_Card from "../../../assets/images/overview-punch/dealership-banner-new.avif";
+import punch_ice_Dealer from "../../../assets/images/overview-punch/punch-dealer.avif";
 
 export const punchSpecsHeroBanner = {
   title: "Specifications",
@@ -12,7 +13,7 @@ export const punchSpecsHeroBanner = {
 // TODO: add modal table specifications for compare part - get it from API
 
 export const punchFindDealer = {
-  backgroundImage: Dealer_Card,
+  backgroundImage: punch_ice_Dealer,
   title: "Find Dealership",
   description:
     "Find a Tata Motors car dealership nearest to you, using the dealer locator.",

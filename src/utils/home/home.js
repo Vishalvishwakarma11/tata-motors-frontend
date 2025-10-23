@@ -62,6 +62,7 @@ import feature_02_tiago from "../../assets/images/home-tiago/feature_02_tiago.jp
 import mystic_seadt_dt_right from "../../assets/images/home-tiago/mystic_seadt_dt_right.avif";
 import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_dt_right_1.avif";
 import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
+import punch_ice_desktop from "../../assets/documents/punch_ice_desktop.avif";
 
 //punch ev image
 
@@ -70,6 +71,14 @@ import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_r
 //ev tiago
 
 export const slidesDesktop = [
+  {
+    image: punch_ice_desktop,
+    price: "Price starts at ₹9.99 Lakh*",
+    title: "Punch.ev",
+    description: "Shaped For You",
+    url: "https://cars.tatamotors.com/punch/overview",
+  },
+
   {
     image: Punch_ev_desktop,
     price: "Price starts at ₹9.99 Lakh*",
