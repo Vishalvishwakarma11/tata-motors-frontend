@@ -219,7 +219,7 @@ const OverviewPage = () => {
             topTitle={designVideoSection.topTitle}
             title={designVideoSection.heading}
             description={designVideoSection.subHeading}
-            videoUrls={[designVideoSection.videoUrl]}
+            videoUrls={[designVideoSection.imageUrl]}
           />
         </section>
       )}

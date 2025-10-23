@@ -1,7 +1,7 @@
-import { useState, useEffect, useRef } from "react";
-import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import ReactPlayer from "react-player";
+import { Link } from "react-router-dom";
 
 const HeroBannerSlider = ({ slidesDesktop, slidesMobile }) => {
   const [currentIndex, setCurrentIndex] = useState(0);

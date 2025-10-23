@@ -1,5 +1,6 @@
 import cladding_on_doors from "../../../assets/images/overview-punch/cladding on doors.avif";
-import eye_catching_dashboard from "../../../assets/images/overview-punch/eye catching dashboard.avif";
+// import eye_catching_dashboard from "../../../assets/images/overview-punch/eye catching dashboard.avif";
+import eye_catching_dashboard from "../../../assets/images/overview-punch/dashboard.avif";
 import Led_Tail_Lamps from "../../../assets/images/overview-punch/Led Tail Lamps.avif";
 import Projector_Headlamp from "../../../assets/images/overview-punch/Projector Headlamp.avif";
 import rear_armrest from "../../../assets/images/overview-punch/rear armrest.avif";
@@ -10,7 +11,8 @@ import DiamondCutAlloyWheels from "../../../assets/images/overview-punch/Diamond
 import Signature_humanity_line from "../../../assets/images/overview-punch/Signature humanity line.avif";
 import spacious_interiors_and_rear_flat_floors from "../../../assets/images/overview-punch/spacious interiors and rear flat floors.avif";
 
-import airbags from "../../../assets/images/overview-punch/airbags.avif";
+// import airbags from "../../../assets/images/overview-punch/airbags.avif";
+import airbags from "../../../assets/images/overview-punch/614X400_02.avif";
 import auto_headlamps from "../../../assets/images/overview-punch/auto-headlamps.avif";
 import electronic_stability_program from "../../../assets/images/overview-punch/electronic-stability-program.avif";
 import fortified_cabin from "../../../assets/images/overview-punch/fortified-cabin.avif";
@@ -35,7 +37,8 @@ import wireless_charger_7 from "../../../assets/images/overview-punch/wireless-c
 
 import auto_fold_orvm from "../../../assets/images/overview-punch/auto-fold-orvm.avif";
 import automatic_climate_control from "../../../assets/images/overview-punch/automatic-climate-control.avif";
-import bootspace from "../../../assets/images/overview-punch/bootspace.avif";
+// import bootspace from "../../../assets/images/overview-punch/bootspace.avif";
+import bootspace from "../../../assets/images/overview-punch/spacious_boots_space.avif";
 import cooled_glove_box from "../../../assets/images/overview-punch/cooled-glove-box.avif";
 import fast_c_type_usb_charger from "../../../assets/images/overview-punch/fast-c-type-usb-charger.avif";
 import follow_me_home_headlamps from "../../../assets/images/overview-punch/follow-me-home-headlamps.avif";
@@ -44,9 +47,12 @@ import height_adjustable from "../../../assets/images/overview-punch/height-adju
 import push_button from "../../../assets/images/overview-punch/push-button.avif";
 import rear_ac_vent from "../../../assets/images/overview-punch/rear-ac-vent.avif";
 
-import Compare from "../../../assets/images/all_cars_banner.jpg";
+// import Compare from "../../../assets/images/all_cars_banner.jpg";
+import Compare from "../../../assets/images/1920x925_copy.avif";
 import Video_Img from "../../../assets/images/overview-punch/90 degree opening.mp4";
-import Test_Drive from "../../../assets/images/overview-punch/book-test-drive-new.avif";
+// import Test_Drive from "../../../assets/images/overview-punch/book-test-drive-new.avif";
+import Schedule_test_Drive from "../../../assets/images/overview-punch/Schedule_for_test_drive_copy.avif";
+import VideoBanner from "../../../assets/images/overview-punch/Punch_1228X696 copy.avif";
 import rear_wiper_and_wash from "../../../assets/images/overview-punch/rear-wiper-and-wash.avif";
 import steering_mounted_controls from "../../../assets/images/overview-punch/steering-mounted-controls.avif";
 import steering_wheel_and_gear_knob from "../../../assets/images/overview-punch/steering-wheel-and-gear-knob.avif";
@@ -62,7 +68,7 @@ export const punchdesignVideoSection = {
   topTitle: "Design",
   heading: "You and Punch!",
   subHeading: "Let the world take notice of two showstoppers.",
-  videoUrl: "https://www.youtube.com/watch?v=2Pi3iJ7uZ-s",
+  imageUrl: VideoBanner,
 };
 
 export const punch90Video = {
@@ -411,7 +417,7 @@ export const punchcomfortSliderFeature = {
 };
 
 export const punchtestDriveCard = {
-  imageSrc: Test_Drive,
+  imageSrc: Schedule_test_Drive,
   title: "Schedule a Test Drive",
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
