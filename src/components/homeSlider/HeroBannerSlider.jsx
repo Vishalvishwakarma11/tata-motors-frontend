@@ -3,11 +3,17 @@ import { useEffect, useRef, useState } from "react";
 import ReactPlayer from "react-player";
 import { Link } from "react-router-dom";
 
-const HeroBannerSlider = ({ slidesDesktop, slidesMobile }) => {
+const HeroBannerSlider = ({
+  slidesDesktop,
+  slidesMobile,
+  autoSlide = true,
+  interval = 5000,
+}) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [slides, setSlides] = useState(slidesDesktop);
   const [playerHeight, setPlayerHeight] = useState("auto");
   const imageRef = useRef(null);
+  const intervalRef = useRef(null);
 
   useEffect(() => {
     const updateSlides = () => {
@@ -55,6 +61,19 @@ const HeroBannerSlider = ({ slidesDesktop, slidesMobile }) => {
       prevIndex == slides.length - 1 ? 0 : prevIndex + 1
     );
   };
+
+  useEffect(() => {
+    if (autoSlide && slides.length > 1) {
+      clearInterval(intervalRef.current);
+      intervalRef.current = setInterval(() => {
+        setCurrentIndex((prevIndex) =>
+          prevIndex === slides.length - 1 ? 0 : prevIndex + 1
+        );
+      }, interval);
+    }
+
+    return () => clearInterval(intervalRef.current);
+  }, [slides, autoSlide, interval]);
 
   const isVideoUrl = (url) =>
     typeof url == "string" &&

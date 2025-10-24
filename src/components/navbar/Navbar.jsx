@@ -19,12 +19,12 @@ import tataLogo from "../../assets/images/tata_white_logo.webp";
 import productData from "../../utils/productData";
 
 const carData = [
-  { name: "Tiago", image: tiago, link: "/tiago" },
   { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev" },
-  { name: "Punch", image: punch, link: "/punch" },
-  { name: "Punch.ev", image: punchev, link: "/punch.ev" },
-  { name: "Nexon", image: nexon, link: "/nexon" },
   { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
+  { name: "Punch.ev", image: punchev, link: "/punch.ev" },
+  { name: "Tiago", image: tiago, link: "/tiago" },
+  { name: "Nexon", image: nexon, link: "/nexon" },
+  { name: "Punch", image: punch, link: "/punch" },
 ];
 
 const sidebarLinks = [
@@ -36,7 +36,7 @@ const sidebarLinks = [
       image: car.image,
     })),
   },
-  { name: "Test Drive", link: "/test-drive" },
+  { name: "Book a test drive", link: "/test-drive" },
   { name: "Book a Service", link: "/service" },
   { name: "Dealer Locator", link: "/dealer-locator" },
   { name: "Sitemap", link: "/sitemap" },
@@ -484,10 +484,10 @@ const Navbar = () => {
 
           <div className="flex-1 p-4 bg-[#F8F8F8] text-[#383737] md:pt-[90px] lg:pt-[130px] h-full">
             <h2 className="md:text-[40px] text-2xl font-semibold mb-2 text-center">
-              Our Models
+              Drive your NEW FOREVER
             </h2>
             <p className="text-[#383737] mb-6 md:text-lg text-sm text-center font-light">
-              Drive NEW FOREVER. A whole new range of cars from Tata Motors.
+              A whole new range of cars from Tata Motors.
             </p>
             <div className="h-full overflow-y-auto pb-[130px]">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
