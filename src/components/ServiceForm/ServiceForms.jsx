@@ -214,9 +214,15 @@ const ServiceForm = () => {
           </div>
         ) : (
           <>
-            <h2 className="text-center text-2xl font-semibold mb-8 md:mb-10">
-              Please fill in the form below
+            <h2 className="text-center text-2xl font-semibold">
+              {/* Please fill in the form below */}
+              Keep your vehicle performing at its best.
             </h2>
+            <h4 className="text-center text-2sm font-normal mb-8 md:mb-10">
+              {/* Please fill in the form below */}
+              Book your service appointment today by filling out the form below
+              our team will contact you to confirm the details.
+            </h4>
             {error && (
               <div className="text-red-500 text-center mb-4">
                 Error: {error}
