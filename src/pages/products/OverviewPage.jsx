@@ -184,11 +184,11 @@ const OverviewPage = () => {
         </section>
       )} */}
 
-      {citiesData && (
+      {/* {citiesData && (
         <section id="showroom-price" className="mx-auto">
           <ShowroomPrice citiesData={citiesData} />
         </section>
-      )}
+      )} */}
 
       {designHeroBannersData && (
         <section className="pt-[40px]">
