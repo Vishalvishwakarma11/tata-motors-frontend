@@ -84,7 +84,7 @@ const MapComponent = () => {
     <div className="relative w-full h-[600px] overflow-hidden">
       <LoadScript
         key={productName}
-        googleMapsApiKey="AIzaSyB2rUJVOT2fDwAQJU2oYFERU-cCUHnGKTY"
+        googleMapsApiKey="AIzaSyBz-g8HzYh9ZULIINa7L9q2C3eAERqM8KY"
         onError={(error) => {
           setMapError(
             "Failed to load Google Maps. Please check your API key and network connection."
