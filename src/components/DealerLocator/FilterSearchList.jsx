@@ -1,16 +1,6 @@
+import { ChevronDown, ChevronUp, Mail, PhoneCall, Star, X } from "lucide-react";
 import { useState } from "react";
 import { IoClose } from "react-icons/io5";
-import {
-  ChevronDown,
-  ChevronUp,
-  X,
-  Heart,
-  Star,
-  PhoneCall,
-  Mail,
-  LocateFixed,
-} from "lucide-react";
-import CityDropdown from "./CityDropdown";
 
 const dealerships = [
   {
@@ -18,10 +8,7 @@ const dealerships = [
     name: "Allied Motors",
     phone: "+2304012900",
     email: "info@alliedmotors.co",
-    // distance: "0.8 kms away",
     address: "Allied Motors, Audi Zentrum, State House Ave, Moka, Mauritius",
-    // rating: 3.2,
-    // reviews: 45,
     openingHours: {
       weekdays: "7.30 AM to 6 PM",
       sunday: "Closed",
@@ -66,33 +53,6 @@ const FilterSearchList = () => {
     setSelectedFilters([]);
   };
 
-  // const useMyLocation = () => {
-  //   if (navigator.geolocation) {
-  //     navigator.geolocation.getCurrentPosition(
-  //       (position) => {
-  //         const { latitude, longitude } = position.coords;
-  //         fetch(
-  //           `https://nominatim.openstreetmap.org/reverse?format=json&lat=${latitude}&lon=${longitude}`
-  //         )
-  //           .then((response) => response.json())
-  //           .then((data) => {
-  //             if (data.address.city) {
-  //               setCity(`${data.address.city}, ${data.address.state_code}`);
-  //             } else {
-  //               alert("Location not found. Please enter manually.");
-  //             }
-  //           })
-  //           .catch(() => alert("Failed to get location."));
-  //       },
-  //       () => {
-  //         alert("Location access denied. Please enable location services.");
-  //       }
-  //     );
-  //   } else {
-  //     alert("Geolocation is not supported by your browser.");
-  //   }
-  // };
-
   const renderStars = (rating, reviews) => {
     const totalStars = 5;
     const filledStars = Math.floor(rating);
@@ -128,37 +88,6 @@ const FilterSearchList = () => {
 
   return (
     <div className="p-4 md:max-w-md relative overflow-hidden mx-auto">
-      {/* <div className="mb-4">
-        <label className="block text-base font-medium text-[#7a8084]">
-          Search by CITY or PIN
-        </label>
-        <CityDropdown selectedCity={city} setSelectedCity={setCity} />
-      </div> */}
-
-      {/* <button
-        onClick={useMyLocation}
-        className="w-full flex items-center justify-end gap-2 pb-3  text-[#383737] rounded-md hover:bg-gray-200 transition"
-      >
-        <LocateFixed size={18} className="text-[#307fe2]" />
-        <span className="text-base font-medium text-[#307fe2]">
-          use my location
-        </span>
-      </button> */}
-
-      {/* <button
-        onClick={toggleFilter}
-        className="w-full border-2 border-[#307fe2] text-[#307fe2] p-2 text-base font-normal no-underline pt-3 pb-3 leading-4 tracking-[0.64px] outline-none"
-      >
-        Filters {selectedFilters.length > 0 && `(${selectedFilters.length})`}
-      </button> */}
-
-      {/* <button
-        onClick={() => {}}
-        className="w-full border-2 border-[#307fe2] text-[#307fe2] p-2 text-base font-normal no-underline pt-3 pb-3 leading-4 tracking-[0.64px] outline-none"
-      >
-        Search
-      </button> */}
-
       {selectedFilters.length > 0 && (
         <div className="mt-2">
           {selectedFilters.map((filter) => (
@@ -248,7 +177,6 @@ const FilterSearchList = () => {
               onClick={() => toggleAccordion(dealer.id)}
             >
               <h3 className="text-xl font-medium leading-5 ">{dealer.name}</h3>
-              {/* {expandedDealer == dealer.id ? <ChevronUp /> : <ChevronDown />} */}
             </div>
 
             {dealer.rating && (
@@ -266,10 +194,6 @@ const FilterSearchList = () => {
             </div>
             <p className="text-[#7a8084] pt-3 pl-3">{dealer.distance}</p>
             <p className="text-[#7a8084] pt-3 pl-3">{dealer.address}</p>
-            {/* <a href="#" className="text-blue-600 text-sm pt-3 pl-3">
-              Get Directions →
-            </a> */}
-
             <div className="mt-2">
               <p className="font-normal text-[#7a8084] pt-3 pl-3">Services</p>
               <p className="text-[#383737] pl-3">{dealer.services}</p>
@@ -296,10 +220,32 @@ const FilterSearchList = () => {
                 </div>
               )}
 
-              {/* <button className="mt-2 text-sm flex items-center gap-1 pt-3 pl-3">
-                <Heart size={16} className="text-gray-600" />
-                <span className="text-[#307fe2]">Save</span>
-              </button> */}
+              <a
+                onClick={() => {
+                  const destination = `${dealer.position?.lat || -20.23333},${
+                    dealer.position?.lng || 57.423964
+                  }`;
+                  const user = window.userLocation;
+
+                  if (!user) {
+                    alert(
+                      "Unable to detect your location. Please enable location access."
+                    );
+                    window.open(
+                      `https://www.google.com/maps/dir/?api=1&destination=${destination}`,
+                      "_blank"
+                    );
+                    return;
+                  }
+
+                  const origin = `${user.lat},${user.lng}`;
+                  const googleMapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${destination}`;
+                  window.open(googleMapsUrl, "_blank");
+                }}
+                className="inline-block mt-3 ml-3 bg-[#307fe2] text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700 transition cursor-pointer"
+              >
+                Get Directions →
+              </a>
             </div>
           </div>
         ))}
