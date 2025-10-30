@@ -22,13 +22,13 @@ import charger_in_front from "../../../assets/images/overview-tiago-ev/technolog
 import push_entry_push_start from "../../../assets/images/overview-tiago-ev/comfort/push-entry-push-start.jpeg";
 import cruise_control_comfort from "../../../assets/images/overview-tiago-ev/comfort/cruise-control-13.jpeg";
 import fully_automatic_temperature_control from "../../../assets/images/overview-tiago-ev/comfort/fully-automatic-temperature-control-2.jpeg";
-import rain_sensing_wiper from "../../../assets/images/overview-tiago-ev/comfort/rain-sensing-wiper-3.jpeg";
+import rain_sensing_wiper from "../../../assets/images/overview-tiago-ev/comfort/rain-sensing-wiper-3.avif";
 import led_headlamp from "../../../assets/images/overview-tiago-ev/comfort/led-headlamp.jpeg";
-import electrically_adjustable from "../../../assets/images/overview-tiago-ev/comfort/electrically-adjustable-orvm.jpeg";
-import height_adjustable_seat from "../../../assets/images/overview-tiago-ev/comfort/height-adjustable-seat.jpeg";
+import electrically_adjustable from "../../../assets/images/overview-tiago-ev/comfort/electrically-adjustable-orvm.avif";
+import height_adjustable_seat from "../../../assets/images/overview-tiago-ev/comfort/height-adjustable-seat.avif";
 import cooled_glove_box from "../../../assets/images/overview-tiago-ev/comfort/cooled-glove-box-1.jpeg";
 import electric_tailgat_release from "../../../assets/images/overview-tiago-ev/comfort/electric-tailgat-release.jpeg";
-import follow_me_home_headlamps from "../../../assets/images/overview-tiago-ev/comfort/follow-me-home-headlamps.jpeg";
+import follow_me_home_headlamps from "../../../assets/images/overview-tiago-ev/comfort/follow-me-home-headlamps.avif";
 import bootspace from "../../../assets/images/overview-tiago-ev/comfort/bootspace.jpeg";
 import multi_drive_modes from "../../../assets/images/overview-tiago-ev/safety/multi-drive-modes-1.jpeg";
 import airbag from "../../../assets/images/overview-tiago-ev/safety/airbag.jpeg";
