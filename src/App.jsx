@@ -1,7 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 import { Route, Routes, useLocation } from "react-router-dom";
-
 import NewsEventsComponent from "./components/AboutUs/NewsEventsComponent";
 import ActionFloatingButtons from "./components/FloatingButtons/ActionFloatingButtons";
 import FloatingButtons from "./components/FloatingButtons/FloatingButtons";
@@ -10,11 +9,10 @@ import Loader from "./components/loader/Loader";
 import { ModalProvider } from "./components/Modal/ModalProvider";
 import Navbar from "./components/navbar/Navbar";
 import NotFound from "./components/notFound/NotFound";
-
-import Article from "./pages/About/Article";
-import OurStory from "./pages/About/OurStory";
+import ModelForm from "./components/FloatingButtons/ModelForm";
 import ContactUs from "./pages/ContactUs";
 import DealerLocator from "./pages/DealerLocator";
+import Home from "./pages/Home";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import ComparePage from "./pages/products/ComparePage";
 import OverviewPage from "./pages/products/OverviewPage";
@@ -24,7 +22,6 @@ import Service from "./pages/Service";
 import Sitemap from "./pages/Sitemap";
 import TermsCondition from "./pages/TermsCondition";
 import TestDrive from "./pages/TestDrive";
-import Home from "./pages/Home";
 
 const navigation = [
   { label: "Home", link: "/", component: <Home /> },
@@ -65,7 +62,6 @@ const ScrollToTop = () => {
       behavior: "smooth",
     });
   }, [pathname]);
-
   return null;
 };
 
@@ -117,6 +113,7 @@ const App = () => {
   const { loading: priceLoading } = useSelector((state) => state.price);
   const { loading: contactLoading } = useSelector((state) => state.contact);
   const { loading: commonLoading } = useSelector((state) => state.common);
+  const [showForm, setShowForm] = useState(false);
 
   const location = useLocation();
   const isProductPage = /^\/[^/]+\/(overview|specs|price|compare)/.test(
@@ -125,6 +122,13 @@ const App = () => {
 
   const loadingValue =
     modelsLoading || priceLoading || contactLoading || commonLoading;
+
+  useEffect(() => {
+    const callFormModel = setTimeout(() => {
+      setShowForm(true);
+    }, 8000);
+    return () => clearTimeout(callFormModel);
+  }, []);
 
   return (
     <ModalProvider>
@@ -143,6 +147,7 @@ const App = () => {
           <Route path="*" element={<NotFound />} />
         </Routes>
         <FloatingButtons />
+        {showForm && <ModelForm onClose={() => setShowForm(false)} />}
         {loadingValue && <Loader />}
         <Footer />
       </div>
