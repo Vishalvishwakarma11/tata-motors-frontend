@@ -1,6 +1,6 @@
 import tiago_m_banner from "../../../assets/images/products-banner/tiago_m_banner.avif";
 import tiago_banner from "../../../assets/images/products-banner/tiago_banner.avif";
-import DealerShip_Img from "../../../assets/images/overview-tiago/find-dealership-1-1.webp";
+import DealerShip_Img from "../../../assets/images/overview-tiago/find-dealership-1-1.avif";
 
 export const tiagoPriceHeroBanner = {
   title: "Price",

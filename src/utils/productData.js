@@ -23,7 +23,7 @@ import { tiagoSpecsHeroBanner } from "../utils/ice/tiago/specs";
 
 import nexon_knowmore from "../assets/images/overview-nexon/know-more-nexon.avif";
 import punch_knowmore from "../assets/images/overview-punch/digital-showroom-new-1.avif";
-import tiago_knowmore from "../assets/images/tiago-knowmore.webp";
+import tiago_knowmore from "../assets/images/tiago-knowmore.avif";
 
 import {
   generateNexonCarsData,

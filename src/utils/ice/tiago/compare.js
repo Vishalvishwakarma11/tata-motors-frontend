@@ -1,4 +1,4 @@
-import Dealer_Card from "../../../assets/images/overview-tiago/find-dealership-1-1.webp";
+import Dealer_Card from "../../../assets/images/overview-tiago/find-dealership-1-1.avif";
 
 export const tiagoFindDealer = {
   backgroundImage: Dealer_Card,
