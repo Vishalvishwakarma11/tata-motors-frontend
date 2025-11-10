@@ -1,11 +1,12 @@
-import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/1440x500_nexon.ev.avif";
+import nexon_ev__desktop_banner from "../../../assets/images/overview-nexon-ev/nexon-ev-price-desktop-banner.avif";
+import nexon_ev_mobile_banner from "../../../assets/images/overview-nexon-ev/nexon-ev-price-mobile-banner.avif";
 import dealerfinder_nexon_ev from "../../../assets/images/overview-nexon-ev/find-dealership-1.avif";
 
 export const nexonEvSpecsHeroBanner = {
   title: "Specifications",
   subtitle: "Nexon.ev",
-  imageMobile: nexon_ev_banner,
-  imageDesktop: nexon_ev_banner,
+  imageDesktop: nexon_ev__desktop_banner,
+  imageMobile: nexon_ev_mobile_banner,
 };
 
 export const compareCard = {
