@@ -18,7 +18,7 @@ export const handleSubmitForm = createAsyncThunk(
         detailIssue,
         comment,
         model,
-        userPincode,
+        userAddress,
       } = values;
       const data = {
         type,
@@ -33,7 +33,7 @@ export const handleSubmitForm = createAsyncThunk(
         detailIssue,
         comment,
         model,
-        userPincode,
+        userAddress,
       };
       const payload = Object.fromEntries(
         Object.entries(data).filter(

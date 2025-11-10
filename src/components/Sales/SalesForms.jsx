@@ -13,7 +13,7 @@ const initialValues = {
   number: "",
   model: "",
   email: "",
-  userPincode: "",
+  userAddress: "",
   terms: false,
 };
 
@@ -181,13 +181,10 @@ const SalesForm = ({ bg }) => {
                 <div className="flex flex-col md:flex-row gap-4">
                   <FieldWithError
                     name="email"
-                    placeholder="Email ID (Optional)"
+                    placeholder="Email ID"
                     type="email"
                   />
-                  <FieldWithError
-                    name="userPincode"
-                    placeholder="Pincode (Optional)"
-                  />
+                  <FieldWithError name="userAddress" placeholder="Address" />
                 </div>
 
                 <label className="flex items-start gap-2 text-sm mt-2 cursor-pointer">
