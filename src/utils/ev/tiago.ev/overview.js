@@ -34,7 +34,7 @@ import multi_drive_modes from "../../../assets/images/overview-tiago-ev/safety/m
 import airbag from "../../../assets/images/overview-tiago-ev/safety/airbag.jpeg";
 import abs from "../../../assets/images/overview-tiago-ev/safety/abs.jpeg";
 import hill_ascend_control from "../../../assets/images/overview-tiago-ev/safety/hill-ascend-control.jpeg";
-import camera_with_guidelines from "../../../assets/images/overview-tiago-ev/safety/camera-with-guidelines.jpeg";
+import camera_with_guidelines from "../../../assets/images/overview-tiago-ev/safety/camera-with-guidelines.avif";
 import electric_tailgat_release_safety from "../../../assets/images/overview-tiago-ev/safety/electric-tailgat-release.jpeg";
 import rear_seats_3_point from "../../../assets/images/overview-tiago-ev/safety/rear-seats-3-point.jpeg";
 import i_tpms from "../../../assets/images/overview-tiago-ev/safety/i-tpms.jpeg";
@@ -400,7 +400,7 @@ export const tiagoevcomfortSliderFeature = {
         imageUrl: electric_tailgat_release,
       },
       {
-        title: "Follow-Me-Home Lights",
+        title: "Follow Me Home Lights",
         description: "Lights will guide you home.",
         imageUrl: follow_me_home_headlamps,
       },

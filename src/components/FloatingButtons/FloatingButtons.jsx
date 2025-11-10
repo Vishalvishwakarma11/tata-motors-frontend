@@ -20,7 +20,7 @@ const FloatingButtons = () => {
   return (
     <div className="fixed bottom-6 right-6 flex flex-col items-end space-y-3 z-50">
       <a
-        href="https://wa.me/7977651234"
+        href="https://wa.me/58631698"
         target="_blank"
         rel="noopener noreferrer"
         className="bg-green-500 hover:bg-green-600 text-white p-3 rounded-full shadow-lg transition"
