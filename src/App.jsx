@@ -25,11 +25,11 @@ import TestDrive from "./pages/TestDrive";
 
 const navigation = [
   { label: "Home", link: "/", component: <Home /> },
-  {
-    label: "News and Events",
-    link: "/news-events",
-    component: <NewsEventsComponent />,
-  },
+  // {
+  //   label: "News and Events",
+  //   link: "/news-events",
+  //   component: <NewsEventsComponent />,
+  // },
   // { label: "Article", link: "/article", component: <Article /> },
   // { label: "Our Story", link: "/brand-story", component: <OurStory /> },
   { label: "Contact Us", link: "/contact", component: <ContactUs /> },

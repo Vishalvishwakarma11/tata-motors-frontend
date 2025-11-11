@@ -41,8 +41,9 @@ import rear_ac_vent from "../../../assets/images/overview-nexon/comfort_delight/
 import fully_automatic from "../../../assets/images/overview-nexon/comfort_delight/fully-automatic-temperature-control-1.avif";
 import test_drive_nexon from "../../../assets/images/overview-nexon/book-test-drive-3.avif";
 import dealerfinder_nexon from "../../../assets/images/overview-nexon/find-dealership-nexon.avif";
+import electrice_roof_banner from "../../../assets/images/overview-nexon/electric-roof.avif";
 
-import Compare from "../../../assets/images/all_cars_banner.jpg";
+import Compare from "../../../assets/images/all_cars_banner.avif";
 
 import { nexonColorVariation } from "../../home/home";
 
@@ -130,7 +131,7 @@ export const nexondesignVideoSection2 = {
   topTitle: "",
   heading: "Electric Sunroof",
   subHeading: "Bask in some natural light with the all new Panoramic sunroof.",
-  videoUrl: "https://www.youtube.com/watch?v=kWuDVBIaDbQ", //dummy vid
+  videoUrl: electrice_roof_banner,
 };
 
 export const nexonsafetyHero = {
