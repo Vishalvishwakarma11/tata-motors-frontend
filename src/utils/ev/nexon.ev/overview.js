@@ -608,29 +608,29 @@ export const nexonevsPerformanceHero = {
   imageAlt: "Atlas Platform",
 };
 
-export const nexonEvPerformanceStatsOverview = [
-  {
-    title: "Range",
-    value:
-      "Certified full charge range as per MIDC Part 1 + Part 2 (km) : 489#",
-    unit: "Km",
-  },
-  {
-    title: "Fast Charge",
-    value: "40 mins*",
-    unit: "mins*",
-  },
-  {
-    title: "0 to 100 kmph",
-    value: "8.9^",
-    unit: "sec",
-  },
-  {
-    title: "Safety",
-    value: "5-star rated safety",
-    unit: "",
-  },
-];
+// export const nexonEvPerformanceStatsOverview = [
+//   {
+//     title: "Range",
+//     value:
+//       "Certified full charge range as per MIDC Part 1 + Part 2 (km) : 489#",
+//     unit: "Km",
+//   },
+//   {
+//     title: "Fast Charge",
+//     value: "40 mins*",
+//     unit: "mins*",
+//   },
+//   {
+//     title: "0 to 100 kmph",
+//     value: "8.9^",
+//     unit: "sec",
+//   },
+//   {
+//     title: "Safety",
+//     value: "5-star rated safety",
+//     unit: "",
+//   },
+// ];
 
 export const nexonEvCitiesData = {
   price: 1549990,
