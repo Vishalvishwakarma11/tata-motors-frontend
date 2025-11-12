@@ -5,7 +5,7 @@ import punchspec from "../../../assets/images/overview-punch-ev/1440x500_Punch.e
 
 export const punchevSpecsHeroBanner = {
   title: "Specifications",
-  subtitle: "Taigo.ev",
+  subtitle: "Punch.ev",
   imageMobile: punchspec,
   imageDesktop: punchspec,
 };

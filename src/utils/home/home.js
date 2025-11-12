@@ -71,17 +71,17 @@ import punch_ice_desktop from "../../assets/documents/punch_ice_desktop.avif";
 //ev tiago
 
 export const slidesDesktop = [
-  {
-    image: punch_ice_desktop,
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "Punch.ev",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/punch/overview",
-  },
+  // {
+  //   image: punch_ice_desktop,
+  //   price: "Price starts at Rs. XXX",
+  //   title: "Punch",
+  //   description: "Shaped For You",
+  //   url: "https://cars.tatamotors.com/punch/overview",
+  // },
 
   {
     image: Punch_ev_desktop,
-    price: "Price starts at ₹9.99 Lakh*",
+    price: "Price starts at Rs. 1,275,000*",
     title: "Punch.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
@@ -102,13 +102,14 @@ export const slidesDesktop = [
   // },
   {
     image: Tiago_ev_desktop,
+    price: "Price starts at Rs. 1,125,000*",
     title: "Tiago.ev",
     description: "Reclaim Your Life",
     // url: "https://cars.tatamotors.com/safari.html",
   },
   {
     image: Nexon_ev_desktop,
-    price: "Price starts at ₹7.99 Lakh*",
+    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
     description: "Drive The Future",
     url: "https://tmm.ottokonnect.com/nexon.html",
@@ -139,7 +140,7 @@ export const slidesMobile = [
   },
   {
     image: Nexon_ev_mobile,
-    price: "Price starts at ₹9.99 Lakh*",
+    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
