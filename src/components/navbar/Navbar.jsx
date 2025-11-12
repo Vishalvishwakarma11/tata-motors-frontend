@@ -13,7 +13,7 @@ import nexonev from "../../assets/images/nav-imgs/nexon-ev.webp";
 import nexon from "../../assets/images/nav-imgs/nexon-nav.webp";
 import punchev from "../../assets/images/nav-imgs/punch-ev.webp";
 import punch from "../../assets/images/nav-imgs/punch-nav.webp";
-import tiagoev from "../../assets/images/nav-imgs/tiago-ev.webp";
+import tiagoev from "../../assets/images/nav-imgs/tiago-ev.png";
 import tiago from "../../assets/images/nav-imgs/tiago-nav.webp";
 import tataLogo from "../../assets/images/tata_white_logo.webp";
 import productData from "../../utils/productData";
