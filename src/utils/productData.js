@@ -98,7 +98,7 @@ import {
   nexonEvperformanceSliderFeature,
   // nexonevPerformanceSliderFeature,
   nexonEvperformanceSliderFeature1,
-  nexonEvPerformanceStatsOverview,
+  // nexonEvPerformanceStatsOverview,
   nexonevPerformanceTabFeature,
   nexonevPerformanceTabFeature1,
   nexonevSafetyHero,
@@ -342,7 +342,7 @@ const productData = {
       overviewImageSection: nexonEvoverviewImageSection,
 
       dayNight: loadnexonEvCityOutdoor,
-      evPerformanceStatsOverview: nexonEvPerformanceStatsOverview,
+      // evPerformanceStatsOverview: nexonEvPerformanceStatsOverview,
       safetyHero: nexonevSafetyHero,
       safetySliderFeature: nexonevSafetySliderFeature,
       comfortSliderFeature: nexonevComfortSliderFeature,
