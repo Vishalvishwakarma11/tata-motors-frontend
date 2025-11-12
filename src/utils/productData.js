@@ -160,6 +160,7 @@ import {
   tiagoevtestDriveCard,
 } from "./ev/tiago.ev/overview";
 import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
+import { tiagoevPriceHeroBanner } from "./ev/tiago.ev/price";
 
 import {
   nexonevdesignImageSection,
@@ -402,9 +403,9 @@ const productData = {
       compareCard: tiagoevCompare,
     },
     price: {
-      heroBanner: "",
-      knowMoreImg: "",
-      priceFilerForm: "",
+      heroBanner: tiagoevPriceHeroBanner,
+      // knowMoreImg: "",
+      // priceFilerForm: "",
       compareCard: tiagoevCompare,
       testDrive2: tiagoevFindDealer,
     },
