@@ -1,13 +1,19 @@
 import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
-import { Route, Routes, useLocation } from "react-router-dom";
+import {
+  Navigate,
+  Route,
+  Routes,
+  useLocation,
+  useParams,
+} from "react-router-dom";
 import NewsEventsComponent from "./components/AboutUs/NewsEventsComponent";
 import ActionFloatingButtons from "./components/FloatingButtons/ActionFloatingButtons";
 import FloatingButtons from "./components/FloatingButtons/FloatingButtons";
 import Footer from "./components/Footer/Footer";
 import Loader from "./components/loader/Loader";
 import { ModalProvider } from "./components/Modal/ModalProvider";
-import Navbar from "./components/navbar/Navbar";
+import Navbar, { carData } from "./components/navbar/Navbar";
 import NotFound from "./components/notFound/NotFound";
 import ModelForm from "./components/FloatingButtons/ModelForm";
 import ContactUs from "./pages/ContactUs";
@@ -25,11 +31,11 @@ import TestDrive from "./pages/TestDrive";
 
 const navigation = [
   { label: "Home", link: "/", component: <Home /> },
-  // {
-  //   label: "News and Events",
-  //   link: "/news-events",
-  //   component: <NewsEventsComponent />,
-  // },
+  {
+    label: "News and Events",
+    link: "/news-events",
+    component: <NewsEventsComponent />,
+  },
   // { label: "Article", link: "/article", component: <Article /> },
   // { label: "Our Story", link: "/brand-story", component: <OurStory /> },
   { label: "Contact Us", link: "/contact", component: <ContactUs /> },
@@ -108,6 +114,19 @@ const ProductRoutes = () => (
   </Routes>
 );
 
+const ProductGuard = ({ children }) => {
+  const { productName } = useParams();
+  const launchedProducts = carData
+    .filter((car) => car.isLaunched)
+    .map((car) => car.name.toLowerCase());
+
+  if (productName && !launchedProducts.includes(productName.toLowerCase())) {
+    return <Navigate to="/" replace />;
+  }
+
+  return children;
+};
+
 const App = () => {
   const { loading: modelsLoading } = useSelector((state) => state.models);
   const { loading: priceLoading } = useSelector((state) => state.price);
@@ -143,7 +162,14 @@ const App = () => {
               element={item.component || <Home />}
             />
           ))}
-          <Route path="/:productName/*" element={<ProductRoutes />} />
+          <Route
+            path="/:productName/*"
+            element={
+              <ProductGuard>
+                <ProductRoutes />
+              </ProductGuard>
+            }
+          />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <FloatingButtons />
