@@ -104,6 +104,7 @@ export async function generateTiagoevCarsData() {
     description: TiagoevColorVariation.description,
     carColors,
     featureImg: TiagoevColorVariation.featureImg,
+    brochure: TiagoevColorVariation.brochure,
   };
 }
 

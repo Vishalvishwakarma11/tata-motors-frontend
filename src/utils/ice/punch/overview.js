@@ -501,6 +501,7 @@ export async function generatePunchCarsData() {
     description: punchColorVariation.description,
     carColors,
     featureImg: punchColorVariation.featureImg,
+    brochure: punchColorVariation.brochure,
   };
 }
 

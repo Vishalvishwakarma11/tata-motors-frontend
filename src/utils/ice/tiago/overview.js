@@ -100,6 +100,7 @@ export async function generateTiagoCarsData() {
     description: tiagoColorVariation.description,
     carColors,
     featureImg: tiagoColorVariation.featureImg,
+    brochure: tiagoColorVariation.brochure,
   };
 }
 

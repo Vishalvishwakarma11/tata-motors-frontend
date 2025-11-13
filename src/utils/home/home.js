@@ -64,12 +64,6 @@ import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_d
 import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
 import punch_ice_desktop from "../../assets/documents/punch_ice_desktop.avif";
 
-//punch ev image
-
-//nexon.ev image
-
-//ev tiago
-
 export const slidesDesktop = [
   {
     image: punch_ice_desktop,
@@ -181,6 +175,7 @@ export const tiagoColorVariation = {
     prod_1: feature_01_tiago,
     prod_2: feature_02_tiago,
   },
+  brochure: "tiago-brochure",
 };
 
 export const punchColorVariation = {
@@ -214,6 +209,7 @@ export const punchColorVariation = {
     prod_1: feature_01_punch,
     prod_2: feature_02_punch,
   },
+  brochure: "punch-brochure",
 };
 
 export const nexonColorVariation = {
@@ -251,6 +247,7 @@ export const nexonColorVariation = {
     prod_1: feature_01_nexon,
     prod_2: feature_02_nexon,
   },
+  brochure: "nexon-brochure",
 };
 
 export const punchEvColorVariation = {
@@ -284,6 +281,7 @@ export const punchEvColorVariation = {
     prod_1: Punch_ev_Feature,
     prod_2: feature_02_punch_ev,
   },
+  brochure: "punchev-brochure",
 };
 
 export const nexonEvColorVariation = {
@@ -316,6 +314,7 @@ export const nexonEvColorVariation = {
     prod_1: Nexonev_Feature,
     prod_2: Nexonev_728x300,
   },
+  brochure: "nexonev-brochure",
 };
 
 export const TiagoevColorVariation = {
@@ -353,6 +352,7 @@ export const TiagoevColorVariation = {
     prod_1: Tiago_ev_Feature,
     prod_2: Tiago_ev_728x300,
   },
+  brochure: "tiagoev-brochure",
 };
 
 export const testDriveCard = {

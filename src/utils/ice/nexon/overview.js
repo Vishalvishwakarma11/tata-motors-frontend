@@ -471,6 +471,7 @@ export async function generateNexonCarsData() {
     description: nexonColorVariation.description,
     carColors,
     featureImg: nexonColorVariation.featureImg,
+    brochure: nexonColorVariation.brochure,
   };
 }
 

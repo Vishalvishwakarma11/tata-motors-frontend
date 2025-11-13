@@ -33,19 +33,12 @@ const Home = () => {
   ];
 
   useEffect(() => {
-    const fetchCarData = async (generateFunction, index, timerLabel) => {
+    const fetchCarData = async (generateFunction, index) => {
       try {
         dispatch(isLoading(true));
-        console.time(timerLabel);
         const data = await generateFunction().catch((error) => {
-          console.error(`Failed to generate data for ${timerLabel}:`, error);
           return null;
         });
-        console.timeEnd(timerLabel);
-
-        if (timerLabel == "generateNexonEvCarsData") {
-          console.log(data, "evdata");
-        }
 
         if (data) {
           setCarData((prev) => ({
@@ -56,16 +49,15 @@ const Home = () => {
         dispatch(isLoading(false));
       } catch (error) {
         dispatch(isLoading(false));
-        console.error(`Failed to fetch car data for ${timerLabel}:`, error);
       }
     };
 
-    fetchCarData(generateNexonCarsData, 0, "generateNexonCarsData");
-    fetchCarData(generateNexonEvCarsData, 1, "generateNexonEvCarsData");
-    fetchCarData(generateTiagoCarsData, 2, "generateTiagoCarsData");
-    fetchCarData(generateTiagoevCarsData, 3, "generatetiagoevCarsData");
-    fetchCarData(generatePunchCarsData, 4, "generatePunchCarsData");
-    fetchCarData(generatePunchEvCarsData, 5, "generatePunchEvCarsData");
+    fetchCarData(generateNexonCarsData, 0);
+    fetchCarData(generateNexonEvCarsData, 1);
+    fetchCarData(generateTiagoCarsData, 2);
+    fetchCarData(generateTiagoevCarsData, 3);
+    fetchCarData(generatePunchCarsData, 4);
+    fetchCarData(generatePunchEvCarsData, 5);
   }, []);
 
   return (

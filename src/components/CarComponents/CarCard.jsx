@@ -1,7 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 
 const CarCard = ({ carData, bookBtn = false, isRight }) => {
-  const navigate = useNavigate();
   return (
     <div
       className={`bg-[#f8f8f8] md:p-[100px] py-8 px-4 md:grid items-center ${
@@ -69,6 +68,28 @@ const CarCard = ({ carData, bookBtn = false, isRight }) => {
             </svg>
           </Link>
         </div>
+        {carData?.brochure && (
+          <div
+            onClick={() => console.log(carData?.brochure)}
+            className="flex cursor-pointer items-center text-blue-500 mt-4  "
+          >
+            Download Brochure
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth={2}
+              stroke="currentColor"
+              className="w-5 h-5 ml-1"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
+              />
+            </svg>
+          </div>
+        )}
       </div>
     </div>
   );
