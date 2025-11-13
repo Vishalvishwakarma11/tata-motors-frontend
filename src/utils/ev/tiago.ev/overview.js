@@ -3,8 +3,10 @@ import tiago_dual_tone_roof_design from "../../../assets/images/overview-tiago-e
 import tiago_hyperstylewheels_design from "../../../assets/images/overview-tiago-ev/design/tiago_hyperstylewheels_design.avif";
 import tiago_drls_desgin from "../../../assets/images/overview-tiago-ev/design/tiago_drls_desgin.avif";
 import tiago_shark_fin_antenna_design from "../../../assets/images/overview-tiago-ev/design/tiago_shark_fin_antenna_design.avif";
+import Body_coloured_door_handles from "../../../assets/images/overview-tiago-ev/design/Body_coloured_door handles.avif";
 import tiago_premium_dual_tone_upholstery_design from "../../../assets/images/overview-tiago-ev/design/tiago_premium_dual_tone_upholstery_design.avif";
 import tiago_smart_digital_steering_wheel_design from "../../../assets/images/overview-tiago-ev/design/tiago_smart_digital_steering_wheel_design.avif";
+import advanced_digital_instument from "../../../assets/images/overview-tiago-ev/design/Advanced_Digital_Instument_Cluster.avif";
 import { TiagoevColorVariation } from "../../home/home";
 import performance from "../../../assets/images/overview-tiago-ev/design/performance-7.avif";
 import product_page from "../../../assets/images/overview-tiago-ev/design/product-page-0-60-614-400.avif";
@@ -146,7 +148,7 @@ export const tiagoevDesignSliderFeature = {
       {
         title: "Body-Coloured Door Handles with Piano Black Insert",
         description: "Make the best impression.",
-        imageUrl: tiago_shark_fin_antenna_design,
+        imageUrl: Body_coloured_door_handles,
       },
     ],
     [
@@ -166,7 +168,7 @@ export const tiagoevDesignSliderFeature = {
         title: "Advanced Digital Instrument Cluster",
         description:
           "For laid-back driving, enjoy smart support with the fully-equipped Digital Instrument Cluster.",
-        imageUrl: tiago_smart_digital_steering_wheel_design,
+        imageUrl: advanced_digital_instument,
       },
     ],
   ],

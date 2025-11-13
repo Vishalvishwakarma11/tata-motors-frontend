@@ -45,7 +45,7 @@ import OrcusWhiteLeft from "../../assets/images/home-punch/OrcusWhiteLeft.avif";
 import TormadoBlueLeft from "../../assets/images/home-punch/TormadoBlueLeft.avif";
 import TropicalMistLeft from "../../assets/images/home-punch/TropicalMistLeft.avif";
 import feature_01_punch from "../../assets/images/home-punch/feature_01_punch.avif";
-import feature_02_punch from "../../assets/images/home-punch/feature_02_punch.jpg";
+import feature_02_punch from "../../assets/images/home-punch/feature_02_punch.avif";
 import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/2-Tiago.ev_728x300.avif";
 import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
 import arizonablue from "../../assets/images/home-tiago-ev/arizonablue-0.avif";
@@ -62,82 +62,52 @@ import feature_02_tiago from "../../assets/images/home-tiago/feature_02_tiago.av
 import mystic_seadt_dt_right from "../../assets/images/home-tiago/mystic_seadt_dt_right.avif";
 import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_dt_right_1.avif";
 import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
-import punch_ice_desktop from "../../assets/documents/punch_ice_desktop.avif";
 
 export const slidesDesktop = [
-  // {
-  //   image: punch_ice_desktop,
-  //   price: "Price starts at Rs. XXX",
-  //   title: "Punch",
-  //   description: "Shaped For You",
-  //   url: "https://cars.tatamotors.com/punch/overview",
-  // },
-
   {
     image: Punch_ev_desktop,
-    price: "Price starts at Rs. 1,275,000*",
     title: "Punch.ev",
+    price: "Price starts at Rs. XXXX*",
     description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
+    url: "/punch.ev/overview",
   },
-  // {
-  //   image: "../../src/assets/documents/exterior-video.mp4",
-  //   price: "Price starts at ₹9.99 Lakh*",
-  //   title: "CURVV",
-  //   description: "Shaped For You",
-  //   url: "https://cars.tatamotors.com/curvv/ice.html",
-  // },
-  // {
-  //   image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
-  //   price: "Price starts at ₹9.99 Lakh*",
-  //   title: "CURVV",
-  //   description: "Shaped For You",
-  //   url: "https://cars.tatamotors.com/curvv/ice.html",
-  // },
   {
     image: Tiago_ev_desktop,
-    price: "Price starts at Rs. 1,125,000*",
     title: "Tiago.ev",
+    price: "Price starts at Rs. XXXX",
     description: "Reclaim Your Life",
-    // url: "https://cars.tatamotors.com/safari.html",
+    url: "/tiago.ev/overview",
   },
   {
     image: Nexon_ev_desktop,
-    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
+    price: "Price starts at Rs. XXXX",
     description: "Drive The Future",
-    url: "https://tmm.ottokonnect.com/nexon.html",
+    url: "/nexon.ev/overview",
   },
 ];
 
 export const slidesMobile = [
   {
     image: Punch_ev_mobile,
-    price: "Price starts at ₹9.99 Lakh*",
     title: "Punch.ev",
+    price: "Price starts at Rs. XXXX",
     description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
+    url: "/punch.ev/overview",
   },
-  // {
-  //   image: "https://www.youtube.com/watch?v=kWuDVBIaDbQ",
-  //   price: "Price starts at ₹9.99 Lakh*",
-  //   title: "CURVV",
-  //   description: "Shaped For You",
-  //   url: "https://cars.tatamotors.com/curvv/ice.html",
-  // },
   {
     image: Tiago_ev_mobile,
-    price: "Price starts at ₹9.99 Lakh*",
     title: "Tiago.ev",
+    price: "Price starts at Rs. XXXX",
     description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
+    url: "/tiago.ev/overview",
   },
   {
     image: Nexon_ev_mobile,
-    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
+    price: "Price starts at Rs. XXXX",
     description: "Shaped For You",
-    url: "https://cars.tatamotors.com/curvv/ice.html",
+    url: "/nexon.ev/overview",
   },
 ];
 

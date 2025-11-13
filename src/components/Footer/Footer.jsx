@@ -67,7 +67,8 @@ const Footer = () => {
             </Link>
           </nav>
         </div>
-        <div className="mb-6 md:mb-0">
+
+        {/* <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
           <div className="font-semibold mb-2 text-xl"> ICE </div>
           <nav className="flex flex-col gap-3">
@@ -81,10 +82,11 @@ const Footer = () => {
               </Link>
             ))}
           </nav>
-        </div>
+        </div> */}
 
         <div className="mb-6 md:mb-0">
-          <div className="font-semibold mt-10 mb-2 text-xl"> EV </div>
+          <div className="font-bold mb-4 text-xl">Tata Cars</div>
+          {/* <div className="font-semibold mt-10 mb-2 text-xl"> EV </div> */}
           <nav className="flex flex-col gap-3">
             {navigationEv.map((item) => (
               <Link
@@ -97,6 +99,7 @@ const Footer = () => {
             ))}
           </nav>
         </div>
+
         <div className="  mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Help</div>
           <nav className="flex flex-col gap-3">
@@ -146,7 +149,7 @@ const Footer = () => {
       </div>
 
       <div className="mt-8 pt-4 border-t border-t-gray-500 text-center text-sm">
-        Copyright © 2025 TATA Motors. All Rights Reserved.
+        Copyright © {new Date().getFullYear()} TATA Motors. All Rights Reserved.
       </div>
     </footer>
   );

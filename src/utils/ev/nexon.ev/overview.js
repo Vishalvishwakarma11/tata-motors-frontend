@@ -23,7 +23,7 @@ import v2l_technology3 from "../../../assets/images/overview-nexon-ev/innovation
 import v2v001 from "../../../assets/images/overview-nexon-ev/innovation/v2v001.avif";
 import v2v002 from "../../../assets/images/overview-nexon-ev/innovation/v2v002.jpeg";
 import Nexon_ev_1020x560_1 from "../../../assets/images/overview-nexon-ev/innovation/Arcade-ev.avif";
-import charging_new from "../../../assets/images/overview-nexon-ev/performance/charging-new (1).jpg";
+import charging_new from "../../../assets/images/overview-nexon-ev/performance/charging-new.jpg";
 import image1 from "../../../assets/images/overview-nexon-ev/performance/image1-5.jpeg";
 import image2 from "../../../assets/images/overview-nexon-ev/performance/image2-5.jpeg";
 import image3 from "../../../assets/images/overview-nexon-ev/performance/image3-5.jpeg";
@@ -171,11 +171,11 @@ export const nexonevInnovationSliderFeature = {
           "Charge another EV, anywhere with vehicle-to-vehicle charging. ",
         imageUrl: v2v001,
       },
-      {
-        title: "V2V Charging",
-        description: "Revolutionize Your EV Experience with V2V Charging.",
-        imageUrl: v2v002,
-      },
+      // {
+      //   title: "V2V Charging",
+      //   description: "Revolutionize Your EV Experience with V2V Charging.",
+      //   imageUrl: v2v002,
+      // },
     ],
     [
       {

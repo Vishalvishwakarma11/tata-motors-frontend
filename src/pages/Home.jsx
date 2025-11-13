@@ -52,11 +52,11 @@ const Home = () => {
       }
     };
 
-    fetchCarData(generateNexonCarsData, 0);
+    // fetchCarData(generateNexonCarsData, 0);
     fetchCarData(generateNexonEvCarsData, 1);
-    fetchCarData(generateTiagoCarsData, 2);
+    // fetchCarData(generateTiagoCarsData, 2);
     fetchCarData(generateTiagoevCarsData, 3);
-    fetchCarData(generatePunchCarsData, 4);
+    // fetchCarData(generatePunchCarsData, 4);
     fetchCarData(generatePunchEvCarsData, 5);
   }, []);
 
