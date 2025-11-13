@@ -18,10 +18,12 @@ import tiago from "../../assets/images/nav-imgs/tiago-nav.webp";
 import tataLogo from "../../assets/images/tata_white_logo.webp";
 import productData from "../../utils/productData";
 
-const carData = [
-  { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev" },
-  { name: "Punch.ev", image: punchev, link: "/punch.ev" },
-  { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
+const isLaunched = true;
+
+export const carData = [
+  { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev", isLaunched },
+  { name: "Punch.ev", image: punchev, link: "/punch.ev", isLaunched },
+  { name: "Nexon.ev", image: nexonev, link: "/nexon.ev", isLaunched },
   { name: "Tiago", image: tiago, link: "/tiago" },
   { name: "Punch", image: punch, link: "/punch" },
   { name: "Nexon", image: nexon, link: "/nexon" },
@@ -36,17 +38,17 @@ const sidebarLinks = [
       image: car.image,
     })),
   },
-  { name: "Book a test drive", link: "/test-drive" },
+  { name: "Book a Test Drive", link: "/test-drive" },
   { name: "Book a Service", link: "/service" },
   { name: "Dealer Locator", link: "/dealer-locator" },
   { name: "Sitemap", link: "/sitemap" },
-  // {
-  //   name: "About Us",
-  //   submenu: [
-  //     // { name: "Our Story", link: "/brand-story" },
-  //     { name: "News and Events", link: "/news-events" },
-  //   ],
-  // },
+  {
+    name: "About Us",
+    submenu: [
+      // { name: "Our Story", link: "/brand-story" },
+      { name: "News and Events", link: "/news-events" },
+    ],
+  },
 ];
 
 const getProductLinks = (productName) => [
@@ -76,6 +78,15 @@ const Navbar = () => {
     productLinks.find((link) => location.pathname == link.link) ||
     (isProductPage ? productLinks[0] : null);
 
+  const handleCarNavigation = (car) => {
+    if (!car.isLaunched) {
+      return;
+    }
+    navigate(`${car.link}/overview`);
+    setIsSidebarOpen(false);
+    setActiveSubmenu(null);
+  };
+
   useEffect(() => {
     if (
       isProductPage &&
@@ -91,23 +102,7 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // const handleDownload = () => {
-  //   console.log("productName", productName);
-  //   const brochureFile = productData[productName]?.brochure?.file;
-  //   if (brochureFile) {
-  //     const link = document.createElement("a");
-  //     link.href = brochureFile;
-  //     link.download = `${productName}_Brochure.pdf`;
-  //     document.body.appendChild(link);
-  //     link.click();
-  //     document.body.removeChild(link);
-  //   }
-  //   setIsProductDropdownOpen(false);
-  //   setIsSidebarOpen(false);
-  // };
-
   const handleDownload = () => {
-    // Convert "tiago.ev" to "tiagoEv"
     const formattedProductName = productName.replace(/\.(.)/, (_, char) =>
       char.toUpperCase()
     );
@@ -127,9 +122,9 @@ const Navbar = () => {
     setIsSidebarOpen(false);
   };
 
-  // const handleSubmenuClick = (submenuName) => {
-  //   setActiveSubmenu(submenuName);
-  // };
+  const handleSubmenuClick = (submenuName) => {
+    setActiveSubmenu(submenuName);
+  };
 
   const handleBackClick = () => {
     setActiveSubmenu(false);
@@ -320,12 +315,16 @@ const Navbar = () => {
                   <div className="grid grid-cols-1 gap-4">
                     {carData.map((car, index) => (
                       <div key={index} className="text-center">
-                        <Link
-                          to={`${car.link}/overview`}
-                          onClick={() => {
-                            setIsSidebarOpen(false);
-                            setActiveSubmenu(null);
-                          }}
+                        <div
+                          className={`${
+                            !car.isLaunched
+                              ? "cursor-not-allowed opacity-70"
+                              : "cursor-pointer"
+                          }`}
+                          onClick={() => handleCarNavigation(car)}
+                          role="link"
+                          tabIndex={car.isLaunched ? 0 : -1}
+                          aria-disabled={!car.isLaunched}
                         >
                           <img
                             src={car.image}
@@ -334,9 +333,10 @@ const Navbar = () => {
                           />
                           <h3 className="text-lg font-medium">{car.name}</h3>
                           <p className="text-blue-500 flex items-center justify-center gap-2 text-base">
-                            Learn More <ArrowRight size={19} />
+                            {car.isLaunched ? "Learn More" : "Coming Soon"}{" "}
+                            <ArrowRight size={19} />
                           </p>
-                        </Link>
+                        </div>
                       </div>
                     ))}
                   </div>
@@ -420,12 +420,12 @@ const Navbar = () => {
                     <div className="flex items-center justify-between">
                       {item.submenu ? (
                         <span
-                          className="text-[#7a8084] hover:text-black cursor-default"
-                          onClick={() =>
-                            item.name !== "About Us" &&
-                            navigate(item.submenu[0].link) &&
-                            setIsSidebarOpen(false)
-                          }
+                          className="text-[#7a8084] hover:text-black cursor-pointer"
+                          // onClick={() =>
+                          //   item.name !== "About Us" &&
+                          //   navigate(item.submenu[0].link) &&
+                          //   setIsSidebarOpen(false)
+                          // }
                         >
                           {item.name}
                         </span>
@@ -493,9 +493,16 @@ const Navbar = () => {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 {carData.map((car, index) => (
                   <div key={index} className="text-center">
-                    <Link
-                      to={`${car.link}/overview`}
-                      onClick={() => setIsSidebarOpen(false)}
+                    <div
+                      className={`${
+                        !car.isLaunched
+                          ? "cursor-not-allowed opacity-70"
+                          : "cursor-pointer"
+                      }`}
+                      onClick={() => handleCarNavigation(car)}
+                      role="link"
+                      tabIndex={car.isLaunched ? 0 : -1}
+                      aria-disabled={!car.isLaunched}
                     >
                       <img
                         src={car.image}
@@ -504,9 +511,10 @@ const Navbar = () => {
                       />
                       <h3 className="text-lg font-medium">{car.name}</h3>
                       <p className="text-blue-500 flex items-center justify-center gap-2 text-base">
-                        Learn More <ArrowRight size={19} />
+                        {car.isLaunched ? "Learn More" : "Coming Soon"}{" "}
+                        <ArrowRight size={19} />
                       </p>
-                    </Link>
+                    </div>
                   </div>
                 ))}
               </div>
