@@ -1,15 +1,15 @@
 import Boot_Space from "../../../assets/images/overview-nexon-ev/comfort/Boot-Space-001.avif";
-import cooled_glove_box from "../../../assets/images/overview-nexon-ev/comfort/cooled-glove-box.jpeg";
+import cooled_glove_box from "../../../assets/images/overview-nexon-ev/comfort/cooled-glove-box.avif";
 import frunk from "../../../assets/images/overview-nexon-ev/comfort/frunk-3.avif";
 import grand_centre_console_with_armrest from "../../../assets/images/overview-nexon-ev/comfort/grand-centre-console-with-armrest.avif";
-import panoramic_sunroof_interior from "../../../assets/images/overview-nexon-ev/comfort/nexon-ev-3-0-empowered-3c lr-panoramic-sunroof-interior.avif";
-import nexon_ev_inner_design_comfort from "../../../assets/images/overview-nexon-ev/comfort/nexon-ev-inner-design-comfort.jpeg";
+import panoramic_sunroof_interior from "../../../assets/images/overview-nexon-ev/comfort/panoramic-sunroof-interior.avif";
+import nexon_ev_inner_design_comfort from "../../../assets/images/overview-nexon-ev/comfort/nexon-ev-inner-design-comfort.avif";
 import rear_ac_vent from "../../../assets/images/overview-nexon-ev/comfort/rear-ac-vent-1.avif";
 import usb_type_c_45w_front_and_rear from "../../../assets/images/overview-nexon-ev/comfort/usb-type-c-45w-front-and-rear.avif";
 import ventilated_seats from "../../../assets/images/overview-nexon-ev/comfort/ventilated-seats.avif";
 import smartdigital from "../../../assets/images/overview-nexon-ev/design/3_Nexon.ev_1020x560 px.avif";
 import all_new_digital_design_new from "../../../assets/images/overview-nexon-ev/design/all-new-digital-design-new1.jpeg";
-import full_dashboard from "../../../assets/images/overview-nexon-ev/design/full-dashboard.jpeg";
+import full_dashboard from "../../../assets/images/overview-nexon-ev/design/full-dashboard.avif";
 import hidden_rear_wiper_new from "../../../assets/images/overview-nexon-ev/design/hidden-rear-wiper-new.jpeg";
 import phygital_control_panel from "../../../assets/images/overview-nexon-ev/design/phygital-control-panel.jpeg";
 import r16_alloy_wheels from "../../../assets/images/overview-nexon-ev/design/r16-alloy-wheels.jpeg";
@@ -22,7 +22,7 @@ import v2l_technology2 from "../../../assets/images/overview-nexon-ev/innovation
 import v2l_technology3 from "../../../assets/images/overview-nexon-ev/innovation/v2l-technology3-new.avif";
 import v2v001 from "../../../assets/images/overview-nexon-ev/innovation/v2v001.avif";
 import v2v002 from "../../../assets/images/overview-nexon-ev/innovation/v2v002.jpeg";
-import Nexon_ev_1020x560_1 from "../../../assets/images/overview-nexon-ev/innovation/2_Nexon.ev_1020x560 px.avif";
+import Nexon_ev_1020x560_1 from "../../../assets/images/overview-nexon-ev/innovation/Arcade-ev.avif";
 import charging_new from "../../../assets/images/overview-nexon-ev/performance/charging-new (1).jpg";
 import image1 from "../../../assets/images/overview-nexon-ev/performance/image1-5.jpeg";
 import image2 from "../../../assets/images/overview-nexon-ev/performance/image2-5.jpeg";
@@ -73,7 +73,7 @@ import compare from "../../../assets/images/overview-nexon-ev/compare.avif";
 import charging_new_1 from "../../../assets/images/overview-nexon-ev/performance/charging-new.avif";
 import multi_drive_modes from "../../../assets/images/overview-nexon-ev/performance/multi-drive-modes.avif";
 import nexon_battery_45 from "../../../assets/images/overview-nexon-ev/performance/nexon-battery-45.avif";
-import Nexon_ev_1020x560 from "../../../assets/images/overview-nexon-ev/1_Nexon.ev_1020x560 px.avif";
+import Nexon_ev_1020x560 from "../../../assets/images/overview-nexon-ev/Say-hello-to-the-game-changer.avif";
 import { nexonEvColorVariation } from "../../home/home";
 
 export const carColorVariation = nexonEvColorVariation;
@@ -608,29 +608,29 @@ export const nexonevsPerformanceHero = {
   imageAlt: "Atlas Platform",
 };
 
-export const nexonEvPerformanceStatsOverview = [
-  {
-    title: "Range",
-    value:
-      "Certified full charge range as per MIDC Part 1 + Part 2 (km) : 489#",
-    unit: "Km",
-  },
-  {
-    title: "Fast Charge",
-    value: "40 mins*",
-    unit: "mins*",
-  },
-  {
-    title: "0 to 100 kmph",
-    value: "8.9^",
-    unit: "sec",
-  },
-  {
-    title: "Safety",
-    value: "5-star rated safety",
-    unit: "",
-  },
-];
+// export const nexonEvPerformanceStatsOverview = [
+//   {
+//     title: "Range",
+//     value:
+//       "Certified full charge range as per MIDC Part 1 + Part 2 (km) : 489#",
+//     unit: "Km",
+//   },
+//   {
+//     title: "Fast Charge",
+//     value: "40 mins*",
+//     unit: "mins*",
+//   },
+//   {
+//     title: "0 to 100 kmph",
+//     value: "8.9^",
+//     unit: "sec",
+//   },
+//   {
+//     title: "Safety",
+//     value: "5-star rated safety",
+//     unit: "",
+//   },
+// ];
 
 export const nexonEvCitiesData = {
   price: 1549990,

@@ -98,7 +98,7 @@ import {
   nexonEvperformanceSliderFeature,
   // nexonevPerformanceSliderFeature,
   nexonEvperformanceSliderFeature1,
-  nexonEvPerformanceStatsOverview,
+  // nexonEvPerformanceStatsOverview,
   nexonevPerformanceTabFeature,
   nexonevPerformanceTabFeature1,
   nexonevSafetyHero,
@@ -160,6 +160,7 @@ import {
   tiagoevtestDriveCard,
 } from "./ev/tiago.ev/overview";
 import { tiagoevSpecsHeroBanner } from "./ev/tiago.ev/specs";
+import { tiagoevPriceHeroBanner } from "./ev/tiago.ev/price";
 
 import {
   nexonevdesignImageSection,
@@ -341,7 +342,7 @@ const productData = {
       overviewImageSection: nexonEvoverviewImageSection,
 
       dayNight: loadnexonEvCityOutdoor,
-      evPerformanceStatsOverview: nexonEvPerformanceStatsOverview,
+      // evPerformanceStatsOverview: nexonEvPerformanceStatsOverview,
       safetyHero: nexonevSafetyHero,
       safetySliderFeature: nexonevSafetySliderFeature,
       comfortSliderFeature: nexonevComfortSliderFeature,
@@ -402,9 +403,9 @@ const productData = {
       compareCard: tiagoevCompare,
     },
     price: {
-      heroBanner: "",
-      knowMoreImg: "",
-      priceFilerForm: "",
+      heroBanner: tiagoevPriceHeroBanner,
+      // knowMoreImg: "",
+      // priceFilerForm: "",
       compareCard: tiagoevCompare,
       testDrive2: tiagoevFindDealer,
     },

@@ -21,7 +21,7 @@ import Reverese_Parking from "../../../assets/images/overview-tiago/Design/HD Re
 import Spacious_Cabin from "../../../assets/images/overview-tiago/spacious-cabin.avif";
 import Steering_Wheel_3 from "../../../assets/images/overview-tiago/steering-wheel-3.avif";
 
-import Compare from "../../../assets/images/all_cars_banner.jpg";
+import Compare from "../../../assets/images/all_cars_banner.avif";
 import Test_Drive_Img from "../../../assets/images/overview-tiago/book-a-test-drive-7.avif";
 import Auto_Fold from "../../../assets/images/overview-tiago/Comfort/autofold-orvms.avif";
 import Boot_Space from "../../../assets/images/overview-tiago/Comfort/boot-space-3.avif";

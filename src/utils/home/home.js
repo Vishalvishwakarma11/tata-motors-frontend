@@ -34,7 +34,7 @@ import Tiago_ev_desktop from "../../assets/documents/Tiago.ev_1920x925.avif";
 import calgary_white_nexon from "../../assets/images/home-nexon/calgary-white-right-43.avif";
 import daytona_grey_nexon from "../../assets/images/home-nexon/daytona-grey-right-210.avif";
 import feature_01_nexon from "../../assets/images/home-nexon/feature_01_nexon.png";
-import feature_02_nexon from "../../assets/images/home-nexon/feature_02_nexon.png";
+import feature_02_nexon from "../../assets/images/home-nexon/feature_02_nexon.avif";
 import grassland_beige from "../../assets/images/home-nexon/grassland-beige-right-4.avif";
 import ocean_blue_nexon from "../../assets/images/home-nexon/ocean-blue-right-1.avif";
 import pure_grey_nexon from "../../assets/images/home-nexon/pure-grey-right-31.avif";
@@ -44,7 +44,7 @@ import DaytonaGreyLeft from "../../assets/images/home-punch/DaytonaGreyLeft.avif
 import OrcusWhiteLeft from "../../assets/images/home-punch/OrcusWhiteLeft.avif";
 import TormadoBlueLeft from "../../assets/images/home-punch/TormadoBlueLeft.avif";
 import TropicalMistLeft from "../../assets/images/home-punch/TropicalMistLeft.avif";
-import feature_01_punch from "../../assets/images/home-punch/feature_01_punch.jpg";
+import feature_01_punch from "../../assets/images/home-punch/feature_01_punch.avif";
 import feature_02_punch from "../../assets/images/home-punch/feature_02_punch.jpg";
 import Tiago_ev_728x300 from "../../assets/images/home-tiago-ev/2-Tiago.ev_728x300.avif";
 import Tiago_ev_Feature from "../../assets/images/home-tiago-ev/Tiago.ev_Feature Image small_500x300.avif";
@@ -58,24 +58,24 @@ import arizona_blue_right from "../../assets/images/home-tiago/arizona_blue_righ
 import classy_red_right from "../../assets/images/home-tiago/classy_red_right.avif";
 import daytona_grey_right_211 from "../../assets/images/home-tiago/daytona_grey_right_211.avif";
 import feature_01_tiago from "../../assets/images/home-tiago/feature_01_tiago.jpg";
-import feature_02_tiago from "../../assets/images/home-tiago/feature_02_tiago.jpg";
+import feature_02_tiago from "../../assets/images/home-tiago/feature_02_tiago.avif";
 import mystic_seadt_dt_right from "../../assets/images/home-tiago/mystic_seadt_dt_right.avif";
 import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_dt_right_1.avif";
 import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
 import punch_ice_desktop from "../../assets/documents/punch_ice_desktop.avif";
 
 export const slidesDesktop = [
-  {
-    image: punch_ice_desktop,
-    price: "Price starts at ₹9.99 Lakh*",
-    title: "Punch.ev",
-    description: "Shaped For You",
-    url: "https://cars.tatamotors.com/punch/overview",
-  },
+  // {
+  //   image: punch_ice_desktop,
+  //   price: "Price starts at Rs. XXX",
+  //   title: "Punch",
+  //   description: "Shaped For You",
+  //   url: "https://cars.tatamotors.com/punch/overview",
+  // },
 
   {
     image: Punch_ev_desktop,
-    price: "Price starts at ₹9.99 Lakh*",
+    price: "Price starts at Rs. 1,275,000*",
     title: "Punch.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",
@@ -96,13 +96,14 @@ export const slidesDesktop = [
   // },
   {
     image: Tiago_ev_desktop,
+    price: "Price starts at Rs. 1,125,000*",
     title: "Tiago.ev",
     description: "Reclaim Your Life",
     // url: "https://cars.tatamotors.com/safari.html",
   },
   {
     image: Nexon_ev_desktop,
-    price: "Price starts at ₹7.99 Lakh*",
+    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
     description: "Drive The Future",
     url: "https://tmm.ottokonnect.com/nexon.html",
@@ -133,7 +134,7 @@ export const slidesMobile = [
   },
   {
     image: Nexon_ev_mobile,
-    price: "Price starts at ₹9.99 Lakh*",
+    price: "Price starts at Rs. 1,545,000*",
     title: "Nexon.ev",
     description: "Shaped For You",
     url: "https://cars.tatamotors.com/curvv/ice.html",

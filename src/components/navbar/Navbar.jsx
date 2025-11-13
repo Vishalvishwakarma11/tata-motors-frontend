@@ -13,18 +13,18 @@ import nexonev from "../../assets/images/nav-imgs/nexon-ev.webp";
 import nexon from "../../assets/images/nav-imgs/nexon-nav.webp";
 import punchev from "../../assets/images/nav-imgs/punch-ev.webp";
 import punch from "../../assets/images/nav-imgs/punch-nav.webp";
-import tiagoev from "../../assets/images/nav-imgs/tiago-ev.webp";
+import tiagoev from "../../assets/images/nav-imgs/tiago-ev.png";
 import tiago from "../../assets/images/nav-imgs/tiago-nav.webp";
 import tataLogo from "../../assets/images/tata_white_logo.webp";
 import productData from "../../utils/productData";
 
 const carData = [
   { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev" },
-  { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
   { name: "Punch.ev", image: punchev, link: "/punch.ev" },
+  { name: "Nexon.ev", image: nexonev, link: "/nexon.ev" },
   { name: "Tiago", image: tiago, link: "/tiago" },
-  { name: "Nexon", image: nexon, link: "/nexon" },
   { name: "Punch", image: punch, link: "/punch" },
+  { name: "Nexon", image: nexon, link: "/nexon" },
 ];
 
 const sidebarLinks = [
@@ -40,13 +40,13 @@ const sidebarLinks = [
   { name: "Book a Service", link: "/service" },
   { name: "Dealer Locator", link: "/dealer-locator" },
   { name: "Sitemap", link: "/sitemap" },
-  {
-    name: "About Us",
-    submenu: [
-      // { name: "Our Story", link: "/brand-story" },
-      { name: "News and Events", link: "/news-events" },
-    ],
-  },
+  // {
+  //   name: "About Us",
+  //   submenu: [
+  //     // { name: "Our Story", link: "/brand-story" },
+  //     { name: "News and Events", link: "/news-events" },
+  //   ],
+  // },
 ];
 
 const getProductLinks = (productName) => [
@@ -127,9 +127,9 @@ const Navbar = () => {
     setIsSidebarOpen(false);
   };
 
-  const handleSubmenuClick = (submenuName) => {
-    setActiveSubmenu(submenuName);
-  };
+  // const handleSubmenuClick = (submenuName) => {
+  //   setActiveSubmenu(submenuName);
+  // };
 
   const handleBackClick = () => {
     setActiveSubmenu(false);

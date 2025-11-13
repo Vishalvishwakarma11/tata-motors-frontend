@@ -47,7 +47,7 @@ import Electric_Motor from "../../../assets/images/overview-punch-ev/performance
 import Battery_new from "../../../assets/images/overview-punch-ev/performance/battery-new.avif";
 import Ziptron_Architecture from "../../../assets/images/overview-punch-ev/performance/Ziptron-Architecture.avif";
 import Ziptron_Architecture_1 from "../../../assets/images/overview-punch-ev/performance/Ziptron-Architecture-1.avif";
-import Charging_Kv from "../../../assets/images/overview-punch-ev/performance/Charging_Kv.avif";
+import Charging_Kv from "../../../assets/images/overview-punch-ev/performance/charging.avif";
 import image1_5 from "../../../assets/images/overview-punch-ev/performance/image1_5.avif";
 import image2_5 from "../../../assets/images/overview-punch-ev/performance/image2_5.avif";
 import image3_5 from "../../../assets/images/overview-punch-ev/performance/image3_5.avif";
@@ -76,6 +76,9 @@ import sunroof_with_voice_assistance_control from "../../../assets/images/overvi
 import USB_Type_C from "../../../assets/images/overview-punch-ev/comfort/USB_Type_C.avif";
 import ventilated_seats_three from "../../../assets/images/overview-punch-ev/comfort/ventilated_seats_three.avif";
 
+import Acti_ev_Video from "../../../assets/images/overview-punch-ev/Acti.ev_Video banner _1228X696.avif";
+import Beyond_Everyday_video_banner from "../../../assets/images/overview-punch-ev/Beyond_Everyday_Video_banner_1228X696_03.avif";
+
 import { punchEvColorVariation } from "../../home/home";
 
 export const carColorVariation = punchEvColorVariation;
@@ -89,8 +92,7 @@ export const punchEvoverviewVideoSection = {
   topTitle: "",
   heading: "Beyond everyday",
   subHeading: "",
-  videoUrl:
-    "https://www.youtube.com/embed/otAB_Z95GEI?controls=1&autoplay=1&loop=1&mute=1&playlist=otAB_Z95GEI&rel=0&enablejsapi=1",
+  videoUrl: Beyond_Everyday_video_banner,
 };
 
 export const punchEvdesignVideoSection = {
@@ -203,8 +205,7 @@ export const punchEvperformanceHeroSlider = {
   topTitle: "",
   heading: "powered by acti.ev",
   subHeading: "TATA.ev’s first pure EV architecture",
-  videoUrl:
-    "https://www.youtube.com/embed/stbx4hIgXQA?controls=1&autoplay=1&loop=1&mute=1&playlist=stbx4hIgXQA&rel=0&enablejsapi=1",
+  videoUrl: Acti_ev_Video,
 };
 
 export const punchEvPerformanceImageVideoSlider = {

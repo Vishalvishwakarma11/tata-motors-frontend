@@ -158,11 +158,11 @@ const OverviewPage = () => {
           )
       )}
 
-      {evPerformanceStatsOverview && (
+      {/* {evPerformanceStatsOverview && (
         <section>
           <PerformanceStats stats={evPerformanceStatsOverview} />
         </section>
-      )}
+      )} */}
 
       {overviewImageSection1 && (
         <section className="pt-[40px] pb-[40px]">

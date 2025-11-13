@@ -1,12 +1,13 @@
-import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/1440x500_nexon.ev.avif";
+import nexon_ev__desktop_banner from "../../../assets/images/overview-nexon-ev/nexon-ev-price-desktop-banner.avif";
+import nexon_ev_mobile_banner from "../../../assets/images/overview-nexon-ev/nexon-ev-price-mobile-banner.avif";
 // import nexon_ev_banner from "../../../assets/images/overview-nexon-ev/1440x500_nexon.ev.avif";
 import test_drive_img_2 from "../../../assets/images/overview-nexon-ev/test-drive-price-banner-nexon-ev.avif";
 
 export const nexonEvPriceHeroBanner = {
   title: "Price",
   subtitle: "Nexon.ev",
-  imageDesktop: nexon_ev_banner,
-  imageMobile: nexon_ev_banner,
+  imageDesktop: nexon_ev__desktop_banner,
+  imageMobile: nexon_ev_mobile_banner,
 };
 
 export const nexonEvPriceFilerForm = {
