@@ -10,7 +10,7 @@ const dummyDealerships = [
     name: "Allied Motors",
     phone: "+2304012900",
     email: "info@alliedmotors.co",
-    address: "Allied Motors, Audi Zentrum, State House Ave, Moka, Mauritius",
+    address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
   },
   {
     id: 2,
