@@ -28,6 +28,8 @@ import Service from "./pages/Service";
 import Sitemap from "./pages/Sitemap";
 import TermsCondition from "./pages/TermsCondition";
 import TestDrive from "./pages/TestDrive";
+import Article from "./pages/About/Article";
+import Ourstory from "./pages/About/OurStory";
 
 const navigation = [
   { label: "Home", link: "/", component: <Home /> },
@@ -36,8 +38,8 @@ const navigation = [
     link: "/news-events",
     component: <NewsEventsComponent />,
   },
-  // { label: "Article", link: "/article", component: <Article /> },
-  // { label: "Our Story", link: "/brand-story", component: <OurStory /> },
+  { label: "Article", link: "/article", component: <Article /> },
+  { label: "Our Story", link: "/brand-story", component: <Ourstory /> },
   { label: "Contact Us", link: "/contact", component: <ContactUs /> },
   {
     label: "Dealer Locator",
@@ -173,8 +175,8 @@ const App = () => {
           <Route path="*" element={<NotFound />} />
         </Routes>
         <FloatingButtons />
-        {showForm && <ModelForm onClose={() => setShowForm(false)} />}
-        {loadingValue && <Loader />}
+        {/* {showForm && <ModelForm onClose={() => setShowForm(false)} />}
+        {loadingValue && <Loader />} */}
         <Footer />
       </div>
     </ModalProvider>
