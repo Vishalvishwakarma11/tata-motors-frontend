@@ -13,6 +13,10 @@ const dealerships = [
       weekdays: "7.30 AM to 6 PM",
       sunday: "Closed",
     },
+    position: {
+      lat: "-20.231132",
+      lng: "57.496262",
+    },
   },
 ];
 
