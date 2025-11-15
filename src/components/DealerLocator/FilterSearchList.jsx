@@ -8,7 +8,7 @@ const dealerships = [
     name: "Allied Motors",
     phone: "+2304012900",
     email: "info@alliedmotors.co",
-    address: "Allied Motors, Audi Zentrum, State House Ave, Moka, Mauritius",
+    address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
     openingHours: {
       weekdays: "7.30 AM to 6 PM",
       sunday: "Closed",

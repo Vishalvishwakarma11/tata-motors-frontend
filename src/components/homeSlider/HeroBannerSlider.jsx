@@ -109,16 +109,17 @@ const HeroBannerSlider = ({
         currentSlide.price ||
         currentSlide.description) && (
         <div className="absolute lg:bottom-16 lg:left-16 bottom-10 left-10 bg-black bg-opacity-60 text-white lg:p-6 p-4 max-w-2xl hidden md:block">
-          {currentSlide.price && (
-            <p className="lg:text-2xl text-xl">{currentSlide.price}</p>
-          )}
           {currentSlide.title && (
-            <p className="lg:text-6xl text-4xl font-bold">
+            <p className="lg:text-4xl text-2xl font-bold">
               {currentSlide.title}
             </p>
           )}
+          {currentSlide.price && (
+            <p className="lg:text-xl text-lg">{currentSlide.price}</p>
+          )}
+
           {currentSlide.description && (
-            <p className="lg:text-lg text-md">{currentSlide.description}</p>
+            <p className="lg:text-base text-sm">{currentSlide.description}</p>
           )}
           {currentSlide.url && (
             <Link

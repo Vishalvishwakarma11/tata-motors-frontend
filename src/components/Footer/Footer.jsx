@@ -35,11 +35,6 @@ const Footer = () => {
       icon: <FaFacebook className="h-6 w-6" />,
     },
     {
-      label: "Twitter",
-      link: "https://x.com/i/flow/login?redirect_after_login=%2Ftatamotors%2Fwith_replies",
-      icon: <FaXTwitter className="h-6 w-6" />,
-    },
-    {
       label: "Instagram",
       link: "https://www.instagram.com/tatamotorscars_mauritius/?igsh=OG51aHQwMmFvM2No#",
       icon: <FaInstagram className="h-6 w-6" />,

@@ -27,11 +27,6 @@ const ArticleHeadline = () => {
         url: "https://www.facebook.com/people/Tata-Motors-Cars-Mauritius/61573373694595/?mibextid=wwXIfr&rdid=edQFJug4j21pGFl8&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F18BBDGJjHU%2F%3Fmibextid%3DwwXIfr",
         icon: <Facebook size={10} className="w-5 h-5" />,
       },
-      {
-        platform: "Twitter",
-        url: "http://www.twitter.com/share?url={0}",
-        icon: <RiTwitterXFill size={10} className="w-5 h-5" />,
-      },
     ],
   };
 
