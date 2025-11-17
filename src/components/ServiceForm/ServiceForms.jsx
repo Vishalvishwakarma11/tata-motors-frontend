@@ -141,37 +141,37 @@ const ServiceForm = () => {
     },
   });
 
-  useEffect(() => {
-    if (stateList.length === 0) {
-      dispatch(fetchList({ params: { param: "states", type: "state" } }));
-    }
-  }, [dispatch, stateList]);
+  // useEffect(() => {
+  //   if (stateList.length === 0) {
+  //     dispatch(fetchList({ params: { param: "states", type: "state" } }));
+  //   }
+  // }, [dispatch, stateList]);
 
-  useEffect(() => {
-    if (formik.values.dealerState) {
-      dispatch(
-        fetchList({
-          params: {
-            param: `city?state=${formik.values.dealerState}`,
-            type: "city",
-          },
-        })
-      );
-    }
-  }, [formik.values.dealerState, dispatch]);
+  // useEffect(() => {
+  //   if (formik.values.dealerState) {
+  //     dispatch(
+  //       fetchList({
+  //         params: {
+  //           param: `city?state=${formik.values.dealerState}`,
+  //           type: "city",
+  //         },
+  //       })
+  //     );
+  //   }
+  // }, [formik.values.dealerState, dispatch]);
 
-  useEffect(() => {
-    if (formik.values.dealerCity) {
-      dispatch(
-        fetchList({
-          params: {
-            param: `dealerList?city=${formik.values.dealerCity}`,
-            type: "dealer",
-          },
-        })
-      );
-    }
-  }, [formik.values.dealerCity, dispatch]);
+  // useEffect(() => {
+  //   if (formik.values.dealerCity) {
+  //     dispatch(
+  //       fetchList({
+  //         params: {
+  //           param: `dealerList?city=${formik.values.dealerCity}`,
+  //           type: "dealer",
+  //         },
+  //       })
+  //     );
+  //   }
+  // }, [formik.values.dealerCity, dispatch]);
 
   const stateOptions = useMemo(
     () =>
@@ -285,7 +285,7 @@ const ServiceForm = () => {
               <div>
                 <h3 className="text-xl font-semibold mt-6 mb-4">Location</h3>
                 <div className="grid grid-cols-1 gap-4">
-                  <FormSelect
+                  {/* <FormSelect
                     label="State"
                     name="dealerState"
                     options={stateOptions}
@@ -296,8 +296,8 @@ const ServiceForm = () => {
                       formik.setFieldValue("dealerCity", "");
                       formik.setFieldValue("dealerDealership", "");
                     }}
-                  />
-                  <FormSelect
+                  /> */}
+                  {/* <FormSelect
                     label="City"
                     name="dealerCity"
                     options={cityOptions}
@@ -312,8 +312,25 @@ const ServiceForm = () => {
                       formik.setFieldValue("dealerCity", opt?.value || "");
                       formik.setFieldValue("dealerDealership", "");
                     }}
-                  />
-                  <FormSelect
+                  /> */}
+                  <div className="mt-4">
+                    <FormInput
+                      label="State"
+                      name="dealerState"
+                      formik={formik}
+                      placeholder="Enter State"
+                    />
+                  </div>
+
+                  <div className="mt-4">
+                    <FormInput
+                      label="City"
+                      name="dealerCity"
+                      formik={formik}
+                      placeholder="Enter City"
+                    />
+                  </div>
+                  {/* <FormSelect
                     label="Dealership (Optional)"
                     name="dealerDealership"
                     options={dealershipOptions}
@@ -325,7 +342,7 @@ const ServiceForm = () => {
                       dealershipOptions.length === 0
                     }
                     isClearable
-                  />
+                  /> */}
                 </div>
               </div>
 
