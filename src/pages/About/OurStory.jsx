@@ -1,4 +1,6 @@
 import { motion } from "framer-motion";
+import About from "../../assets/images/brand-story/aboutus/About-us.avif";
+import showroom from "../../assets/images/brand-story/aboutus/showroom.avif";
 
 const OurStory = () => {
   return (
@@ -44,7 +46,13 @@ const OurStory = () => {
                 sector.
               </p>
             </div>
-            <div className="bg-gray-200 border-2 border-dashed rounded-2xl w-full h-96 md:h-full min-h-96"></div>
+            <div className="bg-gray-200 border-2 border-dashed rounded-2xl w-full h-96 md:h-full min-h-96">
+              <img
+                src={About}
+                alt="Allied Motors Showroom"
+                className="w-full h-full object-cover rounded-2xl"
+              />
+            </div>
           </motion.section>
           <motion.div
             initial={{ opacity: 0, scale: 0.93 }}
@@ -71,7 +79,13 @@ const OurStory = () => {
             viewport={{ once: true }}
             className="grid md:grid-cols-2 gap-16 items-start"
           >
-            <div className="order-2 md:order-1 bg-gray-200 border-2 border-dashed rounded-2xl w-full h-96 md:h-full min-h-96"></div>
+            <div className="order-2 md:order-1 bg-gray-200 border-2 border-dashed rounded-2xl w-full h-96 md:h-full min-h-96">
+              <img
+                src={showroom}
+                alt="show room"
+                className="w-full h-full object-cover rounded-2xl"
+              />
+            </div>
             <div className="order-1 md:order-2 space-y-7 text-gray-700 text-lg leading-relaxed">
               <h2 className="text-4xl font-bold text-gray-900 underline">
                 Tata Motors

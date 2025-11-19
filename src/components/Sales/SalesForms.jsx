@@ -10,7 +10,7 @@ import { modelOptions } from "../FloatingButtons/modelOptions";
 const initialValues = {
   firstName: "",
   lastName: "",
-  number: "",
+  number: "", // User types 7 digits only
   model: "",
   email: "",
   userAddress: "",
@@ -27,8 +27,8 @@ const validationSchema = Yup.object({
     .matches(/^[A-Za-z\s]+$/, "Only letters allowed")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{10}$/, "Mobile number must be exactly 10 digits")
-    .required("Phone is required"),
+    .matches(/^\d{7}$/, "Phone number must be exactly 7 digits")
+    .required("Phone number is required"),
   model: Yup.string()
     .notOneOf([""], "Select a model")
     .required("Model is required"),
@@ -40,6 +40,7 @@ const validationSchema = Yup.object({
 const inputClass =
   "border-b-2 border-[#383737] w-full outline-none px-2 py-2 min-h-[42px] placeholder-[#383737]";
 const errorClass = "text-xs min-h-[20px] mt-1 text-[#ed454f]";
+
 const customSelectStyles = {
   control: (base) => ({
     ...base,
@@ -60,6 +61,7 @@ const customSelectStyles = {
   menu: (base) => ({ ...base, zIndex: 10 }),
 };
 
+// Reusable Field with Error (unchanged except for phone)
 const FieldWithError = ({
   name,
   placeholder,
@@ -83,17 +85,40 @@ const FieldWithError = ({
             onBlur={() => form.setFieldTouched(name, true)}
             isSearchable
           />
+        ) : name === "number" ? (
+          // Special Phone Input
+          <div className="relative">
+            <span className="absolute left-0 top-1/2 -translate-y-1/2 text-gray-700 font-medium pointer-events-none z-10 pl-2 select-none">
+              +230
+            </span>
+            <input
+              {...field}
+              type="tel"
+              placeholder={placeholder}
+              className={`${inputClass} pl-16`} // Extra padding for +230
+              maxLength={7}
+              value={field.value}
+              onChange={(e) => {
+                const digits = e.target.value.replace(/\D/g, "").slice(0, 7);
+                form.setFieldValue(name, digits);
+              }}
+              onFocus={(e) =>
+                e.target.setSelectionRange(
+                  e.target.value.length,
+                  e.target.value.length
+                )
+              }
+            />
+          </div>
         ) : (
+          // Regular Input
           <input
             {...field}
             type={type}
             placeholder={placeholder}
             className={inputClass}
-            maxLength={type === "tel" ? 10 : undefined}
             onInput={(e) => {
-              if (type === "tel") {
-                e.target.value = e.target.value.replace(/\D/g, "");
-              } else if (name === "firstName" || name === "lastName") {
+              if (name === "firstName" || name === "lastName") {
                 e.target.value = e.target.value.replace(/[^A-Za-z\s]/g, "");
               }
             }}
@@ -116,8 +141,17 @@ const SalesForm = ({ bg }) => {
   const handleSubmit = async (values, { setSubmitting }) => {
     setIsSubmitting(true);
     setSubmissionError(null);
+
+    // Prepend +230 before sending
+    const payload = {
+      ...values,
+      number: `+230${values.number}`,
+    };
+
     try {
-      await dispatch(handleSubmitForm({ values, type: "sales" })).unwrap();
+      await dispatch(
+        handleSubmitForm({ values: payload, type: "sales" })
+      ).unwrap();
       setIsSubmitted(true);
     } catch (error) {
       setSubmissionError("Failed to submit the form. Please try again.");
@@ -130,7 +164,7 @@ const SalesForm = ({ bg }) => {
   return (
     <div
       className={`flex items-center justify-center bg-[#f8f8f0] ${
-        bg != "1" ? "px-4 py-8" : " px-0 py-0"
+        bg != "1" ? "px-4 py-8" : "px-0 py-0"
       }`}
     >
       <div className="w-full max-w-3xl bg-white text-black p-6 md:p-8 relative flex flex-col">
@@ -199,7 +233,7 @@ const SalesForm = ({ bg }) => {
                       to="/terms-conditions"
                       className="text-blue-600 underline"
                     >
-                      Terms and Conditions →
+                      Terms and Conditions
                     </Link>
                   </span>
                 </label>
