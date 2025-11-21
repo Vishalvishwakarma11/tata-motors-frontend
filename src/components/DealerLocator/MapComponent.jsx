@@ -4,20 +4,21 @@ import { LocateFixed } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useParams } from "react-router-dom";
 
-const dummyDealerships = [
+const dealerships = [
   {
     id: 1,
     name: "Allied Motors",
     phone: "+2304012900",
     email: "info@alliedmotors.co",
     address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
-  },
-  {
-    id: 2,
-    name: "Allied Motors",
-    phone: "+2304012900",
-    email: "info@alliedmotors.co",
-    address: "339 State House Ave, Moka, Mauritius",
+    openingHours: {
+      weekdays: "7.30 AM to 6 PM",
+      sunday: "Closed",
+    },
+    position: {
+      lat: -20.2275552,
+      lng: 57.4970877,
+    },
   },
 ];
 
@@ -57,7 +58,7 @@ const MapComponent = () => {
         "https://maps.googleapis.com/maps/api/geocode/json",
         {
           params: {
-            address: dummyDealerships[1].address,
+            address: dealerships[0].address,
             key: "AIzaSyBz-g8HzYh9ZULIINa7L9q2C3eAERqM8KY",
           },
         }
@@ -132,7 +133,7 @@ const MapComponent = () => {
                   color: "white",
                   fontWeight: "bold",
                 }}
-                title={dummyDealerships[0].name}
+                title={dealerships[0].name}
               />
             </GoogleMap>
 
