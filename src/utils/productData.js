@@ -1,6 +1,6 @@
-import nexonevBroucher from "../assets/documents/NexonEV _Brochure _2025.pdf";
-import punchevBroucher from "../assets/documents/PunchEV_Brochure_2025.pdf";
-import tiagoevBroucher from "../assets/documents/TiagoEV_Brochure_2025.pdf";
+import tiago_ev_brochure from "../assets/brochure/tiago-ev.pdf";
+import punch_ev_brochure from "../assets/brochure/punch-ev.pdf";
+import nexon_ev_brochure from "../assets/brochure/nexon-ev.pdf";
 
 import punchBrochure from "../assets/documents/punch-brochure.pdf";
 import tiagoBrochure from "../assets/documents/tiago-brochure.pdf";
@@ -326,7 +326,7 @@ const productData = {
     },
     compare: { findDealer: "" },
     brochure: {
-      file: punchevBroucher,
+      file: punch_ev_brochure,
     },
   },
 
@@ -372,7 +372,7 @@ const productData = {
     },
     compare: { findDealer: nexonEvFindDealer },
     brochure: {
-      file: nexonevBroucher,
+      file: nexon_ev_brochure,
     },
   },
 
@@ -411,7 +411,7 @@ const productData = {
     },
     compare: { findDealer: tiagoEvFindDealer },
     brochure: {
-      file: tiagoevBroucher,
+      file: tiago_ev_brochure,
     },
   },
 };

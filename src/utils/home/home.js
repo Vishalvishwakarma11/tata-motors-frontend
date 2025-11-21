@@ -63,6 +63,10 @@ import mystic_seadt_dt_right from "../../assets/images/home-tiago/mystic_seadt_d
 import polar_white_dt_right_1 from "../../assets/images/home-tiago/polar_white_dt_right_1.avif";
 import tornado_blue_right_30 from "../../assets/images/home-tiago/tornado_blue_right_30.avif";
 
+import tiago_ev_brochure from "../../assets/brochure/tiago-ev.pdf";
+import punch_ev_brochure from "../../assets/brochure/punch-ev.pdf";
+import nexon_ev_brochure from "../../assets/brochure/nexon-ev.pdf";
+
 export const slidesDesktop = [
   {
     image: Punch_ev_desktop,
@@ -146,7 +150,7 @@ export const tiagoColorVariation = {
     prod_1: feature_01_tiago,
     prod_2: feature_02_tiago,
   },
-  brochure: "tiago-brochure",
+  brochure: tiago_ev_brochure,
 };
 
 export const punchColorVariation = {
@@ -252,7 +256,7 @@ export const punchEvColorVariation = {
     prod_1: Punch_ev_Feature,
     prod_2: feature_02_punch_ev,
   },
-  brochure: "punchev-brochure",
+  brochure: punch_ev_brochure,
 };
 
 export const nexonEvColorVariation = {
@@ -285,7 +289,7 @@ export const nexonEvColorVariation = {
     prod_1: Nexonev_Feature,
     prod_2: Nexonev_728x300,
   },
-  brochure: "nexonev-brochure",
+  brochure: nexon_ev_brochure,
 };
 
 export const TiagoevColorVariation = {

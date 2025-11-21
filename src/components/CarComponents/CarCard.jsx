@@ -2,15 +2,17 @@ import { Link, useNavigate } from "react-router-dom";
 
 const CarCard = ({ carData, bookBtn = false, isRight }) => {
   const handleDownload = (brochureFile) => {
-    if (brochureFile) {
-      const link = document.createElement("a");
-      link.href = brochureFile;
-      link.download = `${brochureFile}.pdf`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-    }
+    if (!brochureFile) return;
+    const fileName = brochureFile.split("/").pop().replace(".pdf", "");
+    const formattedName = `${fileName.replace(/[-_]/g, "")}_Brochure.pdf`;
+    const link = document.createElement("a");
+    link.href = brochureFile;
+    link.download = formattedName;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
+
   return (
     <div
       className={`bg-[#f8f8f8] md:p-[100px] py-8 px-4 md:grid items-center ${
