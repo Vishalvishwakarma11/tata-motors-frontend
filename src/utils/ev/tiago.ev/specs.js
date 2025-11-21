@@ -5,7 +5,7 @@ import book_a_test_drive from "../../../assets/images/overview-tiago-ev/book-a-t
 
 export const tiagoevSpecsHeroBanner = {
   title: "Specifications",
-  subtitle: "Taigo.ev",
+  subtitle: "Tiago.ev",
   imageMobile: tiago_mobile,
   imageDesktop: tiago,
 };

@@ -431,14 +431,6 @@ const SpecificationsFeaturesTabs = ({
             )}
             <span className="ml-2">Only Differences</span>
           </button>
-          <Link
-            to="../src/assets/brochure/curvv-brochure-nitro-crimson.pdf"
-            download
-          >
-            <button className="px-4 py-2 flex items-center text-blue-600">
-              <MdOutlineFileDownload className="mr-2" /> Brochure
-            </button>
-          </Link>
           <button
             className="px-4 md:px-0 md:pl-4 py-2 text-blue-600"
             onClick={toggleExpandAll}
