@@ -11,8 +11,6 @@ export const isLightColor = (color) => {
   return luminance > 0.8;
 };
 
-
-
 export const cities = [
   "BANSWARA",
   "JAIPUR",
@@ -22,4 +20,22 @@ export const cities = [
   "DELHI",
   "PUNE",
   "LUCKNOW",
+];
+
+export const dealerships = [
+  {
+    id: 1,
+    name: "Allied Motors",
+    phone: "+2304012900",
+    email: "info@alliedmotors.co",
+    address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
+    openingHours: {
+      weekdays: "7.30 AM to 6 PM",
+      sunday: "Closed",
+    },
+    position: {
+      lat: -20.2275552,
+      lng: 57.4970877,
+    },
+  },
 ];

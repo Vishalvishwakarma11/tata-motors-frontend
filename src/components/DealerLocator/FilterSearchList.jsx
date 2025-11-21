@@ -1,24 +1,7 @@
 import { ChevronDown, ChevronUp, Mail, PhoneCall, Star, X } from "lucide-react";
 import { useState } from "react";
 import { IoClose } from "react-icons/io5";
-
-const dealerships = [
-  {
-    id: 1,
-    name: "Allied Motors",
-    phone: "+2304012900",
-    email: "info@alliedmotors.co",
-    address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
-    openingHours: {
-      weekdays: "7.30 AM to 6 PM",
-      sunday: "Closed",
-    },
-    position: {
-      lat: -20.2275552,
-      lng: 57.4970877,
-    },
-  },
-];
+import { dealerships } from "../../utils/constant";
 
 const filterOptions = [
   "Preowned Sales",

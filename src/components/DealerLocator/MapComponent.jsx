@@ -3,24 +3,7 @@ import axios from "axios";
 import { LocateFixed } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useParams } from "react-router-dom";
-
-const dealerships = [
-  {
-    id: 1,
-    name: "Allied Motors",
-    phone: "+2304012900",
-    email: "info@alliedmotors.co",
-    address: "Allied Motors,Tata Motors, State House Ave, Moka, Mauritius",
-    openingHours: {
-      weekdays: "7.30 AM to 6 PM",
-      sunday: "Closed",
-    },
-    position: {
-      lat: -20.2275552,
-      lng: 57.4970877,
-    },
-  },
-];
+import { dealerships } from "../../utils/constant";
 
 const MapComponent = () => {
   const { productName } = useParams();
