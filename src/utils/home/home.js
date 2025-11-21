@@ -150,7 +150,7 @@ export const tiagoColorVariation = {
     prod_1: feature_01_tiago,
     prod_2: feature_02_tiago,
   },
-  brochure: tiago_ev_brochure,
+  brochure: "tiago-brochure",
 };
 
 export const punchColorVariation = {
@@ -327,7 +327,7 @@ export const TiagoevColorVariation = {
     prod_1: Tiago_ev_Feature,
     prod_2: Tiago_ev_728x300,
   },
-  brochure: "tiagoev-brochure",
+  brochure: tiago_ev_brochure,
 };
 
 export const testDriveCard = {
