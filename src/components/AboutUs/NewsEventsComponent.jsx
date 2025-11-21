@@ -1,29 +1,7 @@
-// src/components/NewsEventsComponent.jsx
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import About_us from "../../assets/images/brand-story/news-events/About-us.avif";
 import Dropdown from "./DropDown";
-
-const articles = [
-  {
-    id: 1,
-    category: "News",
-    title: "TATA.ev launches EV portfolio in Mauritius",
-    description:
-      "TATA.ev, in collaboration with Allied Motors, launched its comprehensive EV portfolio in Mauritius today...",
-    image: About_us,
-    date: "2025-11-15",
-  },
-  {
-    id: 2,
-    category: "News",
-    title: "TATA.ev expands to new markets",
-    description:
-      "TATA.ev continues its global expansion with new partnerships and innovative EV solutions...",
-    image: About_us,
-    date: "2025-11-10",
-  },
-];
+import { articles } from "../article/data/articles";
 
 const itemsPerPage = 4;
 const formatDate = (isoString) => {

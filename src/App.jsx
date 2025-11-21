@@ -11,11 +11,10 @@ import NewsEventsComponent from "./components/AboutUs/NewsEventsComponent";
 import ActionFloatingButtons from "./components/FloatingButtons/ActionFloatingButtons";
 import FloatingButtons from "./components/FloatingButtons/FloatingButtons";
 import Footer from "./components/Footer/Footer";
-import Loader from "./components/loader/Loader";
 import { ModalProvider } from "./components/Modal/ModalProvider";
 import Navbar, { carData } from "./components/navbar/Navbar";
 import NotFound from "./components/notFound/NotFound";
-import ModelForm from "./components/FloatingButtons/ModelForm";
+import Ourstory from "./pages/About/OurStory";
 import ContactUs from "./pages/ContactUs";
 import DealerLocator from "./pages/DealerLocator";
 import Home from "./pages/Home";
@@ -28,8 +27,7 @@ import Service from "./pages/Service";
 import Sitemap from "./pages/Sitemap";
 import TermsCondition from "./pages/TermsCondition";
 import TestDrive from "./pages/TestDrive";
-import Article from "./pages/About/Article";
-import Ourstory from "./pages/About/OurStory";
+import Article from "./components/article/Article";
 
 const navigation = [
   { label: "Home", link: "/", component: <Home /> },
@@ -38,7 +36,6 @@ const navigation = [
     link: "/news-events",
     component: <NewsEventsComponent />,
   },
-  { label: "Article", link: "/article", component: <Article /> },
   { label: "Our Story", link: "/brand-story", component: <Ourstory /> },
   { label: "Contact Us", link: "/contact", component: <ContactUs /> },
   {
@@ -164,6 +161,7 @@ const App = () => {
               element={item.component || <Home />}
             />
           ))}
+          <Route path="/article/:id" element={<Article />} />
           <Route
             path="/:productName/*"
             element={

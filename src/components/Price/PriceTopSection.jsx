@@ -19,7 +19,9 @@ const PriceTopSection = () => {
     <div className="mx-auto px-4 py-6">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center">
         <div className="mb-4 md:mb-0">
-          <p className="text-4xl text-[#383737] pb-4 font-semibold">Select your location</p>
+          <p className="text-4xl text-[#383737] pb-4 font-semibold">
+            Select your location
+          </p>
           <p className="text-gray-600 text-sm">
             Choose your location for correct vehicle prices.
           </p>

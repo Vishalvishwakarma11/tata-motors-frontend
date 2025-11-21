@@ -1,0 +1,5 @@
+body.iframe-view header#jet-theme-core-header,
+body.iframe-view footer#jet-theme-core-footer,
+body.iframe-view #comments {
+  display: none !important;
+}
