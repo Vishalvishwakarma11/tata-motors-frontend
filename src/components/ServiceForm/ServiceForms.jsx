@@ -37,7 +37,7 @@ const validationSchema = Yup.object({
     .min(3, "Last name must be at least 3 characters")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{10}$/, "Mobile number must be exactly 10 digits")
+    .matches(/^\d{8}$/, "Mobile number must be exactly 8 digits")
     .required("Mobile number is required"),
   email: Yup.string().email("Invalid email").required("Email is required"),
   dealerState: Yup.string().required("State is required"),
@@ -130,8 +130,14 @@ const ServiceForm = () => {
     },
     validationSchema,
     onSubmit: async (values, { setSubmitting }) => {
+      const payload = {
+        ...values,
+        number: `+230${values.number}`,
+      };
       try {
-        await dispatch(handleSubmitForm({ values, type: "service" })).unwrap();
+        await dispatch(
+          handleSubmitForm({ values: payload, type: "service" })
+        ).unwrap();
         setFormSubmitted(true);
       } catch (error) {
         console.log("Submission error:", error);
@@ -236,7 +242,7 @@ const ServiceForm = () => {
                   options={[
                     { label: "Mr", value: "Mr" },
                     { label: "Mrs", value: "Mrs" },
-                    { label: "Ms", value: "Ms" },
+                    { label: "Miss", value: "Miss" },
                   ]}
                   formik={formik}
                   isClearable
@@ -263,11 +269,15 @@ const ServiceForm = () => {
                   name="number"
                   type="tel"
                   formik={formik}
-                  placeholder="Mobile Number"
+                  value={`+230 ${formik.values.number}`}
+                  // placeholder="+230 Mobile Number"
                   inputMode="numeric"
                   onChange={(e) => {
-                    const numericValue = e.target.value.replace(/\D/g, "");
-                    formik.setFieldValue("number", numericValue.slice(0, 10));
+                    const inputValue = e.target.value;
+                    const numericValue = inputValue.replace(/\D/g, "");
+                    const digits =
+                      numericValue.length > 3 ? numericValue.slice(3) : "";
+                    formik.setFieldValue("number", digits.slice(0, 8));
                   }}
                 />
               </div>

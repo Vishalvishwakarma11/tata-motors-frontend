@@ -129,6 +129,9 @@ const HeroBannerSlider = ({
               Learn More →
             </Link>
           )}
+          <p className="lg:text-[10px] text-[8px]">
+            *Price Does not include insurance
+          </p>
         </div>
       )}
 

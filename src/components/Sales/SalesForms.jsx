@@ -7,7 +7,14 @@ import { useDispatch } from "react-redux";
 import { handleSubmitForm } from "../../redux/slices/contactSlice";
 import { modelOptions } from "../FloatingButtons/modelOptions";
 
+const titleOptions = [
+  { label: "Mr", value: "Mr" },
+  { label: "Mrs", value: "Mrs" },
+  { label: "Miss", value: "Miss" },
+];
+
 const initialValues = {
+  title: "",
   firstName: "",
   lastName: "",
   number: "", // User types 7 digits only
@@ -18,6 +25,7 @@ const initialValues = {
 };
 
 const validationSchema = Yup.object({
+  title: Yup.string().required("Title is required"),
   firstName: Yup.string()
     .min(3, "First name must be at least 3 characters")
     .matches(/^[A-Za-z\s]+$/, "Only letters allowed")
@@ -27,7 +35,7 @@ const validationSchema = Yup.object({
     .matches(/^[A-Za-z\s]+$/, "Only letters allowed")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{7}$/, "Phone number must be exactly 7 digits")
+    .matches(/^\d{8}$/, "Phone number must be exactly 8 digits")
     .required("Phone number is required"),
   model: Yup.string()
     .notOneOf([""], "Select a model")
@@ -84,34 +92,30 @@ const FieldWithError = ({
             }
             onBlur={() => form.setFieldTouched(name, true)}
             isSearchable
+            isClearable={name === "title"}
           />
         ) : name === "number" ? (
-          // Special Phone Input
           <div className="relative">
-            <span className="absolute left-0 top-1/2 -translate-y-1/2 text-gray-700 font-medium pointer-events-none z-10 pl-2 select-none">
+            {/* <span className="absolute left-0 top-1/2 -translate-y-1/2 text-gray-700 font-medium pointer-events-none z-10 pl-2 select-none">
               +230
-            </span>
+            </span> */}
             <input
               {...field}
               type="tel"
               placeholder={placeholder}
-              className={`${inputClass} pl-16`} // Extra padding for +230
-              maxLength={7}
-              value={field.value}
+              className={inputClass}
+              value={`+230 ${field.value}`}
+              inputMode="numeric"
               onChange={(e) => {
-                const digits = e.target.value.replace(/\D/g, "").slice(0, 7);
-                form.setFieldValue(name, digits);
+                const inputValue = e.target.value;
+                const numericValue = inputValue.replace(/\D/g, "");
+                const digits =
+                  numericValue.length > 3 ? numericValue.slice(3) : "";
+                form.setFieldValue(name, digits.slice(0, 8));
               }}
-              onFocus={(e) =>
-                e.target.setSelectionRange(
-                  e.target.value.length,
-                  e.target.value.length
-                )
-              }
             />
           </div>
         ) : (
-          // Regular Input
           <input
             {...field}
             type={type}
@@ -194,6 +198,12 @@ const SalesForm = ({ bg }) => {
             >
               <Form className="flex flex-col gap-4">
                 <div className="flex flex-col md:flex-row gap-4">
+                  <FieldWithError
+                    name="title"
+                    as="select"
+                    options={titleOptions}
+                    placeholder="Select Title"
+                  />
                   <FieldWithError name="firstName" placeholder="First Name" />
                   <FieldWithError name="lastName" placeholder="Last Name" />
                 </div>

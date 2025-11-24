@@ -1,5 +1,5 @@
 export const modelOptions = [
-  { value: "tiago", label: "Tiago" },
-  { value: "punch", label: "Punch" },
-  { value: "nexon", label: "Nexon" },
+  { value: "tiago.ev", label: "Tiago.ev" },
+  { value: "punch.ev", label: "Punch.ev" },
+  { value: "nexon.ev", label: "Nexon.ev" },
 ];
