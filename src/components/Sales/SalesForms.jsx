@@ -35,8 +35,8 @@ const validationSchema = Yup.object({
     .matches(/^[A-Za-z\s]+$/, "Only letters allowed")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{8}$/, "Phone number must be exactly 8 digits")
-    .required("Phone number is required"),
+    .required("Phone number is required")
+    .matches(/^\d{7,8}$/, "Phone number must be 7 or 8 digits"),
   model: Yup.string()
     .notOneOf([""], "Select a model")
     .required("Model is required"),

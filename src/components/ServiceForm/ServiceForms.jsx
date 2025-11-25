@@ -37,7 +37,7 @@ const validationSchema = Yup.object({
     .min(3, "Last name must be at least 3 characters")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{8}$/, "Mobile number must be exactly 8 digits")
+    .matches(/^\d{7,8}$/, "Phone number must be 7 or 8 digits")
     .required("Mobile number is required"),
   email: Yup.string().email("Invalid email").required("Email is required"),
   dealerState: Yup.string().required("State is required"),
