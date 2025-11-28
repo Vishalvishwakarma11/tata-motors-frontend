@@ -26,12 +26,14 @@ const PricePage = () => {
     const fetchData = async () => {
       if (!modelName) return;
       try {
-        await dispatch(fetchOptionList({ modelName, modelType })).unwrap();
+        await dispatch(
+          fetchOptionList({ modelName: productName, modelType })
+        ).unwrap();
       } catch (error) {}
     };
 
     fetchData();
-  }, [dispatch, modelName, modelType]);
+  }, [dispatch, productName]);
 
   useEffect(() => {
     const fetchData = async () => {
@@ -46,7 +48,7 @@ const PricePage = () => {
             fetchPrices({
               minPrice: 100000,
               maxPrice: 2000000,
-              modelName,
+              productName,
               fuelTypes: fuelTypes[0].id,
               transmissionTypes: transmissionTypes[0].id,
               editions: editions[0].id,
@@ -76,7 +78,7 @@ const PricePage = () => {
               <FilterComponent
                 key={filters}
                 items={filters}
-                productName={modelName}
+                productName={productName}
               />
             </div>
           )}

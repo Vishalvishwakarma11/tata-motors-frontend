@@ -24,7 +24,7 @@ export const carData = [
   { name: "Tiago.ev", image: tiagoev, link: "/tiago.ev", isLaunched },
   { name: "Punch.ev", image: punchev, link: "/punch.ev", isLaunched },
   { name: "Nexon.ev", image: nexonev, link: "/nexon.ev", isLaunched },
-  { name: "Tiago", image: tiago, link: "/tiago" },
+  { name: "Tiago", image: tiago, link: "/tiago", isLaunched },
   { name: "Punch", image: punch, link: "/punch" },
   { name: "Nexon", image: nexon, link: "/nexon" },
 ];
