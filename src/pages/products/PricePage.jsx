@@ -24,7 +24,7 @@ const PricePage = () => {
 
   useEffect(() => {
     const fetchData = async () => {
-      if (!modelName) return;
+      if (!productName) return;
       try {
         await dispatch(
           fetchOptionList({ modelName: productName, modelType })
@@ -33,11 +33,11 @@ const PricePage = () => {
     };
 
     fetchData();
-  }, [dispatch, productName]);
+  }, [dispatch, productName, modelType]);
 
   useEffect(() => {
     const fetchData = async () => {
-      if (!modelName) return;
+      if (!productName) return;
       try {
         if (
           fuelTypes?.[0]?.id &&
@@ -48,7 +48,7 @@ const PricePage = () => {
             fetchPrices({
               minPrice: 100000,
               maxPrice: 2000000,
-              productName,
+              modelName: productName,
               fuelTypes: fuelTypes[0].id,
               transmissionTypes: transmissionTypes[0].id,
               editions: editions[0].id,
@@ -59,7 +59,7 @@ const PricePage = () => {
     };
 
     fetchData();
-  }, [dispatch, fuelTypes, transmissionTypes, editions, modelName]);
+  }, [dispatch, fuelTypes, transmissionTypes, editions, productName]);
 
   if (!isValid) return <NotFound />;
 
