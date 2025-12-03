@@ -65,7 +65,7 @@ const AccordionItem = ({ title, price, features }) => {
 
           <div className="flex justify-between items-center">
             <span className="lg:text-3xl md:text-2xl text-xl font-bold text-black">
-              Rs{" "}
+              Rs.{" "}
               {paymentType == "Total"
                 ? price.toLocaleString("en-ZA")
                 : Math.floor(price / 48).toLocaleString("en-ZA")}

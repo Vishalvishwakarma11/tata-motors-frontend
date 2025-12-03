@@ -1,4 +1,4 @@
-import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.avif";
+import Compare from "../../../assets/images/overview-tiago-ev/compare.avif";
 import schedule_test_drive from "../../../assets/images/overview-punch-ev/Punch.ev_614x400.avif";
 import find_a_dealer from "../../../assets/images/overview-punch-ev/find_a_dealer.avif";
 import frunk from "../../../assets/images/overview-punch-ev/design/Frunk.avif";

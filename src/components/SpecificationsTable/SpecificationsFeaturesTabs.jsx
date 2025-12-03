@@ -137,6 +137,11 @@ const SpecificationsFeaturesTabs = ({
     }
   }, [activeTab, carDetails]);
 
+  const formatPrice = (value) => {
+    if (!value) return value;
+    return value.replace(/₹/g, "Rs. ");
+  };
+
   const handleSelection = (model, idx) => {
     if (!model?._id) return;
 
@@ -362,7 +367,7 @@ const SpecificationsFeaturesTabs = ({
                               maxWidth: "200px",
                             }}
                           >
-                            {val}
+                            {formatPrice(val)}
                           </td>
                         ))}
                       </tr>

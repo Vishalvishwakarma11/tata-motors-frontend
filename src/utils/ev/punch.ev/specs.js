@@ -1,6 +1,6 @@
 import dealerfinder_nexon_ev from "../../../assets/images/overview-nexon-ev/find-dealership-1.avif";
 import test_drive_punchev from "../../../assets/images/overview-punch-ev/Punch.ev_614x400.avif";
-import Compare from "../../../assets/images/overview-punch-ev/build-to-budget1440X500.avif";
+import Compare from "../../../assets/images/overview-tiago-ev/compare.avif";
 import punchspec from "../../../assets/images/overview-punch-ev/1440x500_Punch.ev.avif";
 
 export const punchevSpecsHeroBanner = {

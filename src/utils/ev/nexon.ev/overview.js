@@ -69,7 +69,7 @@ import wireless_charging from "../../../assets/images/overview-nexon-ev/technolo
 import test_drive_nexonev from "../../../assets/images/overview-nexon-ev/book-a-test-drive-2.avif";
 import comfort_banner from "../../../assets/images/overview-nexon-ev/comfort/comfort-banner.avif";
 import comfort1 from "../../../assets/images/overview-nexon-ev/comfort/comfort1.avif";
-import compare from "../../../assets/images/overview-nexon-ev/compare.avif";
+import compare from "../../../assets/images/overview-tiago-ev/compare.avif";
 import charging_new_1 from "../../../assets/images/overview-nexon-ev/performance/charging-new.avif";
 import multi_drive_modes from "../../../assets/images/overview-nexon-ev/performance/multi-drive-modes.avif";
 import nexon_battery_45 from "../../../assets/images/overview-nexon-ev/performance/nexon-battery-45.avif";

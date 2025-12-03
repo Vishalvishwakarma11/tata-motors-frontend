@@ -26,7 +26,7 @@ const validationSchema = Yup.object({
     .matches(/^[A-Za-z\s]+$/, "Only letters allowed")
     .required("Last name is required"),
   number: Yup.string()
-    .matches(/^\d{10}$/, "Mobile number must be exactly 10 digits")
+    .matches(/^\d{7,8}$/, "Phone number must be 7 or 8 digits")
     .required("Phone is required"),
   model: Yup.string()
     .notOneOf([""], "Select a model")
@@ -55,6 +55,24 @@ const FieldWithError = ({
             onChange={(val) => form.setFieldValue(name, val.value)}
             placeholder={placeholder}
           />
+        ) : type === "tel" ? (
+          <div>
+            <input
+              {...field}
+              type="tel"
+              placeholder={placeholder}
+              className={inputClass}
+              value={`+230 ${field.value}`}
+              inputMode="numeric"
+              onChange={(e) => {
+                const inputValue = e.target.value;
+                const numericValue = inputValue.replace(/\D/g, "");
+                const digits =
+                  numericValue.length > 3 ? numericValue.slice(3) : "";
+                form.setFieldValue(name, digits.slice(0, 8));
+              }}
+            />
+          </div>
         ) : (
           <input
             {...field}
@@ -89,9 +107,13 @@ const ModelForm = ({ type = "callback", onClose }) => {
     setIsSubmitting(true);
     setSubmissionError(null);
     try {
+      const payload = {
+        ...values,
+        number: `+230${values.number}`,
+      };
       await dispatch(
         handleSubmitForm({
-          values,
+          values: payload,
           type: type === "callback" ? "callback" : "testdrive",
         })
       ).unwrap();

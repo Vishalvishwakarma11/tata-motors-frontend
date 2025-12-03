@@ -81,8 +81,6 @@ const CarCompareCard = ({
         selectedICE === "EV" ? `${modelFromState}Ev` : modelFromState || ""
       ] || {};
 
-  console.log("currPage", productName);
-
   const { title = "", imageUrl = "" } = filteredCarData;
 
   const modelsVersionList = useSelector((state) =>
@@ -370,16 +368,10 @@ const CarCompareCard = ({
       {(productName || modelFromState) && (
         <div className="px-4 pb-10 md:mx-8 lg:mx-16 text-start mt-16">
           <h2 className="text-[24px] font-semibold text-[#212529]">Price</h2>
-          <p className="text-[#7a8084] text-[16px] font-light mt-4">
-            Starting from
-          </p>
+          <p className="text-[#7a8084] text-[16px] font-light mt-4">As from</p>
           <p className="text-[24px] md:text-[40px] font-bold text-black">
-            {carPrice || "N/A"}
-            {/* <sup>*</sup> */}
+            {(carPrice && carPrice.replace("₹", "Rs. ")) || "N/A"}
           </p>
-          {/* <button className="px-6 py-2 border border-blue-600 text-blue-600 font-medium text-base hover:bg-blue-50 transition mt-7">
-            Order now
-          </button> */}
           <div className="mt-7 space-y-2 text-sm text-[#7a8084] font-light">
             <p>
               * All models shown are of top variants and for illustration
