@@ -3,7 +3,7 @@ import {
   default as BrandStoryBanner,
   default as TestDriveBanner,
 } from "../../assets/images/1440x500_Conatct Us.avif";
-import Schedule_Test_Drive from "../../assets/images/1_614x400_Schedule Test Drive.avif";
+import Schedule_Test_Drive from "../../assets/images/overview-tiago-ev/compare.avif";
 
 //punch ev image
 import Punch_ev_mobile from "../../assets/documents/Punch.ev_1080_1300.avif";
