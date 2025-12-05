@@ -62,7 +62,7 @@ const AccordionItem = ({ title, price, features }) => {
               Price *
             </span>
           </div>
-          <p className="text-[10px] font-light mt-4">As from</p>
+          <p className="text-[10px] font-light mt-2">As from</p>
           <div className="flex justify-between items-center">
             <span className="lg:text-3xl md:text-2xl text-xl font-bold text-black">
               Rs.{" "}
