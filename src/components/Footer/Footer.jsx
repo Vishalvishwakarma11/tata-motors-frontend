@@ -1,10 +1,17 @@
 import { FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
-
-import { Link } from "react-router-dom";
-import tataLogo from "../../assets/images/tata-new-logo.webp";
 import { ArrowRight } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
+import tataLogo from "../../assets/images/tata-new-logo.webp";
+
 const Footer = () => {
+  const location = useLocation();
+  const handleHomeClick = (e) => {
+    if (location.pathname === "/") {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   const navigation = [
     { label: "Tiago", link: "/tiago" },
     { label: "Punch", link: "/punch" },
@@ -56,6 +63,7 @@ const Footer = () => {
           <nav className="flex flex-col gap-3">
             <Link
               to="/"
+              onClick={handleHomeClick}
               className="hover:text-gray-300 flex items-center gap-1"
             >
               TATA <ArrowRight size={17} />
