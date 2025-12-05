@@ -141,7 +141,16 @@ const Navbar = () => {
       >
         {!activeSubmenu ? (
           <>
-            <Link to="/" onClick={() => setIsSidebarOpen(false)}>
+            <Link
+              to="/"
+              onClick={(e) => {
+                setIsSidebarOpen(false);
+                if (location.pathname === "/") {
+                  e.preventDefault();
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+              }}
+            >
               <img
                 src={tataLogo}
                 alt="tata-motors-logo"

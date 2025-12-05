@@ -26,7 +26,7 @@ const OurStory = () => {
             className="grid md:grid-cols-2 gap-16 items-start mb-24"
           >
             <div className="space-y-7 text-gray-700 text-lg leading-relaxed">
-              <h2 className="text-4xl font-bold text-gray-900">Who We Are ?</h2>
+              <h2 className="text-4xl font-bold text-gray-900">Who We Are.</h2>
               <p className="text-5xl font-extrabold text-red-600 underline leading-tight">
                 Allied Motors
               </p>
@@ -50,7 +50,7 @@ const OurStory = () => {
               <img
                 src={About}
                 alt="Allied Motors Showroom"
-                className="w-full h-full object-cover rounded-2xl"
+                className="w-full h-full object-contain rounded-2xl"
               />
             </div>
           </motion.section>
