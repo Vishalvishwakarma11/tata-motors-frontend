@@ -56,7 +56,7 @@ const Footer = () => {
   return (
     <footer className="bg-[#212529] text-white py-8">
       <div className="max-w-[1270px] mx-auto px-4 flex flex-col md:flex-row justify-between items-start">
-        <div className=" mb-6 md:mb-0">
+        {/*  <div className=" mb-6 md:mb-0">
           <div className="font-bold mb-4 mt-1 text-xl">
             <img src={tataLogo} alt="tata-motors-logo" className="invert" />
           </div>
@@ -69,7 +69,7 @@ const Footer = () => {
               TATA <ArrowRight size={17} />
             </Link>
           </nav>
-        </div>
+        </div>*/}
 
         {/* <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
