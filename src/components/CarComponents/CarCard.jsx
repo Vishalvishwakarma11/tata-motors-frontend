@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const CarCard = ({ carData, bookBtn = false, isRight }) => {
   const handleDownload = (brochureFile) => {
@@ -28,18 +28,78 @@ const CarCard = ({ carData, bookBtn = false, isRight }) => {
         </h2>
         <p className="text-lg text-[#7a8084] mt-4">{carData?.description}</p>
 
-        <div className="md:flex md:items-center gap-8 mt-6 md:mb-0 mb-2">
+        <div className="flex flex-col gap-4 mt-6">
+          <div className="md:flex md:items-center gap-8">
+            <Link
+              to="/test-drive"
+              className="flex items-center text-blue-500 whitespace-nowrap"
+            >
+              Schedule a Test Drive
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={2}
+                stroke="currentColor"
+                className="w-5 h-5 ml-1"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
+                />
+              </svg>
+            </Link>
+
+            {carData?.brochure && (
+              <div
+                onClick={() => handleDownload(carData?.brochure)}
+                className="flex cursor-pointer items-center text-blue-500 mt-4 md:mt-0 whitespace-nowrap"
+              >
+                Download Brochure
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth={2}
+                  stroke="currentColor"
+                  className="w-5 h-5 ml-1"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
+                  />
+                </svg>
+              </div>
+            )}
+          </div>
+
           {bookBtn ? (
             <Link
               to="/service"
-              className="border-blue-500 border-2 w-full text-center md:w-[140px] text-blue-500 px-4 py-2 "
+              className="flex items-center text-blue-500 whitespace-nowrap"
             >
-              Book Now
+              Book a Service
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth={2}
+                stroke="currentColor"
+                className="w-5 h-5 ml-1"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
+                />
+              </svg>
             </Link>
           ) : (
             <Link
               to={carData?.heading.toLowerCase() + "/overview"}
-              className="flex items-center md:justify-center text-blue-500 mt-4 md:mt-0  whitespace-nowrap"
+              className="flex items-center text-blue-500 whitespace-nowrap"
             >
               Learn more
               <svg
@@ -58,50 +118,7 @@ const CarCard = ({ carData, bookBtn = false, isRight }) => {
               </svg>
             </Link>
           )}
-
-          <Link
-            to="/test-drive"
-            className="flex items-center md:justify-center text-blue-500 mt-4 md:mt-0  whitespace-nowrap"
-          >
-            Schedule a Test Drive
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={2}
-              stroke="currentColor"
-              className="w-5 h-5 ml-1"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
-              />
-            </svg>
-          </Link>
         </div>
-        {carData?.brochure && (
-          <div
-            onClick={() => handleDownload(carData?.brochure)}
-            className="flex cursor-pointer items-center text-blue-500 mt-4  "
-          >
-            Download Brochure
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={2}
-              stroke="currentColor"
-              className="w-5 h-5 ml-1"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
-              />
-            </svg>
-          </div>
-        )}
       </div>
     </div>
   );

@@ -112,7 +112,12 @@ const Navbar = () => {
     if (brochureFile) {
       const link = document.createElement("a");
       link.href = brochureFile;
-      link.download = `${formattedProductName}_Brochure.pdf`;
+      const displayName = formattedProductName
+        .replace(/^./, (c) => c.toUpperCase())
+        .replace(/Ev$/, ".ev");
+      // .replace(/Ice$/, ".ice");
+      link.download = `${displayName}_Brochure.pdf`;
+
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);

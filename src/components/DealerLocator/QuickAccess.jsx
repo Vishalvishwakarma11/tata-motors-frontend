@@ -23,7 +23,7 @@ const QuickAccess = () => {
           className="text-[#383737] text-2xl"
         />
       ),
-      text: "Submit an enquiry",
+      text: "Book a service",
       to: "/service",
     },
     {

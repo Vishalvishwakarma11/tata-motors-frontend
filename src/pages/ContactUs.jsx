@@ -11,9 +11,7 @@ const ContactUs = () => {
       <section>
         <HeroBanner data={support} />
       </section>
-      <section className="py-12">
-        <FaqPage />
-      </section>
+      <section className="py-12">{/* <FaqPage /> */}</section>
       <section className="py-12">
         <ContactUsComponent />
       </section>

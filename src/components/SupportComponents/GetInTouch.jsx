@@ -16,7 +16,7 @@ const contactOptions = [
     description:
       "Our service experts are ready to take your call every day from 9AM - 9PM.",
     label: "Call",
-    value: "1800 209 8282",
+    value: "+230 401 2900",
     isPhone: true,
   },
   {
@@ -27,7 +27,7 @@ const contactOptions = [
     title: "Email",
     description:
       "You will receive a confirmation email confirming your request has been logged. We will get back to you in 3 - 5 days.",
-    value: "customercare@tatamotors.com",
+    value: "info@alliedmotors.co",
     isEmail: true,
   },
 ];

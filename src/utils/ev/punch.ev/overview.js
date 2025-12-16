@@ -402,12 +402,12 @@ export const punchEvTechnologySliderFeature = {
           "Stay connected wirelessly with Android Auto and Apple CarPlay™.",
         imageUrl: android_auto_new,
       },
-      {
-        title:
-          "Multiple Voice Assistants (“Hey TATA” ,Alexa, Siri, Google Assistant)",
-        description: "",
-        imageUrl: voice_assist_1,
-      },
+      // {
+      //   title:
+      //     "Multiple Voice Assistants (“Hey TATA” ,Alexa, Siri, Google Assistant)",
+      //   description: "",
+      //   imageUrl: voice_assist_1,
+      // },
       {
         title: "Wireless Smart Phone Charger",
         description:
@@ -584,7 +584,7 @@ export const punchEvtestDriveCard = {
   title: "Schedule a Test Drive",
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
-  buttonText: "Schedule Now",
+  buttonText: "Book a test drive",
   buttonLink: "/test-drive",
 };
 

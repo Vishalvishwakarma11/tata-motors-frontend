@@ -229,7 +229,7 @@ export const punchEvColorVariation = {
   heading: "Punch.ev",
   subHeading: "Shaped for You",
   description:
-    "For the multi-hyphenated in all of us, there’s nothing better than a car that embodies the spirit of going beyond.Price starts at ₹9.99 Lakh*",
+    "For the multi-hyphenated in all of us, there’s nothing better than a car that embodies the spirit of going beyond.",
   carColors: [
     {
       imageUrl: Oxidegrey_punch_ev,
@@ -262,7 +262,8 @@ export const punchEvColorVariation = {
 export const nexonEvColorVariation = {
   heading: "Nexon.ev",
   subHeading: "Electric",
-  description: "Explore, test drive, configure and book your own Nexon.ev",
+  description:
+    "Smarter drives start here. Impressive range, premium comfort, adaptive tech and uncompromised safety powered by Nexon.ev.",
   carColors: [
     {
       imageUrl: oxide,
