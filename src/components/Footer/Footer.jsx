@@ -70,7 +70,7 @@ const Footer = () => {
             </Link>
           </nav>
         </div>*/}
-
+        []
         {/* <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
           <div className="font-semibold mb-2 text-xl"> ICE </div>
@@ -86,7 +86,6 @@ const Footer = () => {
             ))}
           </nav>
         </div> */}
-
         <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
           {/* <div className="font-semibold mt-10 mb-2 text-xl"> EV </div> */}
@@ -102,7 +101,6 @@ const Footer = () => {
             ))}
           </nav>
         </div>
-
         <div className="  mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Help</div>
           <nav className="flex flex-col gap-3">
@@ -117,7 +115,6 @@ const Footer = () => {
             ))}
           </nav>
         </div>
-
         <div className="  mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Quick Links</div>
           <nav className="flex flex-col gap-3">
@@ -132,7 +129,6 @@ const Footer = () => {
             ))}
           </nav>
         </div>
-
         <div className=" ">
           <div className="font-bold mb-4 text-xl">Social</div>
           <div className="">
