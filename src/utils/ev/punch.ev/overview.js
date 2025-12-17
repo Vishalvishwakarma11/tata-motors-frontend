@@ -195,7 +195,7 @@ export const punchEvdesignImageVideoSlider2 = {
 };
 
 export const punchEvdesignBanner = {
-  topTitle: "Arcade.ev app suite~",
+  topTitle: "Apple Car Play app suite",
   heading: "App suite to personalize your in-car experience",
   subHeading: "",
   imageUrl: PuncnEv_arcade,
@@ -456,7 +456,7 @@ export const punchEvsafetySliderFeature = {
       {
         title: "SOS calling function",
         description:
-          "Access emergency services easily with the SOS Call Function###",
+          "Access emergency services easily with the SOS Call Function",
         imageUrl: SOS_calling_function,
       },
       {
