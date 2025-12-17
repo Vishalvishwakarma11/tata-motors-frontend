@@ -3,11 +3,19 @@ import { Link } from "react-router-dom";
 const CarCard = ({ carData, bookBtn = false, isRight }) => {
   const handleDownload = (brochureFile) => {
     if (!brochureFile) return;
-    const fileName = brochureFile.split("/").pop().replace(".pdf", "");
-    const formattedName = `${fileName.replace(/[-_]/g, "")}_Brochure.pdf`;
+
+    const rawName = brochureFile.split("/").pop().replace(".pdf", "");
+
+    const displayName = rawName
+      .replace(/_?brochure$/i, "")
+      .replace(/[-_]/g, "")
+      .replace(/\.?ev$/i, ".ev")
+      .replace(/^./, (c) => c.toUpperCase());
+
     const link = document.createElement("a");
     link.href = brochureFile;
-    link.download = formattedName;
+    link.download = `${displayName}_Brochure.pdf`;
+
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
