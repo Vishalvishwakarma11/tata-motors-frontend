@@ -70,7 +70,7 @@ const Footer = () => {
             </Link>
           </nav>
         </div>*/}
-        []
+
         {/* <div className="mb-6 md:mb-0">
           <div className="font-bold mb-4 text-xl">Tata Cars</div>
           <div className="font-semibold mb-2 text-xl"> ICE </div>
