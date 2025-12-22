@@ -52,7 +52,8 @@ export const compareCard = {
 };
 
 export const nexonEvTestDrive2 = {
-  backgroundImage: test_drive_img_2,
+  desktopImage: test_drive_img_2,
+  mobileImage: test_drive_img_2,
   title: "Schedule a Test Drive",
   description:
     "We know you will love our cars, which is why you can book a test drive online at the nearest dealership.",
