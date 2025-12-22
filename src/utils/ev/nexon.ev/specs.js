@@ -14,7 +14,8 @@ export const compareCard = {
 };
 
 export const nexonEvFindDealer = {
-  backgroundImage: dealerfinder_nexon_ev,
+  desktopImage: dealerfinder_nexon_ev,
+  mobileImage: dealerfinder_nexon_ev,
   title: "Find Dealership",
   description:
     "Find a Tata Motors car dealerships nearest to you, using the dealer locator.",

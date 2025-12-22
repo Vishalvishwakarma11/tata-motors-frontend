@@ -5,33 +5,33 @@ const DealerFinder = ({ data }) => {
 
   return (
     <div className="max-w-[1270px] mx-auto px-4">
+      {/* ===== Desktop View ===== */}
       <div
-        className={`relative w-full md:min-h-[450px] min-h-[300px] bg-cover bg-center flex items-center ${
+        className={`relative hidden md:flex w-full min-h-[450px] bg-cover bg-center items-center ${
           isRight ? "justify-end" : "justify-start"
         }`}
-        style={{ backgroundImage: `url(${data.backgroundImage})` }}
+        style={{ backgroundImage: `url(${data.desktopImage})` }}
       >
-        <div className="md:min-h-[350px] p-12 md:max-w-[410px] flex-col justify-between hidden md:flex w-full m-4 md:m-16 bg-white">
+        <div className="min-h-[350px] p-12 max-w-[410px] flex flex-col justify-between m-16 bg-white">
           <div>
             <h2 className="text-4xl font-bold text-gray-800 mb-4">
               {data.title}
             </h2>
-            <p className="text-gray-500 font-light text-lg mb-6">
-              {data.description}
-            </p>
+            <p className="text-gray-500 text-lg mb-6">{data.description}</p>
           </div>
+
           <Link
             to={data.buttonLink}
-            className="flex items-center gap-2 max-w-max transition-colors text-[#307fe2]"
+            className="flex items-center gap-2 text-[#307fe2] max-w-max"
           >
             {data.buttonText}
             <svg
               xmlns="http://www.w3.org/2000/svg"
-              fill="none"
               viewBox="0 0 24 24"
-              strokeWidth={2}
+              fill="none"
               stroke="currentColor"
-              className="w-5 h-5 ml-1"
+              strokeWidth={2}
+              className="w-5 h-5"
             >
               <path
                 strokeLinecap="round"
@@ -43,30 +43,42 @@ const DealerFinder = ({ data }) => {
         </div>
       </div>
 
-      {/* Mobile View */}
-      <div className="relative md:hidden block z-10 py-8 md:max-w-md w-full md:m-9 m-0 bg-white px-4 pt-[40px]">
-        <h2 className="text-4xl font-bold text-gray-800 mb-4">{data.title}</h2>
-        <p className="text-gray-600 mb-6">{data.description}</p>
-        <Link
-          to={data.buttonLink}
-          className="flex items-center gap-2 text-[#307fe2] max-w-max transition-colors"
-        >
-          {data.buttonText}
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            strokeWidth={2}
-            stroke="currentColor"
-            className="w-5 h-5 ml-1"
+      {/* ===== Mobile View ===== */}
+      <div className="md:hidden">
+        {/* Mobile Image */}
+        <div
+          className="w-full h-[260px] bg-cover bg-center"
+          style={{ backgroundImage: `url(${data.mobileImage})` }}
+        />
+
+        {/* Mobile Content */}
+        <div className="bg-white px-4 py-6">
+          <h2 className="text-3xl font-bold text-gray-800 mb-3">
+            {data.title}
+          </h2>
+          <p className="text-gray-600 mb-5">{data.description}</p>
+
+          <Link
+            to={data.buttonLink}
+            className="flex items-center gap-2 text-[#307fe2]"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
-            />
-          </svg>
-        </Link>
+            {data.buttonText}
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+              className="w-5 h-5"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M13.5 4.5l6 6m0 0l-6 6m6-6H3"
+              />
+            </svg>
+          </Link>
+        </div>
       </div>
     </div>
   );
