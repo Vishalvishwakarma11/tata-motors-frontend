@@ -50,7 +50,7 @@ import Ziptron_Architecture_1 from "../../../assets/images/overview-punch-ev/per
 import Charging_Kv from "../../../assets/images/overview-punch-ev/performance/charging.avif";
 import image1_5 from "../../../assets/images/overview-punch-ev/performance/image1_5.avif";
 import image2_5 from "../../../assets/images/overview-punch-ev/performance/image2_5.avif";
-import image3_5 from "../../../assets/images/overview-punch-ev/performance/image3_5.avif";
+import image3_5 from "../../../assets/images/overview-punch-ev/performance/Ac_Home_Box_Wall_Charger.avif";
 import A_portable_charger_1 from "../../../assets/images/overview-punch-ev/performance/A_portable_charger_1.avif";
 
 // Technology
@@ -351,7 +351,7 @@ export const punchEvperformanceSliderFeature2 = {
         imageUrl: image1_5,
       },
       {
-        title: "AC Home- Wall Box Charger",
+        title: "AC Home Wall Box Charger",
         description:
           "Charge efficiently. SOC 10%-100% in 9.4▲ hours for Punch.ev and 13.5▲ hours for Punch.ev Long Range.",
         imageUrl: image3_5,
@@ -421,7 +421,7 @@ export const punchEvTechnologySliderFeature = {
         imageUrl: four_speaker,
       },
       {
-        title: "Alexa Car to Home",
+        title: "Apple Hey Siri",
         description:
           "Connect seamlessly with home devices using Alexa for Multiple Voice Assistants.",
         imageUrl: alexa,

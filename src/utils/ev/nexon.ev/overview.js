@@ -22,11 +22,11 @@ import v2l_technology2 from "../../../assets/images/overview-nexon-ev/innovation
 import v2l_technology3 from "../../../assets/images/overview-nexon-ev/innovation/v2l-technology3-new.avif";
 import v2v001 from "../../../assets/images/overview-nexon-ev/innovation/v2v001.avif";
 import v2v002 from "../../../assets/images/overview-nexon-ev/innovation/v2v002.jpeg";
-import Nexon_ev_1020x560_1 from "../../../assets/images/overview-nexon-ev/innovation/Arcade-ev.avif";
+import Nexon_ev_1020x560_1 from "../../../assets/images/overview-nexon-ev/innovation/Apple_car_play.avif";
 import charging_new from "../../../assets/images/overview-nexon-ev/performance/charging-new.jpg";
 import image1 from "../../../assets/images/overview-nexon-ev/performance/image1-5.jpeg";
 import image2 from "../../../assets/images/overview-nexon-ev/performance/image2-5.jpeg";
-import image3 from "../../../assets/images/overview-nexon-ev/performance/image3-5.jpeg";
+import image3 from "../../../assets/images/overview-nexon-ev/performance/ac_home_box_wall_charger.avif";
 import image4 from "../../../assets/images/overview-nexon-ev/performance/image4-4.jpeg";
 import motor_8 from "../../../assets/images/overview-nexon-ev/performance/motor-8.jpeg";
 import nexon_performance_banner from "../../../assets/images/overview-nexon-ev/performance/nexon_performance_banner.avif";
@@ -47,7 +47,7 @@ import nexon_ev_tpms from "../../../assets/images/overview-nexon-ev/safety/nexon
 import nexon_safety_bncap from "../../../assets/images/overview-nexon-ev/safety/nexon-safety-bncap-image.jpeg";
 import SOS_Call from "../../../assets/images/overview-nexon-ev/safety/SOS-Call-1.jpeg";
 import air_purifier from "../../../assets/images/overview-nexon-ev/technology/air-purifier-1.avif";
-import Alexa from "../../../assets/images/overview-nexon-ev/technology/Alexa-1.jpeg";
+import Alexa from "../../../assets/images/overview-nexon-ev/technology/siri_voice_assist.avif";
 import arcade_ev_2 from "../../../assets/images/overview-nexon-ev/technology/arcade-ev-2.jpeg";
 import audio_modes from "../../../assets/images/overview-nexon-ev/technology/audio-modes.avif";
 import auto_dimming_irvm from "../../../assets/images/overview-nexon-ev/technology/auto-dimming-irvm.avif";
@@ -198,7 +198,7 @@ export const nexonevInnovationSliderFeature = {
 };
 
 export const nexonevInnovationaImageSection = {
-  topTitle: "Arcade.ev",
+  topTitle: "Apple Car Play",
   heading: "App suite to personalize your in-car experience",
   imageUrl: Nexon_ev_1020x560_1,
 };
@@ -214,12 +214,12 @@ export const nexonevTechnologySliderFeature = {
         title: "31.24 cm Cinematic Touchscreen by HARMAN™",
         imageUrl: arcade_ev_2,
       },
+      // {
+      //   title: "Multiple Voice Assistants",
+      //   imageUrl: voice_assist,
+      // },
       {
-        title: "Multiple Voice Assistants",
-        imageUrl: voice_assist,
-      },
-      {
-        title: "Alexa voice assist",
+        title: "Apple - Hey Siri.",
         imageUrl: Alexa,
       },
     ],
